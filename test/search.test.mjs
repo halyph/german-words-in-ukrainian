@@ -10,5 +10,6 @@ for (const [query, first] of [["дах", "дах"], ["Dach", "дах"], ["das Da
   test(`"${query}" finds ${first} first`, () => assert.equal(find(query)[0], first));
 }
 test("й and и stay different letters", () => assert.notEqual(plain("й"), plain("и")));
+test("a word is not found by its example sentence", () => assert.ok(!find("кіт спить").includes("дах")));
 test("signs in the search are not a pattern", () => assert.deepEqual(find("(.*"), []));
 test("no search shows every word", () => assert.equal(find("").length, words.length));

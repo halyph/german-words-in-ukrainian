@@ -150,6 +150,12 @@ dialog::backdrop { background: rgb(0 0 0 / .6); }
 #word-body > dl, #word-body > p { margin: 16px var(--edge); }
 dt { font-weight: 600; font-size: 15px; color: var(--quiet); }
 dd { margin: 0 0 12px; }
+.examples { list-style: none; margin: 6px 0 0; padding: 2px 0 2px 12px; border-left: 4px solid var(--yellow); }
+.examples li + li { margin-top: 8px; }
+.examples p { margin: 0; font-size: 18px; }
+.examples p + p { color: var(--quiet); }
+.example-uk { padding: 0 3px; border-radius: 3px; background: var(--yellow); color: var(--on-yellow); }
+[data-look="board"] .example-uk { padding: 0; background: none; color: var(--yellow); }
 .cited { margin: 0; padding-left: 18px; }
 .cited a { display: inline-block; padding: 3px 0; }
 q { display: block; font-style: italic; margin-bottom: 4px; }

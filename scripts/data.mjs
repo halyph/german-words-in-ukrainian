@@ -1,12 +1,13 @@
 // Reads the YAML files and checks them. Used by the build and by the tests.
 import { readFileSync, readdirSync } from "node:fs";
-import { LineCounter, parseDocument } from "yaml";
+import { LineCounter, parseDocument, visit } from "yaml";
+import { plain } from "../site/search.js";
 
 export const LANGUAGES = ["en", "uk", "de"];
 export const REASONS = ["other-origin", "related-word", "older-loan", "sources-disagree", "weak-source"];
 export const ORIGINS = ["Polish", "Russian", "Czech", "Slovak", "Hungarian", "French", "Italian", "Latin", "Greek", "Arabic", "English", "Dutch", "Spanish", "Turkic", "Gothic", "Persian", "Slavic"];
 export const SOURCE_TYPES = ["dictionary", "study", "article", "blog"];
-const FIELDS = ["uk", "de", "meaning", "standard", "german_meaning", "status", "reason", "route", "sources", "note"];
+const FIELDS = ["uk", "de", "meaning", "standard", "german_meaning", "status", "reason", "route", "sources", "note", "examples"];
 
 const root = new URL("..", import.meta.url);
 const isText = (value) => typeof value === "string" && value.trim() !== "";
@@ -15,6 +16,39 @@ const sameWord = (text) => text.trim().replace(/\s+/g, " ").toLowerCase().replac
 const isLink = (value) => isText(value) && /^https?:\/\/\S+$/.test(value);
 const isGroup = (value) => value !== null && typeof value === "object" && !Array.isArray(value);
 const list = (value) => (Array.isArray(value) ? value : value == null ? [] : [value]);
+
+/** A form of a word keeps the consonants it starts with, or its first vowel: Dach, Dächer; reiben, gerieben; піст, посту. */
+const startsLike = (marked, entry) => entry.split(/[,+(]/).some((one) => {
+  const [start] = /^([^aeiouyаеєиіїоуюя]+|.)/.exec(plain(one).replace(/^(der|die|das) /, "")) ?? [];
+  return start !== undefined && (plain(marked).startsWith(start) || plain(marked).startsWith(`ge${start}`));
+});
+
+/** The mistakes in the example sentences of one word. */
+function exampleMistakes(word) {
+  if (word.examples === undefined) return [];
+  if (!Array.isArray(word.examples) || !word.examples.length) return [`"examples" must be a list, each example has "uk" and "de"`];
+  const mistakes = [];
+  const marked = new Set();
+  for (const example of word.examples) {
+    if (!isGroup(example) || !isText(example.uk) || !isText(example.de)) { mistakes.push(`an example needs both "uk" and "de"`); continue; }
+    for (const field of Object.keys(example)) if (!["uk", "de", "source"].includes(field)) mistakes.push(`unknown field "${field}" in an example`);
+    if (example.source !== undefined && !isText(example.source)) mistakes.push(`"source" of an example must be a text`);
+    for (const language of ["uk", "de"]) {
+      const text = example[language];
+      if (text.includes("\u0301")) mistakes.push(`"${text}" must be without stress marks`);
+      if (!text.includes("*")) continue;
+      const [, one] = /^[^*]*(?<!\p{L})\*([^*\s]+)\*(?!\p{L})[^*]*$/u.exec(text) ?? [];
+      if (!one) mistakes.push(`"${text}" must have one whole word between two stars`);
+      else if (isText(word[language]) && !startsLike(one, word[language])) mistakes.push(`"${one}" does not look like a form of "${word[language]}"`);
+      if (language === "uk" || !example.uk.includes("*")) marked.add(language);
+    }
+    if (!example.uk.includes("*") && !example.de.includes("*")) mistakes.push(`"${example.uk}" has no word between stars`);
+    else if (!example.uk.includes("*") && !word.german_meaning) mistakes.push(`"${example.uk}" needs the Ukrainian word between stars, because both words mean the same`);
+  }
+  if (!marked.has("uk")) mistakes.push(`no example shows the Ukrainian word between stars`);
+  if (word.german_meaning && !marked.has("de")) mistakes.push(`the German word means something else, so it needs an example of its own, with only the German word between stars`);
+  return mistakes;
+}
 
 /** Reads one YAML text. Lines are the line numbers of the items when the text is a list. */
 export function read(text, file) {
@@ -25,6 +59,8 @@ export function read(text, file) {
     line: error.linePos?.[0].line ?? 1,
     text: `this is not valid YAML. ${error.message.split("\n")[0]}`,
   }));
+  // YAML gives a star at the start of a text its own meaning.
+  visit(document, { Alias: (_, { source, range }) => { problems.push({ file, line: lineCounter.linePos(range[0]).line, text: `put the text that starts with a star in quotes: "*${source}"` }); } });
   const lines = (document.contents?.items ?? []).map((item) => (item?.range ? lineCounter.linePos(item.range[0]).line : 1));
   return { value: problems.length ? null : document.toJS(), lines, problems };
 }
@@ -85,6 +121,7 @@ export function check({ topics, sources, words, problems: found = [] }) {
   // A broken sources file would make every word look wrong.
   const sourcesKnown = !found.some(({ file }) => file === "sources.yaml");
   const seen = new Map();
+  const sentences = new Map();
   for (const word of words) {
     const file = `words/${word.topic}.yaml`;
     const say = (text) => problems.push({ file, line: word.line, text: `${isText(word.uk) ? word.uk : "?"}: ${text}` });
@@ -108,6 +145,12 @@ export function check({ topics, sources, words, problems: found = [] }) {
     if (word.route !== undefined && !(isGroup(word.route) && (word.route.via === undefined || Array.isArray(word.route.via)))) say(`"route" must look like {via: [Polish], root: Latin}`);
     else for (const language of [...(word.route?.via ?? []), ...list(word.route?.root)]) if (!ORIGINS.includes(language)) say(`unknown language "${language}" in "route"`);
     if (word.note !== undefined && !isText(word.note) && !(isGroup(word.note) && Object.keys(word.note).length && Object.entries(word.note).every(([language, text]) => LANGUAGES.includes(language) && isText(text)))) say(`"note" must be a text, or texts for en, uk and de`);
+    exampleMistakes(word).forEach(say);
+    for (const text of list(word.examples).flatMap((example) => [example?.uk, example?.de]).filter(isText)) {
+      const sentence = text.replaceAll("*", "").toLowerCase();
+      if (sentences.has(sentence)) say(`"${text}" is already an example of ${sentences.get(sentence)}`);
+      else sentences.set(sentence, word.uk);
+    }
     const cited = word.sources ?? [];
     if (!cited.length) say(`"sources" is missing`);
     for (const source of cited) {

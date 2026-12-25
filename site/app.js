@@ -104,6 +104,16 @@ function anotherWord(animate) {
   drawBoard();
 }
 
+/** The sentences that show the Ukrainian word, or the ones only for the German word. Stars mark the word. */
+function exampleList(word, showsUkrainian) {
+  const marked = (text, look) => text.split("*").map((part, index) => (index % 2 ? h("b", { class: look }, part) : part));
+  const examples = (word.examples ?? []).filter(({ uk }) => uk.includes("*") === showsUkrainian);
+  return examples.length > 0 && h("ul", { class: "examples" }, examples.map(({ uk, de, source }) => {
+    const sentences = [h("p", { lang: "uk" }, marked(uk, "example-uk")), h("p", { lang: "de" }, marked(de, article(word.de)))];
+    return h("li", {}, showsUkrainian ? sentences : sentences.reverse(), source && h("p", {}, source));
+  }));
+}
+
 /** Everything known about one word. */
 function details(word) {
   const row = (name, ...value) => [h("dt", {}, name), h("dd", {}, ...value)];
@@ -116,8 +126,8 @@ function details(word) {
   return [
     h("div", { class: `detail-top ${word.status}` }, h("h2", { lang: "uk", id: "word-title" }, word.uk), german(word.de, "p")),
     h("dl", {},
-      row(t().ukMeans, lines(meanings)),
-      theirs.length > 0 && row(t().means, lines(theirs)),
+      row(t().ukMeans, lines(meanings), exampleList(word, true)),
+      theirs.length > 0 && row(t().means, lines(theirs), exampleList(word, false)),
       row(t().reliability, word.status === "confirmed" ? t().confirmedOne : [unsure(), ` ${t().reasons[word.reason]}`]),
       route && row(t().origin, route),
       row(t().topic, data.topics.find(({ id }) => id === word.topic)[language]),

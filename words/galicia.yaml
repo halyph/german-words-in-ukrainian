@@ -2,6 +2,9 @@
   de: der Anzug
   meaning: {en: suit}
   standard: костюм
+  examples:
+    - uk: На весілля він одягнув новий *анцуґ*.
+      de: Zur Hochzeit trug er einen neuen *Anzug*.
   status: confirmed
   sources:
     - id: antoniuk-chernysh-2026
@@ -290,6 +293,9 @@
   de: die Kneipe
   meaning: {en: pub}
   standard: "пивна, шинок"
+  examples:
+    - uk: Після роботи ми йдемо в *кнайпу*.
+      de: Nach der Arbeit gehen wir in die *Kneipe*.
   status: confirmed
   sources:
     - id: antoniuk-chernysh-2026
@@ -884,6 +890,9 @@
   de: wünschen
   meaning: {en: "to congratulate, to give good wishes"}
   standard: "вітати, бажати"
+  examples:
+    - uk: "*Віншую* тебе з днем народження!"
+      de: Ich *wünsche* dir alles Gute zum Geburtstag!
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -949,6 +958,11 @@
   meaning: {en: constantly, de: ständig}
   standard: постійно
   german_meaning: {en: "away, gone", uk: геть}
+  examples:
+    - uk: Він *фурт* щось забуває.
+      de: Er vergisst ständig etwas.
+    - de: Meine Schlüssel sind *fort*.
+      uk: Мої ключі зникли.
   status: confirmed
   route: {via: [Polish]}
   sources:

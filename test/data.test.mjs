@@ -48,6 +48,39 @@ test("finds a word that is in two topics", () => {
 });
 test("ґрати and грати are two words", () => assert.deepEqual(mistakes(GOOD.replace("дах", "ґрати") + GOOD.replace("дах", "грати")), []));
 
+const WITH = (...examples) => GOOD.replace("  status:", `  examples:\n${examples.map(([uk, de]) => `    - uk: "${uk}"\n      de: "${de}"\n`).join("")}  status:`);
+const CAT = ["Кіт спить на *даху*.", "Die Katze schläft auf dem *Dach*."];
+test("a correct example passes, also without the German word", () => {
+  assert.deepEqual(mistakes(WITH(CAT)), []);
+  assert.deepEqual(mistakes(WITH(["*Дахи* старі.", "Die *Dächer* sind alt."])), []);
+  assert.deepEqual(mistakes(WITH([CAT[0], "Die Katze schläft oben."])), []);
+});
+for (const [name, text, expected] of [
+  ["without German", GOOD.replace("  status:", "  examples:\n    - uk: На *даху*.\n  status:"), /needs both "uk" and "de"/],
+  ["that is not in a list", GOOD.replace("  status:", "  examples: На *даху*.\n  status:"), /must be a list/],
+  ["without a marked word", WITH(["Кіт спить.", "Die Katze schläft."]), /has no word between stars/],
+  ["with one star", WITH(["Кіт на *даху.", CAT[1]]), /between two stars/],
+  ["with another word marked", WITH(["*Кіт* на даху.", CAT[1]]), /"Кіт" does not look like a form of "дах"/],
+  ["with a stress mark", WITH(["Кіт на *даху\u0301*.", CAT[1]]), /without stress marks/],
+  ["that is there twice", WITH(CAT, CAT), /already an example of дах/],
+  ["only for one of two meanings", WITH([CAT[0], "Die Katze schläft oben."]).replace("{en: roof}", "{en: roof, de: Haus}\n  german_meaning: {en: top, uk: верх}"), /needs an example of its own/],
+  ["with both words marked, although they mean different things", WITH(CAT).replace("{en: roof}", "{en: roof, de: Haus}\n  german_meaning: {en: top, uk: верх}"), /needs an example of its own/],
+  ["with only the German word marked, although both mean the same", WITH(CAT, ["Дім без даху.", "Ein Haus ohne *Dach*."]), /needs the Ukrainian word between stars/],
+  ["with half a word marked", WITH(["Кіт на *дах*у.", CAT[1]]), /one whole word/],
+  ["with several words marked", WITH(["Кіт на *даху спить*.", CAT[1]]), /one whole word/],
+  ["that starts with a star, without quotes", GOOD.replace("  status:", "  examples:\n    - uk: *Дахи!*\n      de: Die Dächer!\n  status:"), /^5 put the text that starts with a star in quotes/],
+]) test(`finds an example ${name}`, () => assert.match(mistakes(text).join("\n"), expected));
+
+test("a form of the word may change its vowel or add ge-", () => {
+  for (const [uk, de, one, other] of [["піст", "das Fasten", "посту", "Fastens"], ["лишати", "lassen", "лишив", "ließ"], ["вербувати", "werben", "вербує", "geworben"], ["важити", "wägen, wiegen", "важить", "wog"]]) {
+    const text = WITH([`Слово *${one}*.`, `Wort *${other}*.`]).replace("uk: дах", `uk: ${uk}`).replace("de: das Dach", `de: "${de}"`);
+    assert.deepEqual(mistakes(text), []);
+  }
+});
+test("the CSV file shows examples without stars", () => {
+  const { words } = wordsFrom(WITH(CAT), "home");
+  assert.match(csv({ topics, sources, words }), /,Кіт спить на даху\.,Die Katze schläft auf dem Dach\.\r\n$/);
+});
 test("the CSV file has one line per word and keeps commas", () => {
   const { words } = wordsFrom(GOOD.replace("{en: roof}", '{en: "roof, top"}'), "home");
   const lines = csv({ topics, sources, words }).trim().split("\r\n");
