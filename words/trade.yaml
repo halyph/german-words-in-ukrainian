@@ -558,3 +558,14 @@
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/клейстер"
       says: "запозичення з німецької мови"
+
+- uk: поштамт
+  de: das Postamt
+  meaning: {en: main post office, de: das Hauptpostamt}
+  german_meaning: {en: post office, uk: поштове відділення}
+  status: confirmed
+  route: {via: [Russian, Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/поштамт"
+      says: "запозичене, очевидно, за посередництвом російської або польської мови з німецької"
