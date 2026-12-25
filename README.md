@@ -27,7 +27,7 @@ A word looks like this:
 
 | Field | Needed | What it holds |
 |---|---|---|
-| `uk`, `de` | yes | The Ukrainian word and the German word with its article |
+| `uk`, `de` | yes | The Ukrainian word, without a stress mark, and the German word with its article |
 | `meaning` | yes | The meaning of the Ukrainian word. `en` always, `de` when the German word means something else |
 | `german_meaning` | when it differs | What the German word means, in `en` and `uk` |
 | `standard` | no | The standard Ukrainian word, for a regional one |
