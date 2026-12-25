@@ -456,6 +456,7 @@
       url: "https://goroh.pp.ua/Етимологія/кляштор"
       says: "через німецьке … посередництво запозичено з латинської мови"
     - id: besters-dilger-2002
+  note: "Old and regional."
 
 - uk: штунда
   de: die Stunde
@@ -468,9 +469,9 @@
       says: "походить від н. Stunde"
 
 - uk: голдувати
-  de: huldigen
+  de: hulden
   meaning: {en: "to pay tribute, to be a vassal", de: "Tribut zahlen, Vasall sein"}
-  german_meaning: {en: to pay homage, uk: вшановувати}
+  german_meaning: {en: "to subject, to be a vassal (Middle High German)", uk: "підкоряти, бути васалом"}
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -478,7 +479,7 @@
       url: "https://goroh.pp.ua/Етимологія/голдувати"
       says: "запозиченням з німецької мови"
     - id: besters-dilger-2002
-  note: "Old word."
+  note: "Old word. Related to huldigen."
 
 - uk: авторитет
   de: die Autorität
@@ -508,7 +509,7 @@
   sources:
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/колектив"
-      says: "через російське посередняцтво запозичене з німецької мови"
+      says: "очевидно, через російське посередняцтво запозичене з німецької мови"
 
 - uk: шталмейстер
   de: der Stallmeister
@@ -519,6 +520,7 @@
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/шталмейстер"
       says: "запозичене з німецької мови через російське посередництво"
+  note: "Old word. Today also a ringmaster in a circus."
 
 - uk: пастор
   de: der Pastor
@@ -655,6 +657,7 @@
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/маєстат"
       says: "через посередництво польської та німецької мов … запозичено з латинської"
+  note: "Old word."
 
 - uk: орден
   de: der Orden

@@ -1199,14 +1199,15 @@
       says: "запозичення з німецької мови"
 
 - uk: штир
-  de: das Steuer
+  de: sture
   meaning: {en: "pin, rod", de: der Bolzen}
-  german_meaning: {en: "steering wheel, rudder", uk: "кермо, стерно"}
+  german_meaning: {en: rudder (Middle Low German), uk: "стерно, кермо"}
   status: confirmed
   sources:
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/штир"
       says: "запозичення з німецької мови"
+  note: "Related to today's das Steuer."
 
 - uk: шплінт
   de: der Splint
@@ -1304,7 +1305,7 @@
   sources:
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/кайло"
-      says: "запозиченням з німецької мови"
+      says: "неясне; можливо, є запозиченням з німецької мови"
 
 - uk: кельма
   de: die Kelle
@@ -1319,6 +1320,7 @@
 - uk: тиньк
   de: die Tünche
   meaning: {en: plaster (on a wall), de: der Putz}
+  standard: штукатурка
   german_meaning: {en: whitewash, uk: побілка}
   status: confirmed
   route: {via: [Polish], root: Latin}
@@ -1367,6 +1369,7 @@
       url: "https://goroh.pp.ua/Етимологія/диль"
       says: "через посередництво польської мови запозичено з німецької"
     - id: besters-dilger-2002
+  note: "Regional word."
 
 - uk: кант
   de: die Kante
@@ -1443,7 +1446,7 @@
   sources:
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/лудити"
-      says: "запозичення з німецької мови"
+      says: "не зовсім ясне; здебільшого пояснюється як запозичення з німецької мови"
 
 - uk: керн
   de: der Kern
@@ -1520,6 +1523,7 @@
       url: "https://goroh.pp.ua/Етимологія/штих"
       says: "запозичення з німецької мови"
     - id: besters-dilger-2002
+  note: "Regional word."
 
 - uk: триб
   de: der Trieb
@@ -1555,6 +1559,7 @@
       url: "https://goroh.pp.ua/Етимологія/лата"
       says: "запозичене, можливо, через посередництво польської мови з німецької"
     - id: besters-dilger-2002
+  note: "Not the patch: лата on clothes is another word."
 
 - uk: шпуля
   de: die Spule
@@ -1629,14 +1634,15 @@
       says: "запозичення з німецької або (через російську) з голландської мови"
 
 - uk: болт
-  de: der Bolzen
-  meaning: {en: bolt, de: die Schraube}
+  de: bolt
+  meaning: {en: bolt, de: die Schraube; der Bolzen}
   german_meaning: {en: "bolt, pin", uk: "болт, штир"}
   status: confirmed
   sources:
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/болт"
       says: "запозичення з німецької мови"
+  note: "A Low German word. The High German form is der Bolzen."
 
 - uk: вальці
   de: die Walze
@@ -1686,6 +1692,7 @@
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/шуфлювати"
       says: "запозичене з німецької мови (можливо, через польське посередництво)"
+  note: "Regional word, related to шуфля and die Schaufel."
 
 - uk: зензубель
   de: der Simshobel
@@ -1695,7 +1702,7 @@
   sources:
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/зензубель"
-      says: "через російське посередництво запозичено з німецької мови"
+      says: "очевидно, через російське посередництво запозичено з німецької мови"
 
 - uk: кернер
   de: der Körner
@@ -1719,6 +1726,7 @@
 - uk: кльоц
   de: der Klotz
   meaning: {en: block of wood}
+  standard: колода
   status: confirmed
   sources:
     - id: esum
@@ -1788,14 +1796,15 @@
       says: "запозичення з німецької мови"
 
 - uk: будувати
-  de: bauen
-  meaning: {en: to build}
+  de: buden
+  meaning: {en: to build, de: bauen}
   status: confirmed
   route: {via: [Polish]}
   sources:
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/будувати"
       says: "походить від свн. būden «будувати»"
+  note: "A Middle High German word that no longer exists. Related to die Bude."
 
 - uk: "дишло, дишель"
   de: die Deichsel
@@ -1807,7 +1816,7 @@
       url: "https://goroh.pp.ua/Етимологія/дишель"
       says: "через посередництво польської мови запозичено"
 
-- uk: ґніп
+- uk: "ґнип, ґніп"
   de: der Kneip
   meaning: {en: "shoemaker's knife", de: das Schustermesser}
   german_meaning: {en: "shoemaker's knife (regional word)", uk: шевський ніж (регіональне)}
@@ -1817,6 +1826,7 @@
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/ґніп"
       says: "запозичення з польської мови, в якій походить від нвн. Kneip"
+  note: "Regional word."
 
 - uk: шалювати
   de: schalen
@@ -1874,12 +1884,14 @@
 - uk: гарбар
   de: der Gerber
   meaning: {en: tanner}
+  standard: чинбар
   status: confirmed
   route: {via: [Polish]}
   sources:
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/гарбар"
       says: "походить від свн. gerwen, garwen, gerben «робити, підготовляти», gerwer «гарбар»"
+  note: "Old word."
 
 - uk: тама
   de: der Damm
@@ -1906,7 +1918,7 @@
 - uk: стапель
   de: der Stapel
   meaning: {en: slipway, de: die Helling}
-  german_meaning: {en: "stack, pile", uk: штабель}
+  german_meaning: {en: "stack, pile; slipway", uk: штабель; стапель}
   status: unreliable
   reason: sources-disagree
   route: {via: [Russian]}
@@ -1948,8 +1960,7 @@
   de: das Instrument
   meaning: {en: "tool, instrument", de: das Werkzeug; das Instrument}
   german_meaning: {en: instrument, uk: "інструмент, прилад"}
-  status: unreliable
-  reason: sources-disagree
+  status: confirmed
   route: {via: [Polish, French], root: Latin}
   sources:
     - id: esum

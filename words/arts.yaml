@@ -340,7 +340,8 @@
 
 - uk: альт
   de: der Alt
-  meaning: {en: alto}
+  meaning: {en: alto (voice); viola, de: der Alt; die Bratsche}
+  german_meaning: {en: alto (only the voice), uk: альт (лише голос)}
   status: confirmed
   route: {via: [Polish], root: Italian}
   sources:
@@ -358,6 +359,7 @@
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/горн"
       says: "через російську мову запозичено з німецької"
+  note: "Not the furnace: горн in a forge is a Slavic word."
 
 - uk: дримба
   de: die Trommel
@@ -409,7 +411,7 @@
   sources:
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/статист"
-      says: "запозичення з німецької мови"
+      says: "очевидно, запозичення з німецької мови"
 
 - uk: кіно
   de: das Kino
@@ -419,7 +421,7 @@
   sources:
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/кіно"
-      says: "запозичене з німецької мови за посередництвом російської"
+      says: "очевидно, запозичене з німецької мови за посередництвом російської"
 
 - uk: кінематограф
   de: der Kinematograph
@@ -612,6 +614,7 @@
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/вальс"
       says: "запозичено з французької мови; … походить від н. Walzer"
+  note: "Borrowed from French, which has it from German."
 
 - uk: рима
   de: der Reim
@@ -646,7 +649,7 @@
 
 - uk: фукс
   de: der Fuchs
-  meaning: {en: lucky shot, de: der Glückstreffer}
+  meaning: {en: lucky shot (in billiards), de: der Glückstreffer}
   german_meaning: {en: fox, uk: лис}
   status: confirmed
   sources:
@@ -654,6 +657,7 @@
       url: "https://goroh.pp.ua/Етимологія/фукс"
       says: "запозичення з німецької мови"
     - id: besters-dilger-2002
+  note: "Old word."
 
 - uk: трефа
   de: das Treff

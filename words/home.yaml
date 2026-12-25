@@ -604,6 +604,7 @@
 - uk: тафля
   de: die Tafel
   meaning: {en: "pane, slab", de: "die Scheibe, die Platte"}
+  standard: "шибка, плита"
   german_meaning: {en: "board, bar of chocolate", uk: "дошка, плитка шоколаду"}
   status: confirmed
   route: {via: [Polish]}
@@ -644,7 +645,7 @@
   sources:
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/кибель"
-      says: "через польське посередництво запозичено з німецької мови"
+      says: "очевидно, через польське посередництво запозичено з німецької мови"
   note: "In everyday speech also a rude word for a toilet."
 
 - uk: футрина
@@ -748,6 +749,7 @@
 - uk: дзиґлик
   de: die Siedel
   meaning: {en: stool, de: der Hocker}
+  standard: "стілець, табурет"
   german_meaning: {en: seat; chest to sit on (old word), uk: сидіння; лава-скриня (застаріле)}
   status: confirmed
   route: {via: [Slavic], root: Latin}
@@ -771,7 +773,6 @@
 - uk: "шаля, шалька"
   de: die Schale
   meaning: {en: pan of a balance}
-  standard: шалька терезів
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -802,6 +803,7 @@
 - uk: пудло
   de: die Paudel
   meaning: {en: "box, case", de: die Schachtel}
+  standard: коробка
   german_meaning: {en: box (dialect word), uk: коробка (діалектне)}
   status: confirmed
   route: {via: [Polish]}
@@ -845,7 +847,7 @@
 - uk: паркан
   de: der Parkan
   meaning: {en: fence, de: der Zaun}
-  german_meaning: {en: outer fortress wall (old word), uk: зовнішня фортечна стіна (застаріле)}
+  german_meaning: {en: outer fortress wall (Middle High German), uk: зовнішня фортечна стіна}
   status: confirmed
   route: {via: [Polish, Czech], root: French}
   sources:

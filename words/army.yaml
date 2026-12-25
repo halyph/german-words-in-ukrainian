@@ -574,14 +574,14 @@
 
 - uk: штуцер
   de: der Stutzen
-  meaning: {en: "short rifle, carbine"}
+  meaning: {en: "pipe fitting, nozzle; old short rifle"}
   status: confirmed
   sources:
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/штуцер"
       says: "запозичення з німецької мови"
     - id: besters-dilger-2002
-  note: "Old word."
+  note: "The rifle is an old meaning."
 
 - uk: гаубиця
   de: die Haubitze
@@ -606,7 +606,7 @@
 - uk: муштра
   de: das Muster
   meaning: {en: military drill, de: der Drill}
-  german_meaning: {en: "pattern, sample", uk: "зразок, візерунок"}
+  german_meaning: {en: "pattern, sample; military review (old)", uk: "зразок, візерунок; військовий огляд (застаріле)"}
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -656,6 +656,7 @@
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/капрал"
       says: "за посередництвом російської і польської мов запозичено з німецької"
+  note: "From an older German form, Kapral."
 
 - uk: лейтенант
   de: der Leutnant
@@ -727,6 +728,7 @@
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/алебарда"
       says: "через посередництво італійської мови запозичено з середньоверхньонімецької"
+  note: "Borrowed from French, which has it from German."
 
 - uk: казарма
   de: die Kaserne
@@ -893,6 +895,7 @@
 - uk: шріт
   de: das Schrot
   meaning: {en: small shot; coarse flour}
+  standard: дріб
   status: confirmed
   sources:
     - id: esum
@@ -921,14 +924,15 @@
       says: "через посередництво російської, польської та німецької запозичене з тюркських мов"
 
 - uk: таран
-  de: der Tarant
+  de: tarant
   meaning: {en: battering ram, de: der Rammbock}
-  german_meaning: {en: scorpion (old word), uk: скорпіон}
+  german_meaning: {en: siege engine; scorpion (Middle High German), uk: облогова машина; скорпіон}
   status: confirmed
   sources:
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/таран"
       says: "запозичення із середньоверхньонімецької мови"
+  note: "A Middle High German word that no longer exists."
 
 - uk: мушкет
   de: die Muskete
@@ -1047,7 +1051,7 @@
   sources:
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/інтендант"
-      says: "запозичення з німецької мови"
+      says: "очевидно, запозичення з німецької мови"
 
 - uk: рапіра
   de: das Rapier
@@ -1069,6 +1073,7 @@
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/ракета"
       says: "запозичення з німецької або голландської мови"
+  note: "The tennis racket (ракетка) is another word, from French."
 
 - uk: команда
   de: das Kommando
@@ -1080,7 +1085,7 @@
   sources:
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/команда"
-      says: "через російську і, далі, через німецьку чи французьку мови"
+      says: "очевидно, через російську і, далі, через німецьку чи французьку мови"
 
 - uk: комендант
   de: der Kommandant

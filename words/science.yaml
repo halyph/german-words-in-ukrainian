@@ -305,7 +305,7 @@
   sources:
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/колба"
-      says: "через російське і польське посередництво запозичено з німецької мови"
+      says: "очевидно, через російське і польське посередництво запозичено з німецької мови"
     - id: besters-dilger-2002
 
 - uk: концентрат
@@ -316,7 +316,7 @@
   sources:
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/концентрат"
-      says: "за російським посередництвом запозичене з німецької мови"
+      says: "очевидно, за російським посередництвом запозичене з німецької мови"
 
 - uk: урологія
   de: die Urologie
@@ -424,11 +424,13 @@
 - uk: вісмут
   de: das Wismut
   meaning: {en: bismuth}
+  standard: бісмут
   status: confirmed
   sources:
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/вісмут"
       says: "запозичення з німецької мови"
+  note: "Older name."
 
 - uk: корпія
   de: die Scharpie
@@ -439,7 +441,7 @@
   sources:
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/корпія"
-      says: "через російське посередництво запозичено з німецької або голландської мови"
+      says: "очевидно, через російське посередництво запозичено з німецької або голландської мови"
   note: "ЕСУМ names the old German form Carpie."
 
 - uk: латук
@@ -473,7 +475,7 @@
 
 - uk: трапеція
   de: das Trapez
-  meaning: {en: trapezium}
+  meaning: {en: trapezium (shape); trapeze}
   status: confirmed
   route: {via: [Russian], root: Greek}
   sources:
@@ -502,7 +504,7 @@
   sources:
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/генератор"
-      says: "запозичення з німецької мови"
+      says: "очевидно, запозичення з німецької мови"
 
 - uk: клістир
   de: das Klistier

@@ -374,7 +374,7 @@
   sources:
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/криця"
-      says: "запозичення з німецької мови"
+      says: "очевидно, запозичення з німецької мови"
     - id: besters-dilger-2002
 
 - uk: фольга
@@ -507,7 +507,7 @@
   sources:
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/асфальт"
-      says: "в сучасному значенні засвоєно через російську, польську і німецьку мови"
+      says: "очевидно, в сучасному значенні засвоєно через російську, польську і німецьку мови"
 
 - uk: алебастр
   de: der Alabaster
@@ -523,7 +523,7 @@
   de: das Kupferwasser
   meaning: {en: vitriol, de: das Vitriol}
   standard: купорос
-  german_meaning: {en: copper water, uk: мідна вода}
+  german_meaning: {en: "vitriol (old word), literally copper water", uk: "купорос (застаріле), буквально мідна вода"}
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -547,7 +547,7 @@
   meaning: {en: "varnish, lacquer"}
   status: unreliable
   reason: sources-disagree
-  route: {via: [Russian]}
+  route: {via: [Russian], root: Italian}
   sources:
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/лак"
@@ -585,7 +585,7 @@
 - uk: штуф
   de: die Stufe
   meaning: {en: ore sample, de: das Handstück}
-  german_meaning: {en: step, uk: сходинка}
+  german_meaning: {en: step; ore sample (in mining), uk: сходинка; штуф (у гірництві)}
   status: confirmed
   sources:
     - id: esum
@@ -609,7 +609,7 @@
   sources:
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/каніфоль"
-      says: "через російське посередництво запозичено з німецької мови"
+      says: "очевидно, через російське посередництво запозичено з німецької мови"
 
 - uk: блейвас
   de: das Bleiweiß

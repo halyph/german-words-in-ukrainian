@@ -609,12 +609,13 @@
 
 - uk: лот
   de: das Lot
-  meaning: {en: old unit of weight; sounding lead}
+  meaning: {en: old unit of weight}
   status: confirmed
   sources:
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/лот"
       says: "запозичення з німецької мови"
+  note: "Old word. Лот as a sounding lead comes from Dutch."
 
 - uk: центнер
   de: der Zentner
@@ -658,6 +659,7 @@
       url: "https://goroh.pp.ua/Етимологія/шеляг"
       says: "через польське посередництво запозичене з німецької мови"
     - id: besters-dilger-2002
+  note: "Old word."
 
 - uk: чинш
   de: der Zins
@@ -670,6 +672,7 @@
       url: "https://goroh.pp.ua/Етимологія/чинш"
       says: "запозичене через польське і німецьке … посередництво з латинської мови"
     - id: besters-dilger-2002
+  note: "Old word."
 
 - uk: гульден
   de: der Gulden
@@ -689,7 +692,7 @@
   sources:
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/спекуляція"
-      says: "через посередництво російської і польської мов запозичено з німецької"
+      says: "очевидно, через посередництво російської і польської мов запозичено з німецької"
 
 - uk: ордер
   de: die Order
@@ -700,7 +703,7 @@
   sources:
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/ордер"
-      says: "через посередництво німецької мови … запозичено з французької"
+      says: "очевидно, через посередництво німецької мови … запозичено з французької"
 
 - uk: продукт
   de: das Produkt
@@ -710,7 +713,7 @@
   sources:
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/продукт"
-      says: "через російське і через польське посередництво запозичено з німецької мови"
+      says: "очевидно, через російське і через польське посередництво запозичено з німецької мови"
 
 - uk: агент
   de: der Agent
@@ -722,17 +725,6 @@
       url: "https://goroh.pp.ua/Етимологія/агент"
       says: "запозичено з німецької мови через російське і польське посередництво, про що свідчить подвійний наголос"
 
-- uk: гурт
-  de: der Gurt
-  meaning: {en: rim of a coin, de: der Münzrand}
-  german_meaning: {en: "belt, strap", uk: "пояс, ремінь"}
-  status: confirmed
-  sources:
-    - id: esum
-      url: "https://goroh.pp.ua/Етимологія/гурт"
-      says: "запозичення з німецької мови"
-  note: "Гурт as a group of people is another word."
-
 - uk: штамп
   de: der Stamp
   meaning: {en: "stamp, die; cliché", de: der Stempel; die Stanze}
@@ -743,18 +735,19 @@
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/штамп"
       says: "запозичене за посередництвом німецької мови … з італійської"
-  note: "The German form is the one in ЕСУМ. Today's German says der Stempel."
+  note: "ЕСУМ gives the German form Stamp. It is not in today's dictionaries."
 
 - uk: тандита
   de: der Tändelmarkt
-  meaning: {en: trashy goods, de: der Schund}
-  german_meaning: {en: flea market, uk: товкучка}
+  meaning: {en: "flea market; old clothes, junk", de: der Trödelmarkt; der Trödel}
+  german_meaning: {en: flea market (old word), uk: товкучка (застаріле)}
   status: confirmed
   route: {via: [Polish]}
   sources:
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/тандита"
       says: "зводяться до нвн. Tändelmarkt «товкучка»"
+  note: "Regional and old. The form тандета means shoddy goods."
 
 - uk: банк
   de: die Bank
@@ -912,7 +905,7 @@
   sources:
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/капітал"
-      says: "через посередництво німецької мови … запозичено з французької"
+      says: "очевидно, через посередництво німецької мови … запозичено з французької"
 
 - uk: оферта
   de: die Offerte

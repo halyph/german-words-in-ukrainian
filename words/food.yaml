@@ -548,7 +548,7 @@
 
 - uk: цукат
   de: die Sukkade
-  meaning: {en: candied peel}
+  meaning: {en: candied fruit or peel}
   status: confirmed
   route: {root: Italian}
   sources:
@@ -579,7 +579,7 @@
 
 - uk: пампух
   de: der Pfannkuchen
-  meaning: {en: "doughnut, steamed bun", de: der Krapfen}
+  meaning: {en: "doughnut, small yeast bun", de: der Krapfen}
   german_meaning: {en: pancake; doughnut (in Berlin), uk: млинець; пончик (у Берліні)}
   status: confirmed
   route: {via: [Polish]}
@@ -653,13 +653,13 @@
 - uk: спеція
   de: die Spezies
   meaning: {en: spice, de: das Gewürz}
-  german_meaning: {en: species, uk: вид (у біології)}
+  german_meaning: {en: species; formerly also spices, uk: вид (у біології); раніше також прянощі}
   status: confirmed
   route: {via: [Russian], root: Latin}
   sources:
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/спеція"
-      says: "через посередництво російської мови запозичено з німецької"
+      says: "очевидно, через посередництво російської мови запозичено з німецької"
 
 - uk: ґоґель-моґель
   de: der Kuddelmuddel
@@ -680,11 +680,12 @@
   sources:
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/кондитер"
-      says: "через посередництво російської мови запозичено з німецької"
+      says: "очевидно, через посередництво російської мови запозичено з німецької"
 
 - uk: кельнер
   de: der Kellner
   meaning: {en: waiter}
+  standard: офіціант
   status: confirmed
   route: {root: Latin}
   sources:
@@ -692,6 +693,7 @@
       url: "https://goroh.pp.ua/Етимологія/кельнер"
       says: "запозичення з німецької мови"
     - id: besters-dilger-2002
+  note: "Old or regional."
 
 - uk: кухмістер
   de: der Küchenmeister
@@ -706,15 +708,16 @@
   note: "Old word."
 
 - uk: пляцок
-  de: das Plätzchen
+  de: der Platz
   meaning: {en: "flat cake, pie", de: der Kuchen}
-  german_meaning: {en: biscuit, uk: печиво}
+  german_meaning: {en: "square, place; flat cake (dialect)", uk: "площа, місце; корж (діалектне)"}
   status: confirmed
   route: {via: [Polish, Czech]}
   sources:
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/пляцок"
-      says: "через польське і через чеське посередництво запозичено з німецької мови"
+      says: "очевидно, через польське і через чеське посередництво запозичено з німецької мови"
+  note: "Das Plätzchen (biscuit) is the same word made small."
 
 - uk: фрикаделька
   de: die Frikadelle
@@ -741,7 +744,7 @@
   de: der Safran
   meaning: {en: saffron}
   status: confirmed
-  route: {via: [Polish]}
+  route: {via: [Polish], root: Arabic}
   sources:
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/шафран"

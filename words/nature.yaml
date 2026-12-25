@@ -447,6 +447,7 @@
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/оркан"
       says: "через західно-слов'янські мови запозичено з німецької"
+  note: "Old word."
 
 - uk: валах
   de: der Wallach
@@ -574,7 +575,7 @@
   sources:
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/компас"
-      says: "запозичення з німецької мови"
+      says: "очевидно, запозичення з німецької мови"
 
 - uk: трензель
   de: die Trense
@@ -596,7 +597,7 @@
       url: "https://goroh.pp.ua/Етимологія/баласт"
       says: "через російське посередництво запозичено з голландської або нижньонімецької мови"
 
-- uk: галюн
+- uk: "гальюн, галюн"
   de: das Galion
   meaning: {en: "ship's toilet", de: die Schiffstoilette}
   german_meaning: {en: front part of a ship, uk: передня частина корабля}
@@ -627,6 +628,7 @@
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/люк"
       says: "через посередництво російської мови запозичено з голландської (у формі [ люка ] – через посередництво польської і німецької)"
+  note: "ЕСУМ: люк is from Dutch, only the regional form люка came through German."
 
 - uk: рея
   de: die Rahe
@@ -679,6 +681,7 @@
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/рожа"
       says: "через німецьке посередництво походить від лат. rosa « тс. »"
+  note: "Regionally also a rose. Рожа is also the name of a skin disease."
 
 - uk: стодола
   de: der Stadel
@@ -711,6 +714,7 @@
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/фільварок"
       says: "запозичення з польської мови; … походить від н. Vorwerk"
+  note: "Old word."
 
 - uk: петрушка
   de: die Petersilie
@@ -750,7 +754,7 @@
   sources:
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/страус"
-      says: "через посередництво російської мови запозичено з німецької"
+      says: "очевидно, через посередництво російської мови запозичено з німецької"
 
 - uk: блават
   de: blau
@@ -787,6 +791,7 @@
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/цуг"
       says: "запозичене з німецької мови, можливо, через посередництво польської"
+  note: "Old word."
 
 - uk: редька
   de: der Rettich
@@ -836,7 +841,7 @@
   sources:
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/кокос"
-      says: "за посередництвом російської мови запозичено з німецької"
+      says: "очевидно, за посередництвом російської мови запозичено з німецької"
 
 - uk: лазур
   de: die Lasur
@@ -858,7 +863,7 @@
   sources:
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/дамба"
-      says: "через російську мову запозичено з голландської або нижньонімецької"
+      says: "очевидно, через російську мову запозичено з голландської або нижньонімецької"
 
 - uk: борт
   de: der Bord

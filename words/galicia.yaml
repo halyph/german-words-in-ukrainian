@@ -1039,11 +1039,13 @@
       says: "запозичене через російське і польське посередництво з німецької мови"
     - id: besters-dilger-2002
 
-- uk: шпацір
-  de: der Spaziergang
-  meaning: {en: "walk, stroll"}
+- uk: "шпацір, спацір, спацер"
+  de: spazieren
+  meaning: {en: "walk, stroll", de: der Spaziergang}
   standard: прогулянка
+  german_meaning: {en: to stroll, uk: гуляти}
   status: confirmed
+  route: {via: [Polish], root: Latin}
   sources:
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/шпацір"
@@ -1075,11 +1077,12 @@
       url: "https://goroh.pp.ua/Етимологія/цинґель"
       says: "запозичене з німецької мови через польське посередництво"
     - id: besters-dilger-2002
+  note: "Old word."
 
 - uk: флянц
   de: die Pflanze
   meaning: {en: seedling, de: der Setzling}
-  standard: саджанець
+  standard: розсада
   german_meaning: {en: plant, uk: рослина}
   status: confirmed
   route: {via: [Polish], root: Latin}
@@ -1103,7 +1106,7 @@
 
 - uk: тринкаль
   de: das Trinkgeld
-  meaning: {en: tip}
+  meaning: {en: tip; bribe}
   standard: чайові
   status: confirmed
   route: {via: [Polish]}
@@ -1153,21 +1156,10 @@
       says: "давнє запозичення з німецької мови"
     - id: besters-dilger-2002
 
-- uk: "спацер, спацір"
-  de: spazieren
-  meaning: {en: "walk, stroll", de: der Spaziergang}
-  standard: прогулянка
-  german_meaning: {en: to stroll, uk: гуляти}
-  status: confirmed
-  route: {via: [Polish], root: Latin}
-  sources:
-    - id: esum
-      url: "https://goroh.pp.ua/Етимологія/спацер"
-      says: "походять від нім. spazíeren « тс. »"
-
 - uk: дзиґар
   de: der Seiger
   meaning: {en: "clock, watch", de: die Uhr}
+  standard: годинник
   german_meaning: {en: clock (old word), uk: годинник (застаріле)}
   status: confirmed
   route: {via: [Polish]}
@@ -1208,7 +1200,7 @@
   sources:
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/шандар"
-      says: "запозичення з польської мови; … джерелом є н. Gendárm"
+      says: "очевидно, запозичення з польської мови; … джерелом є н. Gendárm"
 
 - uk: шляк
   de: der Schlag
@@ -1243,3 +1235,4 @@
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/літра"
       says: "запозичення з німецької мови"
+  note: "In some dialects літра is also a litre."

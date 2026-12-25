@@ -268,7 +268,7 @@
 - uk: шлейф
   de: die Schleife
   meaning: {en: train of a dress; trail, de: die Schleppe}
-  german_meaning: {en: "bow, loop", uk: "бант, петля"}
+  german_meaning: {en: "bow, loop; train of a dress (old)", uk: "бант, петля; шлейф сукні (застаріле)"}
   status: confirmed
   sources:
     - id: esum
@@ -382,6 +382,7 @@
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/шик"
       says: "походить з німецької мови"
+  note: "Borrowed from French, which has it from German."
 
 - uk: гамаші
   de: die Gamasche
@@ -427,9 +428,9 @@
       says: "запозичення з німецької мови"
 
 - uk: картуз
-  de: die Kartusche
+  de: kartuse
   meaning: {en: peaked cap, de: die Schirmmütze}
-  german_meaning: {en: cartridge, uk: "патрон, картридж"}
+  german_meaning: {en: paper bag for tobacco (Middle Low German), uk: паперовий кульок для тютюну}
   status: unreliable
   reason: sources-disagree
   route: {via: [Russian], root: French}
@@ -437,6 +438,7 @@
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/картуз"
       says: "через російську і, очевидно, середньонижньонімецьку мови … запозичено з французької"
+  note: "Related to today's die Kartusche."
 
 - uk: комір
   de: das Koller
@@ -458,7 +460,8 @@
   sources:
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/криси"
-      says: "через польське посередництво запозичено з середньоверхньонімецької або середньонижньонімецької мови"
+      says: "очевидно, через польське посередництво запозичено з середньоверхньонімецької або середньонижньонімецької мови"
+  note: "An old German word that is no longer used."
 
 - uk: френзлі
   de: die Franse
@@ -504,7 +507,7 @@
       says: "походить від нім. violett « тс. »"
 
 - uk: туфля
-  de: die Tuffel
+  de: der Tuffel
   meaning: {en: shoe, de: der Halbschuh}
   german_meaning: {en: slipper (Low German), uk: капець}
   status: unreliable
@@ -546,6 +549,7 @@
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/кепка"
       says: "походить від швейц.-нім. Käppi"
+  note: "Borrowed from French, which has it from Swiss German."
 
 - uk: штрипка
   de: die Strippe
@@ -560,6 +564,7 @@
 - uk: брокат
   de: der Brokat
   meaning: {en: brocade}
+  standard: парча
   status: confirmed
   route: {via: [Polish], root: Italian}
   sources:
@@ -570,6 +575,7 @@
 - uk: штапувати
   de: steppen
   meaning: {en: "to quilt, to stitch"}
+  standard: стьобати
   status: confirmed
   sources:
     - id: esum

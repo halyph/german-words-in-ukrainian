@@ -372,12 +372,13 @@
 - uk: кегль
   de: der Kegel
   meaning: {en: type size, de: die Schriftgröße}
-  german_meaning: {en: cone; skittle, uk: конус; кегля}
+  german_meaning: {en: cone; skittle; body of a printing type, uk: конус; кегля; ніжка літери}
   status: confirmed
   sources:
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/кегль"
       says: "запозичення з німецької мови"
+  note: "The dictionary ЕСУМ explains only the skittles, not the type size."
 
 - uk: лігатура
   de: die Ligatur
@@ -544,3 +545,4 @@
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/бал"
       says: "запозичення з німецької або французької мов"
+  note: "Бал as a dance party is another word, from French."
