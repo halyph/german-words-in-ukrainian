@@ -13,6 +13,10 @@ const root = new URL("..", import.meta.url);
 const isText = (value) => typeof value === "string" && value.trim() !== "";
 /** Capitals, stress marks, spaces and the kind of apostrophe do not make a new word. ґ and г do: ґрати, грати. */
 const sameWord = (text) => text.trim().replace(/\s+/g, " ").toLowerCase().replace(/\u0301/g, "").replace(/[’ʼ`]/g, "'");
+/** "крейцер, ґрейцар" is two forms of one word, and so is "стосувати(ся)". */
+const formsOf = (text) => [...new Set(text.split(",").flatMap((form) => [form.replace(/\(.*?\)/g, ""), form.replace(/[()]/g, "")]).map(sameWord).filter(Boolean))];
+/** A Latin letter that looks Ukrainian, or a sign nobody sees, would hide the word from the search and from the check for duplicates. */
+const UKRAINIAN = /^[а-щьюяґєії'’ʼ ,()\u0301-]+$/i;
 const isLink = (value) => isText(value) && /^https?:\/\/\S+$/.test(value);
 const isGroup = (value) => value !== null && typeof value === "object" && !Array.isArray(value);
 const list = (value) => (Array.isArray(value) ? value : value == null ? [] : [value]);
@@ -161,9 +165,11 @@ export function check({ topics, sources, words, problems: found = [] }) {
     if (sourcesKnown && word.status === "confirmed" && !cited.some((source) => sources[source?.id]?.reliable)) say("a confirmed word needs a source marked reliable");
     if (isText(word.uk)) {
       if (word.uk.includes("\u0301")) say(`"uk" must be without a stress mark`);
-      const key = sameWord(word.uk);
-      if (seen.has(key)) say(`is already in ${seen.get(key)}`);
-      else seen.set(key, `${file}, line ${word.line}`);
+      else if (!UKRAINIAN.test(word.uk)) say(`"uk" may only have Ukrainian letters, and one here is Latin or an invisible sign`);
+      const forms = formsOf(word.uk);
+      const known = forms.find((form) => seen.has(form));
+      if (known) say(`is already in ${seen.get(known)}`);
+      for (const form of forms) if (!seen.has(form)) seen.set(form, `${file}, line ${word.line}`);
     }
   }
   return problems;

@@ -38,6 +38,12 @@ for (const [name, from, to, expected] of [
   ["a number as a word", "дах", "12", /"uk" is missing/],
 ]) test(`finds ${name}`, () => assert.match(mistakes(GOOD.replace(from, to)).join("\n"), expected));
 test("finds a word that is there twice", () => assert.match(mistakes(GOOD + GOOD)[0], /already in words\/home.yaml, line 1/));
+for (const [first, twin] of [["м'ята", "м’ята"], ["крейцер, ґрейцар", "ґрейцар"], ["крейцер, ґрейцар", "крейцер"], ["вага", "важити,вага"], ["стосувати(ся)", "стосуватися"], ["стосувати(ся)", "стосувати"], ["на  добраніч", "на добраніч "]]) {
+  test(`"${first}" and "${twin}" are the same word`, () => assert.match(mistakes(["плац", first, twin].map((uk) => GOOD.replace("дах", `"${uk}"`)).join(""))[0], /already in words\/home.yaml, line 6/));
+}
+for (const [name, uk] of [["a Latin letter", "дaх"], ["an invisible sign", "да\u200bх"], ["another stress mark", "да\u0300х"], ["й in two signs", "и\u0306од"]]) {
+  test(`finds ${name} in a Ukrainian word`, () => assert.match(mistakes(GOOD.replace("дах", uk))[0], /only have Ukrainian letters/));
+}
 for (const [name, twin] of [["with a capital", "Дах"], ["with a stress mark", "да\u0301х"]]) {
   test(`finds a word that is there twice, once ${name}`, () => assert.match(mistakes(GOOD + GOOD.replace("дах", twin)).at(-1), /already in words\/home.yaml, line 1/));
 }
