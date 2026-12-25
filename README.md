@@ -2,6 +2,8 @@
 
 Дах – das Dach. Ukrainian words that came from German, with their sources. The site is in English, Ukrainian and German.
 
+**[Open the site](https://halyph.github.io/german-words-in-ukrainian/)**
+
 ## Edit a word
 
 Open a file in [`words/`](words) on GitHub, one file per topic, and press the pencil. The site has an edit link for each word. After you commit to `main`, a check looks for mistakes and the site updates itself in a few minutes. If there is a mistake, the site stays as it was and the check names the file and the line.
@@ -52,3 +54,7 @@ npm test
 - `site/texts.js` holds every text of the page in three languages.
 - `site/style.css` holds both looks, the town sign and the departure board.
 - `.github/workflows/site.yml` checks every change and publishes `main` to GitHub Pages.
+
+## License
+
+[MIT](LICENSE), for the code and the word list. Short quotes from dictionaries and studies belong to their authors. The fonts Fira Sans and Roboto Condensed have the SIL Open Font License.

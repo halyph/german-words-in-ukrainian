@@ -1,6 +1,7 @@
 {
   "name": "german-words-in-ukrainian",
   "private": true,
+  "license": "MIT",
   "type": "module",
   "engines": {
     "node": ">=22"
