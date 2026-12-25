@@ -22,7 +22,7 @@
   meaning: {en: porch, de: "die Vortreppe, die Veranda"}
   german_meaning: {en: "corridor, walk", uk: "коридор, хід"}
   examples:
-    - uk: Увечері ми сидимо на *ґанку*.
+    - uk: Вечорами ми сидимо на *ґанку*.
       de: Abends sitzen wir auf der Veranda.
     - de: Das Bad ist am Ende des *Gangs*.
       uk: Ванна кімната в кінці коридору.
@@ -73,7 +73,7 @@
     - uk: Картопля лежить у *льоху*.
       de: Die Kartoffeln liegen im Keller.
     - de: In meiner Socke ist ein *Loch*.
-      uk: У моїй шкарпетці діра.
+      uk: У моїй шкарпетці дірка.
   status: confirmed
   sources:
     - id: esum

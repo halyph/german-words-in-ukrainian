@@ -18,7 +18,7 @@ A word looks like this:
   status: confirmed
   route: {via: [Polish]}
   examples:
-    - uk: Увечері ми сидимо на *ґанку*.
+    - uk: Вечорами ми сидимо на *ґанку*.
       de: Abends sitzen wir auf der Veranda.
     - de: Das Bad ist am Ende des *Gangs*.
       uk: Ванна кімната в кінці коридору.
@@ -39,11 +39,11 @@ A word looks like this:
 | `status` | yes | `confirmed` or `unreliable`. Confirmed needs a source marked reliable |
 | `reason` | when unreliable | `other-origin`, `related-word`, `older-loan`, `sources-disagree` or `weak-source` |
 | `route` | no | Languages it came through and the oldest known one, `{via: [Polish], root: Latin}`. The names allowed are `ORIGINS` in [`scripts/data.mjs`](scripts/data.mjs) |
-| `examples` | no | Short sentences in `uk` and `de`, with the word between stars. When the German word means something else, one sentence for each meaning. A quote also has its `source` |
+| `examples` | no | Short sentences in `uk` and `de`, with the word between stars, in the form the sentence needs. When the German word means something else, one example for each meaning. A quote also has its `source` |
 | `note` | no | One text, or one for each language: `{en: ..., uk: ..., de: ...}` |
 | `sources` | yes | Ids from [`sources.yaml`](sources.yaml), with a link and a quote if there is one |
 
-Put a text in quotes if it has a comma, a colon or `#`, or starts with a star. Topics are in [`topics.yaml`](topics.yaml): a new topic needs a line there and a file in `words/`. A new source goes into [`sources.yaml`](sources.yaml) first: copy an existing entry.
+Put a text in quotes if it has a comma, a colon or `#`, or starts with a star, like `"*Дахи* старі."`. Topics are in [`topics.yaml`](topics.yaml): a new topic needs a line there and a file in `words/`. A new source goes into [`sources.yaml`](sources.yaml) first: copy an existing entry.
 
 ## Run it on your computer
 

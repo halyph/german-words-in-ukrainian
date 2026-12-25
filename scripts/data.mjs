@@ -1,6 +1,6 @@
 // Reads the YAML files and checks them. Used by the build and by the tests.
 import { readFileSync, readdirSync } from "node:fs";
-import { LineCounter, parseDocument } from "yaml";
+import { LineCounter, parseDocument, visit } from "yaml";
 import { plain } from "../site/search.js";
 
 export const LANGUAGES = ["en", "uk", "de"];
@@ -15,10 +15,10 @@ const isLink = (value) => isText(value) && /^https?:\/\/\S+$/.test(value);
 const isGroup = (value) => value !== null && typeof value === "object" && !Array.isArray(value);
 const list = (value) => (Array.isArray(value) ? value : value == null ? [] : [value]);
 
-/** A marked word may change its ending, and its vowel later on, but it starts like the entry: Dach, Dächer. */
+/** A form of a word keeps the consonants it starts with, or its first vowel: Dach, Dächer; reiben, gerieben; піст, посту. */
 const startsLike = (marked, entry) => entry.split(/[,+(]/).some((one) => {
-  const start = plain(one).replace(/^(der|die|das) /, "").slice(0, 2);
-  return plain(marked).startsWith(start) || plain(marked).startsWith(`ge${start}`);
+  const [start] = /^([^aeiouyаеєиіїоуюя]+|.)/.exec(plain(one).replace(/^(der|die|das) /, "")) ?? [];
+  return start !== undefined && (plain(marked).startsWith(start) || plain(marked).startsWith(`ge${start}`));
 });
 
 /** The mistakes in the example sentences of one word. */
@@ -35,15 +35,16 @@ function exampleMistakes(word) {
       const text = example[language];
       if (text.includes("\u0301")) mistakes.push(`"${text}" must be without stress marks`);
       if (!text.includes("*")) continue;
-      const [, one] = /^[^*]*\*([^*\s][^*]*)\*[^*]*$/.exec(text) ?? [];
-      if (!one) mistakes.push(`"${text}" must have one word between two stars`);
+      const [, one] = /^[^*]*(?<!\p{L})\*([^*\s]+)\*(?!\p{L})[^*]*$/u.exec(text) ?? [];
+      if (!one) mistakes.push(`"${text}" must have one whole word between two stars`);
       else if (isText(word[language]) && !startsLike(one, word[language])) mistakes.push(`"${one}" does not look like a form of "${word[language]}"`);
-      marked.add(language);
+      if (language === "uk" || !example.uk.includes("*")) marked.add(language);
     }
     if (!example.uk.includes("*") && !example.de.includes("*")) mistakes.push(`"${example.uk}" has no word between stars`);
+    else if (!example.uk.includes("*") && !word.german_meaning) mistakes.push(`"${example.uk}" needs the Ukrainian word between stars, because both words mean the same`);
   }
   if (!marked.has("uk")) mistakes.push(`no example shows the Ukrainian word between stars`);
-  if (word.german_meaning && !marked.has("de")) mistakes.push(`no example shows the German word between stars. It means something else, so it needs its own`);
+  if (word.german_meaning && !marked.has("de")) mistakes.push(`the German word means something else, so it needs an example of its own, with only the German word between stars`);
   return mistakes;
 }
 
@@ -56,6 +57,8 @@ export function read(text, file) {
     line: error.linePos?.[0].line ?? 1,
     text: `this is not valid YAML. ${error.message.split("\n")[0]}`,
   }));
+  // YAML gives a star at the start of a text its own meaning.
+  visit(document, { Alias: (_, { source, range }) => { problems.push({ file, line: lineCounter.linePos(range[0]).line, text: `put the text that starts with a star in quotes: "*${source}"` }); } });
   const lines = (document.contents?.items ?? []).map((item) => (item?.range ? lineCounter.linePos(item.range[0]).line : 1));
   return { value: problems.length ? null : document.toJS(), lines, problems };
 }

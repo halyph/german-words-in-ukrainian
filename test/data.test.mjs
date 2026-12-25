@@ -53,9 +53,20 @@ for (const [name, text, expected] of [
   ["with another word marked", WITH(["*Кіт* на даху.", CAT[1]]), /"Кіт" does not look like a form of "дах"/],
   ["with a stress mark", WITH(["Кіт на *даху\u0301*.", CAT[1]]), /without stress marks/],
   ["that is there twice", WITH(CAT, CAT), /already an example of дах/],
-  ["only for one of two meanings", WITH([CAT[0], "Die Katze schläft oben."]).replace("{en: roof}", "{en: roof, de: Haus}\n  german_meaning: {en: top, uk: верх}"), /no example shows the German word/],
+  ["only for one of two meanings", WITH([CAT[0], "Die Katze schläft oben."]).replace("{en: roof}", "{en: roof, de: Haus}\n  german_meaning: {en: top, uk: верх}"), /needs an example of its own/],
+  ["with both words marked, although they mean different things", WITH(CAT).replace("{en: roof}", "{en: roof, de: Haus}\n  german_meaning: {en: top, uk: верх}"), /needs an example of its own/],
+  ["with only the German word marked, although both mean the same", WITH(CAT, ["Дім без даху.", "Ein Haus ohne *Dach*."]), /needs the Ukrainian word between stars/],
+  ["with half a word marked", WITH(["Кіт на *дах*у.", CAT[1]]), /one whole word/],
+  ["with several words marked", WITH(["Кіт на *даху спить*.", CAT[1]]), /one whole word/],
+  ["that starts with a star, without quotes", GOOD.replace("  status:", "  examples:\n    - uk: *Дахи!*\n      de: Die Dächer!\n  status:"), /^5 put the text that starts with a star in quotes/],
 ]) test(`finds an example ${name}`, () => assert.match(mistakes(text).join("\n"), expected));
 
+test("a form of the word may change its vowel or add ge-", () => {
+  for (const [uk, de, one, other] of [["піст", "das Fasten", "посту", "Fastens"], ["лишати", "lassen", "лишив", "ließ"], ["вербувати", "werben", "вербує", "geworben"], ["важити", "wägen, wiegen", "важить", "wog"]]) {
+    const text = WITH([`Слово *${one}*.`, `Wort *${other}*.`]).replace("uk: дах", `uk: ${uk}`).replace("de: das Dach", `de: "${de}"`);
+    assert.deepEqual(mistakes(text), []);
+  }
+});
 test("the CSV file shows examples without stars", () => {
   const { words } = wordsFrom(WITH(CAT), "home");
   assert.match(csv({ topics, sources, words }), /,Кіт спить на даху\.,Die Katze schläft auf dem Dach\.\r\n$/);
