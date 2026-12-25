@@ -117,6 +117,7 @@ export function check({ topics, sources, words, problems: found = [] }) {
     }
     if (sourcesKnown && word.status === "confirmed" && !cited.some((source) => sources[source?.id]?.reliable)) say("a confirmed word needs a source marked reliable");
     if (isText(word.uk)) {
+      if (word.uk.includes("\u0301")) say(`"uk" must be without a stress mark`);
       const key = sameWord(word.uk);
       if (seen.has(key)) say(`is already in ${seen.get(key)}`);
       else seen.set(key, `${file}, line ${word.line}`);

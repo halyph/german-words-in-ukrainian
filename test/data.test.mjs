@@ -34,11 +34,12 @@ for (const [name, from, to, expected] of [
   ["an unreliable word without a reason", "confirmed", "unreliable", /"reason"/],
   ["a different German meaning without translations", "meaning: {en: roof}", "meaning: {en: roof}\n  german_meaning: {en: top}", /"german_meaning" needs "uk"/],
   ["an unknown language in the route", "sources:", "route: {via: [Klingon]}\n  sources:", /Klingon/],
+  ["a stress mark", "дах", "да\u0301х", /without a stress mark/],
   ["a number as a word", "дах", "12", /"uk" is missing/],
 ]) test(`finds ${name}`, () => assert.match(mistakes(GOOD.replace(from, to)).join("\n"), expected));
 test("finds a word that is there twice", () => assert.match(mistakes(GOOD + GOOD)[0], /already in words\/home.yaml, line 1/));
 for (const [name, twin] of [["with a capital", "Дах"], ["with a stress mark", "да\u0301х"]]) {
-  test(`finds a word that is there twice, once ${name}`, () => assert.match(mistakes(GOOD + GOOD.replace("дах", twin))[0], /already in words\/home.yaml, line 1/));
+  test(`finds a word that is there twice, once ${name}`, () => assert.match(mistakes(GOOD + GOOD.replace("дах", twin)).at(-1), /already in words\/home.yaml, line 1/));
 }
 test("finds a word that is in two topics", () => {
   const words = ["home", "food"].flatMap((topic) => wordsFrom(GOOD, topic).words);
