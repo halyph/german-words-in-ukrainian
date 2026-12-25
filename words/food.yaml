@@ -1,0 +1,500 @@
+- uk: картопля
+  de: die Kartoffel
+  meaning: {en: potato}
+  status: confirmed
+  route: {via: [Polish, Russian], root: Italian}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/картопля"
+      says: "через російську і польську мови запозичено з німецької"
+    - id: besters-dilger-2002
+
+- uk: цукор
+  de: der Zucker
+  meaning: {en: sugar}
+  status: confirmed
+  route: {via: [Polish], root: Italian}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/цукор"
+      says: "запозичене з німецької мови через посередництво польської"
+    - id: popular-articles
+    - id: blog-glossary
+
+- uk: цибуля
+  de: die Zwiebel
+  meaning: {en: onion}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/цибуля"
+      says: "через посередництво польської та німецької мов (свн. zibolle, zebulle"
+    - id: popular-articles
+    - id: blog-glossary
+
+- uk: кмин
+  de: der Kümmel
+  meaning: {en: caraway}
+  status: confirmed
+  route: {via: [Polish], root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/кмин"
+      says: "запозичено з німецької мови (у східнослов'янські мови, можливо, за західнослов'янським посередництвом, зокрема польським)"
+    - id: besters-dilger-2002
+
+- uk: шинка
+  de: der Schinken
+  meaning: {en: ham}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/шинка"
+      says: "запозичення з німецької мови"
+    - id: blog-glossary
+
+- uk: смалець
+  de: das Schmalz
+  meaning: {en: lard}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/смалець"
+      says: "запозичення з польської мови; походить від двн. свн. smalz"
+    - id: besters-dilger-2002
+
+- uk: шніцель
+  de: das Schnitzel
+  meaning: {en: schnitzel}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/шніцель"
+      says: "запозичення з німецької мови"
+    - id: lutsenko-2024
+    - id: everest
+
+- uk: вафля
+  de: die Waffel
+  meaning: {en: "waffle, wafer"}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/вафля"
+      says: "запозичення з німецької мови"
+    - id: besters-dilger-2002
+    - id: popular-articles
+
+- uk: штрудель
+  de: der Strudel
+  meaning: {en: strudel}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/штрудель"
+      says: "запозичення з польської мови; походять від нвн. Strúdel"
+    - id: everest
+    - id: besters-dilger-2002
+
+- uk: марципан
+  de: das Marzipan
+  meaning: {en: marzipan}
+  status: confirmed
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/марципан"
+      says: "запозичено з італійської мови, очевидно, через посередництво німецької (н. Márzipán)"
+    - id: popular-articles
+    - id: galician-dictionary
+
+- uk: бутерброд
+  de: das Butterbrot
+  meaning: {en: open sandwich, de: das belegte Brot}
+  german_meaning: {en: only bread and butter, uk: хліб з маслом}
+  status: confirmed
+  route: {via: [Russian], root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/бутерброд"
+      says: "запозичено через російську мову з німецької"
+    - id: popular-articles
+
+- uk: кнедлі
+  de: der Knödel
+  meaning: {en: dumplings}
+  status: confirmed
+  sources:
+    - id: blog-glossary
+    - id: hvozdyak-2016
+
+- uk: кольрабі
+  de: der Kohlrabi
+  meaning: {en: kohlrabi}
+  status: confirmed
+  route: {via: [Russian]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/кольрабі"
+      says: "очевидно, запозичено з російської мови; походить від нім. Kohlrabi"
+    - id: lutsenko-2024
+
+- uk: шпинат
+  de: der Spinat
+  meaning: {en: spinach}
+  status: confirmed
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/шпинат"
+      says: "запозичення з німецької мови"
+    - id: prokopchuk-prymak
+    - id: besters-dilger-2002
+
+- uk: селера
+  de: der Sellerie
+  meaning: {en: celery}
+  status: unreliable
+  reason: other-origin
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/селера"
+      says: "запозичення з польської і російської мов; виводиться від гол. selderij, яке через н. Sellerie"
+    - id: blog-glossary
+
+- uk: трюфель
+  de: die Trüffel
+  meaning: {en: truffle}
+  status: confirmed
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/трюфель"
+      says: "запозичення з німецької мови"
+    - id: besters-dilger-2002
+
+- uk: шпрот
+  de: die Sprotte
+  meaning: {en: sprat}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/шпрот"
+      says: "запозичення з німецької мови"
+    - id: besters-dilger-2002
+
+- uk: форель
+  de: die Forelle
+  meaning: {en: trout}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/форель"
+      says: "запозичення з німецької мови"
+    - id: lutsenko-2024
+
+- uk: глінтвейн
+  de: der Glühwein
+  meaning: {en: mulled wine}
+  status: unreliable
+  reason: weak-source
+  sources:
+    - id: wiktionary
+
+- uk: меляса
+  de: die Melasse
+  meaning: {en: molasses}
+  status: unreliable
+  reason: sources-disagree
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/меляса"
+      says: "через посередництво французької і, можливо, німецької мов (фр. mélasse"
+    - id: blog-glossary
+
+- uk: смак
+  de: der Geschmack
+  meaning: {en: taste}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/смак"
+      says: "запозичення з польської мови; походить від двн. свн. smac"
+    - id: lutsenko-2024
+    - id: prokopchuk-prymak
+    - id: besters-dilger-2002
+    - id: blog-glossary
+
+- uk: смакувати
+  de: schmecken
+  meaning: {en: "to taste good, to savour"}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/смакувати"
+      says: "запозичення з польської мови; походить від двн. свн. smac"
+    - id: blog-glossary
+
+- uk: смачний
+  de: schmackhaft
+  meaning: {en: tasty}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/смачний"
+      says: "запозичення з польської мови; походить від двн. свн. smac"
+    - id: blog-glossary
+
+- uk: куштувати
+  de: kosten
+  meaning: {en: "to taste, to try"}
+  status: unreliable
+  reason: other-origin
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/куштувати"
+      says: "очевидно, через польську мову запозичено з латинської"
+    - id: wiktionary
+    - id: blog-glossary
+
+- uk: родзинка
+  de: die Rosine
+  meaning: {en: raisin}
+  status: confirmed
+  route: {via: [Polish], root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/родзинка"
+      says: "через польське посередництво запозичено з німецької мови"
+    - id: lutsenko-2024
+
+- uk: бровар
+  de: der Brauer
+  meaning: {en: brewery, de: die Brauerei}
+  german_meaning: {en: brewer, uk: пивовар}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/бровар"
+      says: "давнє запозичення (мабуть, через польське посередництво) з німецької мови"
+    - id: lutsenko-2024
+    - id: prokopchuk-prymak
+    - id: blog-glossary
+
+- uk: броварня
+  de: die Brauerei
+  meaning: {en: brewery}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/броварня"
+      says: "давнє запозичення (мабуть, через польське посередництво) з німецької мови"
+    - id: blog-glossary
+
+- uk: шинок
+  de: die Schenke
+  meaning: {en: tavern}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/шинок"
+      says: "запозичене з німецької мови, частково за польським посередництвом"
+    - id: encyclopedia
+    - id: blog-glossary
+
+- uk: шинкар
+  de: der Schenk
+  meaning: {en: tavern keeper}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/шинкар"
+      says: "запозичене з німецької мови, частково за польським посередництвом"
+    - id: blog-glossary
+
+- uk: піст
+  de: das Fasten
+  meaning: {en: fast}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/піст"
+    - id: lutsenko-2024
+
+- uk: морква
+  de: die Möhre
+  meaning: {en: carrot}
+  status: unreliable
+  reason: sources-disagree
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/морква"
+      says: "псл. *mьrky, род. в. *mъrkъve"
+    - id: prokopchuk-prymak
+    - id: besters-dilger-2002
+
+- uk: скиба
+  de: die Scheibe
+  meaning: {en: slice, de: "die Scheibe (Brot), die Schnitte"}
+  german_meaning: {en: "disc, slice, pane", uk: "диск, шайба, скибка"}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/скиба"
+      says: "запозичення з давньоверхньонімецької мови, у східнослов'янські через польську"
+    - id: lutsenko-2024
+
+- uk: олія
+  de: das Öl
+  meaning: {en: oil}
+  status: unreliable
+  reason: other-origin
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/олія"
+    - id: blog-glossary
+
+- uk: оцет
+  de: der Essig
+  meaning: {en: vinegar}
+  status: unreliable
+  reason: older-loan
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/оцет"
+      says: "псл. ocьtъ, запозичене, очевидно, з готської мови"
+    - id: blog-glossary
+
+- uk: вермут
+  de: der Wermut
+  meaning: {en: vermouth}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/вермут"
+      says: "запозичення з німецької мови"
+    - id: wiktionary
+
+- uk: лакриця
+  de: die Lakritze
+  meaning: {en: liquorice}
+  status: confirmed
+  route: {root: Greek}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/лакриця"
+      says: "запозичення з німецької мови"
+    - id: wiktionary
+
+- uk: торт
+  de: die Torte
+  meaning: {en: "cake, gateau"}
+  status: confirmed
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/торт"
+      says: "очевидно, через посередництво німецької мови (н. Torte) запозичено з італійської"
+    - id: wiktionary
+
+- uk: трактир
+  de: traktieren
+  meaning: {en: inn, de: die Schenke}
+  german_meaning: {en: "to treat to food; to pester", uk: "пригощати; діймати"}
+  status: confirmed
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/трактир"
+      says: "через посередництво польської мови запозичено з німецької"
+    - id: wiktionary
+
+- uk: трунок
+  de: der Trunk
+  meaning: {en: "drink, liquor"}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/трунок"
+      says: "запозичення з польської мови; походить від нвн. Trunk"
+
+- uk: фенхель
+  de: der Fenchel
+  meaning: {en: fennel}
+  status: confirmed
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/фенхель"
+      says: "запозичення з німецької мови"
+    - id: wiktionary
+
+- uk: цукерка
+  de: der Zucker
+  meaning: {en: sweet, de: das Bonbon}
+  german_meaning: {en: sugar, uk: цукор}
+  status: confirmed
+  route: {via: [Polish], root: Italian}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/цукерка"
+      says: "запозичене з німецької мови через посередництво польської"
+
+- uk: розбрат
+  de: der Rostbraten
+  meaning: {en: roast beef dish}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/розбрат"
+      says: "запозичення з німецької мови"
+    - id: wiktionary
+
+- uk: розмарин
+  de: der Rosmarin
+  meaning: {en: rosemary}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/розмарин"
+      says: "запозичено через німецьке посередництво (н. Rîsmarin"
+
+- uk: форшмак
+  de: der Vorschmack
+  meaning: {en: chopped herring starter, de: der gehackte Hering}
+  german_meaning: {en: foretaste, uk: "передчуття, перше враження"}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/форшмак"
+      says: "запозичення з німецької мови"
+
+- uk: шрот
+  de: das Schrot
+  meaning: {en: coarse meal}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/шрот"
+      says: "запозичення з німецької мови"
+
+- uk: шпик
+  de: der Speck
+  meaning: {en: "pork fat, bacon"}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/шпик"
+      says: "запозичене з німецької мови (можливо, за посередництвом польської)"

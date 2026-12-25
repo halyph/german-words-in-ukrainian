@@ -1,0 +1,1184 @@
+- uk: цегла
+  de: der Ziegel
+  meaning: {en: brick}
+  status: confirmed
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/цегла"
+      says: "запозичення з німецької мови"
+    - id: besters-dilger-2002
+    - id: popular-articles
+    - id: blog-glossary
+
+- uk: "цегельня, цеглярня"
+  de: die Ziegelei
+  meaning: {en: brickworks}
+  status: confirmed
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/цегельня"
+      says: "запозичення з німецької мови"
+    - id: blog-glossary
+
+- uk: цемент
+  de: der Zement
+  meaning: {en: cement}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/цемент"
+      says: "запозичення з німецької мови"
+    - id: encyclopedia
+
+- uk: муляр
+  de: der Maurer
+  meaning: {en: bricklayer}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/муляр"
+      says: "запозичення з польської мови; походить від свн. murære"
+    - id: encyclopedia
+    - id: prokopchuk-prymak
+    - id: besters-dilger-2002
+
+- uk: мур
+  de: die Mauer
+  meaning: {en: stone wall}
+  status: confirmed
+  route: {via: [Polish], root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/мур"
+      says: "через посередництво польської мови запозичено з середньоверхньонімецької"
+    - id: besters-dilger-2002
+    - id: blog-glossary
+
+- uk: маляр
+  de: der Maler
+  meaning: {en: house painter}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/маляр"
+      says: "через польське посередництво запозичено з німецької мови"
+    - id: encyclopedia
+    - id: besters-dilger-2002
+    - id: blog-glossary
+
+- uk: малювати
+  de: malen
+  meaning: {en: "to draw, to paint"}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/малювати"
+      says: "запозичено з німецької мови (можливо, через посередництво польської)"
+    - id: encyclopedia
+    - id: blog-glossary
+
+- uk: фарба
+  de: die Farbe
+  meaning: {en: "paint, colour"}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/фарба"
+      says: "запозичення з німецької мови"
+    - id: prokopchuk-prymak
+    - id: besters-dilger-2002
+    - id: hvozdyak-2016
+    - id: popular-articles
+
+- uk: барва
+  de: die Farbe
+  meaning: {en: colour}
+  status: confirmed
+  route: {via: [Polish, Slovak]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/барва"
+      says: "через польське і словацьке посередництво запозичено з середньоверхньонімецької мови"
+    - id: encyclopedia
+    - id: lutsenko-2024
+
+- uk: слюсар
+  de: der Schlosser
+  meaning: {en: "metalworker, fitter"}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/слюсар"
+      says: "через польське посередництво запозичено з німецької мови"
+    - id: lutsenko-2024
+    - id: prokopchuk-prymak
+    - id: besters-dilger-2002
+    - id: popular-articles
+
+- uk: майстер
+  de: der Meister
+  meaning: {en: "master, craftsman"}
+  status: confirmed
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/майстер"
+      says: "запозичення з німецької мови"
+    - id: lutsenko-2024
+    - id: prokopchuk-prymak
+    - id: besters-dilger-2002
+    - id: popular-articles
+
+- uk: верстат
+  de: die Werkstatt
+  meaning: {en: "machine tool, workbench", de: "die Werkzeugmaschine, die Werkbank"}
+  german_meaning: {en: workshop, uk: майстерня}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/верстат"
+      says: "запозичення з польської мови; походить від нвн. Wérkstatt"
+    - id: encyclopedia
+    - id: lutsenko-2024
+    - id: prokopchuk-prymak
+    - id: besters-dilger-2002
+    - id: popular-articles
+
+- uk: дріт
+  de: der Draht
+  meaning: {en: wire}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/дріт"
+      says: "запозичене з німецької мови через польське посередництво"
+    - id: encyclopedia
+    - id: lutsenko-2024
+    - id: besters-dilger-2002
+    - id: blog-glossary
+
+- uk: бляха
+  de: das Blech
+  meaning: {en: sheet metal}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/бляха"
+      says: "через польську мову запозичено з німецької"
+    - id: besters-dilger-2002
+    - id: blog-glossary
+
+- uk: бляшаний
+  de: blechern
+  meaning: {en: made of sheet metal}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/бляшаний"
+      says: "через польську мову запозичено з німецької"
+    - id: blog-glossary
+
+- uk: шруб
+  de: die Schraube
+  meaning: {en: screw}
+  status: confirmed
+  route: {root: Arabic}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/шруб"
+      says: "запозичення з німецької мови"
+    - id: lutsenko-2024
+
+- uk: гвинт
+  de: das Gewinde
+  meaning: {en: "screw, propeller", de: "die Schraube, der Propeller"}
+  german_meaning: {en: thread of a screw, uk: різьба}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/гвинт"
+      says: "запозичення з польської мови; походить від нвн. Gewínde"
+    - id: prokopchuk-prymak
+    - id: popular-articles
+
+- uk: шайба
+  de: die Scheibe
+  meaning: {en: "washer, puck", de: "die Unterlegscheibe, der Puck"}
+  german_meaning: {en: "disc, slice, pane", uk: "диск, скибка, шибка"}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/шайба"
+      says: "запозичення з німецької мови"
+    - id: lutsenko-2024
+    - id: besters-dilger-2002
+
+- uk: шина
+  de: die Schiene
+  meaning: {en: "tyre; splint", de: "der Reifen, die Schiene (Medizin)"}
+  german_meaning: {en: rail, uk: рейка}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/шина"
+      says: "запозичення з німецької мови"
+    - id: lutsenko-2024
+    - id: besters-dilger-2002
+
+- uk: гак
+  de: der Haken
+  meaning: {en: hook}
+  status: confirmed
+  route: {via: [Russian]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/гак"
+      says: "запозичено з середньоверхньонімецької, в російську – з голландської (гол. hack)"
+    - id: lutsenko-2024
+    - id: besters-dilger-2002
+    - id: hvozdyak-2016
+    - id: blog-glossary
+
+- uk: шліфувати
+  de: schleifen
+  meaning: {en: "to grind, to polish"}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/шліфувати"
+      says: "запозичене з німецької мови, можливо, за посередництвом польської"
+    - id: lutsenko-2024
+    - id: besters-dilger-2002
+
+- uk: рихтувати
+  de: richten
+  meaning: {en: "to straighten, to prepare"}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/рихтувати"
+      says: "запозичення з німецької мови"
+    - id: lutsenko-2024
+    - id: everest
+
+- uk: рашпіль
+  de: die Raspel
+  meaning: {en: rasp}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/рашпіль"
+      says: "запозичення з німецької мови"
+    - id: lutsenko-2024
+    - id: hvozdyak-2016
+
+- uk: рубанок
+  de: die Raubank
+  meaning: {en: hand plane}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/рубанок"
+      says: "запозичення з німецької мови"
+    - id: lutsenko-2024
+    - id: popular-articles
+
+- uk: фуганок
+  de: die Fugebank
+  meaning: {en: jointer plane}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/фуганок"
+      says: "видозмінене запозичення з німецької мови"
+    - id: blog-glossary
+
+- uk: лобзик
+  de: die Laubsäge
+  meaning: {en: "fretsaw, jigsaw"}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/лобзик"
+      says: "запозичення з німецької мови"
+    - id: lutsenko-2024
+
+- uk: струбцина
+  de: die Schraubzwinge
+  meaning: {en: clamp}
+  status: confirmed
+  route: {via: [Russian]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/струбцина"
+      says: "очевидно, запозичення з російської мови"
+    - id: encyclopedia
+
+- uk: цанга
+  de: die Zange
+  meaning: {en: collet, de: die Spannzange}
+  german_meaning: {en: pliers, uk: "щипці, кліщі"}
+  status: confirmed
+  sources:
+    - id: encyclopedia
+
+- uk: шабер
+  de: der Schaber
+  meaning: {en: scraper}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/шабер"
+      says: "запозичення з німецької мови"
+    - id: lutsenko-2024
+
+- uk: шпатель
+  de: der Spatel
+  meaning: {en: "spatula, filling knife"}
+  status: confirmed
+  route: {root: Italian}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/шпатель"
+      says: "запозичення з німецької мови"
+    - id: lutsenko-2024
+
+- uk: штихель
+  de: der Stichel
+  meaning: {en: engraver's burin}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/штихель"
+      says: "запозичення з німецької мови"
+    - id: lutsenko-2024
+
+- uk: шліц
+  de: der Schlitz
+  meaning: {en: "slot; vent in clothes"}
+  status: confirmed
+  sources:
+    - id: lutsenko-2024
+    - id: everest
+
+- uk: шпиндель
+  de: die Spindel
+  meaning: {en: spindle}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/шпиндель"
+      says: "запозичення з німецької мови"
+    - id: lutsenko-2024
+    - id: hvozdyak-2016
+
+- uk: цапфа
+  de: der Zapfen
+  meaning: {en: "trunnion, pivot"}
+  status: confirmed
+  sources:
+    - id: lutsenko-2024
+
+- uk: клапан
+  de: die Klappe
+  meaning: {en: valve, de: das Ventil}
+  german_meaning: {en: flap, uk: "заслінка, відкидна кришка"}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/клапан"
+      says: "запозичення з німецької мови"
+    - id: encyclopedia
+    - id: lutsenko-2024
+
+- uk: букса
+  de: die Buchse
+  meaning: {en: axle box, de: die Achsbuchse}
+  german_meaning: {en: "bushing, socket", uk: "втулка, розетка"}
+  status: confirmed
+  route: {via: [Polish, Russian]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/букса"
+      says: "запозичене через польське і російське посередництво з німецької мови"
+    - id: encyclopedia
+
+- uk: пломба
+  de: die Plombe
+  meaning: {en: "seal; tooth filling"}
+  status: confirmed
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/пломба"
+      says: "запозичення з німецької мови"
+    - id: encyclopedia
+
+- uk: гільза
+  de: die Hülse
+  meaning: {en: "cartridge case, sleeve"}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/гільза"
+      says: "запозичення з німецької мови"
+    - id: lutsenko-2024
+
+- uk: люфт
+  de: die Luft
+  meaning: {en: play in a mechanism, de: das Spiel (Technik)}
+  german_meaning: {en: air, uk: повітря}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/люфт"
+      says: "запозичення з німецької мови (у значеннях"
+    - id: lutsenko-2024
+    - id: popular-articles
+
+- uk: дюбель
+  de: der Dübel
+  meaning: {en: wall plug}
+  status: confirmed
+  sources:
+    - id: lutsenko-2024
+
+- uk: циркуль
+  de: der Zirkel
+  meaning: {en: compasses (drawing)}
+  status: confirmed
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/циркуль"
+      says: "запозичення з німецької мови"
+    - id: lutsenko-2024
+
+- uk: кран
+  de: der Kran
+  meaning: {en: "crane; tap"}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/кран"
+      says: "запозичення з німецької мови"
+    - id: popular-articles
+  note:
+    en: "Only in the sense \"crane\". A water tap is \"der Hahn\" in German."
+    uk: "Лише у значенні «підіймальний кран». Водопровідний кран німецькою – der Hahn."
+    de: "Nur im Sinn von Hebekran. Der Wasserhahn heißt auf Ukrainisch auch «кран»."
+
+- uk: штанга
+  de: die Stange
+  meaning: {en: "barbell, goalpost, rod"}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/штанга"
+      says: "запозичення з німецької мови"
+    - id: popular-articles
+
+- uk: шнур
+  de: die Schnur
+  meaning: {en: cord}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/шнур"
+      says: "запозичене з німецької мови, можливо, за посередництвом польської"
+    - id: lutsenko-2024
+
+- uk: шифер
+  de: der Schiefer
+  meaning: {en: slate roofing}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/шифер"
+      says: "запозичення з німецької мови"
+    - id: hvozdyak-2016
+    - id: popular-articles
+
+- uk: пензель
+  de: der Pinsel
+  meaning: {en: paintbrush}
+  status: confirmed
+  route: {via: [Polish], root: Arabic}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/пензель"
+      says: "запозичення з польської мови; походить від свн. pensel"
+    - id: blog-glossary
+
+- uk: байц
+  de: die Beize
+  meaning: {en: "wood stain, mordant"}
+  status: confirmed
+  sources:
+    - id: lutsenko-2024
+  note:
+    en: "Lutsenko records the form байца."
+    uk: "Луценко наводить форму «байца»."
+    de: "Luzenko nennt die Form «байца»."
+
+- uk: фреза
+  de: die Fräse
+  meaning: {en: milling cutter}
+  status: unreliable
+  reason: sources-disagree
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/фреза"
+      says: "запозичення з французької мови"
+    - id: hvozdyak-2016
+
+- uk: бормашина
+  de: die Bohrmaschine
+  meaning: {en: dentist's drill, de: der Zahnarztbohrer}
+  german_meaning: {en: any power drill, uk: дриль}
+  status: confirmed
+  sources:
+    - id: hvozdyak-2016
+
+- uk: гартувати
+  de: härten
+  meaning: {en: "to temper, to harden"}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/гартувати"
+      says: "запозичено з німецької мови, можливо, через польську"
+    - id: blog-glossary
+
+- uk: гарт
+  de: die Härte
+  meaning: {en: "tempering; toughness"}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/гарт"
+      says: "запозичено з німецької мови, можливо, через польську"
+    - id: lutsenko-2024
+    - id: blog-glossary
+
+- uk: форшлаг
+  de: der Vorschlag
+  meaning: {en: grace note (music), de: der Vorschlag (Musik)}
+  german_meaning: {en: proposal, uk: пропозиція}
+  status: confirmed
+  sources:
+    - id: lutsenko-2024
+
+- uk: помпа
+  de: die Pumpe
+  meaning: {en: pump}
+  status: unreliable
+  reason: other-origin
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/помпа"
+      says: "через польське посередництво запозичено з італійської або французької мови"
+    - id: blog-glossary
+
+- uk: фальц
+  de: der Falz
+  meaning: {en: "fold, rebate"}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/фальц"
+      says: "запозичення з німецької мови"
+    - id: encyclopedia
+
+- uk: штемпель
+  de: der Stempel
+  meaning: {en: "stamp, postmark"}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/штемпель"
+      says: "запозичення з німецької мови"
+    - id: encyclopedia
+    - id: besters-dilger-2002
+
+- uk: кермо
+  de: die Kehre
+  meaning: {en: steering wheel, de: das Lenkrad}
+  german_meaning: {en: "sharp turn, sweeping", uk: крутий поворот}
+  status: unreliable
+  reason: other-origin
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/кермо"
+      says: "запозиченою основою дієслова керувати"
+    - id: blog-glossary
+
+- uk: гальмо
+  de: hemmen
+  meaning: {en: brake, de: die Bremse}
+  german_meaning: {en: "to hinder, to restrain", uk: "гальмувати, стримувати"}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/гальмо"
+      says: "очевидно, запозичення з давньо- чи середньоверхньонімецької мови"
+    - id: blog-glossary
+  note:
+    en: "From Old High German *hamal, a hobble for animals."
+    uk: "Від давньоверхньонімецького *hamal – «путо для тварин»."
+    de: "Von althochdeutsch *hamal, einer Fußfessel für Tiere."
+
+- uk: тесляр
+  de: der Tischler
+  meaning: {en: carpenter, de: der Zimmermann}
+  german_meaning: {en: joiner, uk: столяр}
+  status: unreliable
+  reason: other-origin
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/тесляр"
+    - id: blog-glossary
+
+- uk: струм
+  de: der Strom
+  meaning: {en: electric current}
+  status: unreliable
+  reason: other-origin
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/струм"
+      says: "псл. *strumy/strumę (род. в. strumene)"
+    - id: blog-glossary
+
+- uk: апарат
+  de: der Apparat
+  meaning: {en: "apparatus, device"}
+  status: confirmed
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/апарат"
+      says: "запозичено з німецької мови"
+    - id: wiktionary
+
+- uk: бетон
+  de: der Beton
+  meaning: {en: concrete}
+  status: confirmed
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/бетон"
+      says: "запозичено з німецької мови"
+    - id: wiktionary
+
+- uk: бор
+  de: der Bohrer
+  meaning: {en: dental burr, de: der Zahnbohrer}
+  german_meaning: {en: drill, uk: свердло}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/бор"
+      says: "запозичення з німецької мови"
+    - id: wiktionary
+
+- uk: вальцювати
+  de: walzen
+  meaning: {en: to roll (metal)}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/вальцювати"
+      says: "запозичення з німецької мови"
+
+- uk: верстак
+  de: die Werkstatt
+  meaning: {en: workbench, de: die Werkbank}
+  german_meaning: {en: workshop, uk: майстерня}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/верстак"
+      says: "запозичення з польської мови; походить від нвн. Wérkstatt"
+    - id: wiktionary
+
+- uk: глазур
+  de: die Glasur
+  meaning: {en: "glaze, icing"}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/глазур"
+      says: "запозичення з німецької мови"
+    - id: wiktionary
+
+- uk: груба
+  de: die Grube
+  meaning: {en: stove, de: der Ofen}
+  german_meaning: {en: "pit, mine", uk: "яма, шахта"}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/груба"
+      says: "запозичення з польської мови; походить від нвн. Grúbe"
+    - id: wiktionary
+
+- uk: ґаблі
+  de: die Gabel
+  meaning: {en: pitchfork (dialect), de: die Heugabel}
+  german_meaning: {en: fork, uk: виделка}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/ґаблі"
+      says: "запозичено з німецької мови, очевидно, через польське посередництво"
+    - id: wiktionary
+
+- uk: клямра
+  de: die Klammer
+  meaning: {en: "cramp iron, clamp"}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/клямра"
+      says: "запозичення з німецької мови"
+
+- uk: лимпач
+  de: der Lehmpatzen
+  meaning: {en: mud brick, de: der Lehmziegel}
+  german_meaning: {en: lump of clay, uk: грудка глини}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/лимпач"
+      says: "запозичення з німецької мови"
+    - id: wiktionary
+
+- uk: лінза
+  de: die Linse
+  meaning: {en: lens, de: die Linse (Optik)}
+  german_meaning: {en: "lens; lentil", uk: "лінза; сочевиця"}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/лінза"
+      says: "запозичення з німецької мови"
+    - id: wiktionary
+
+- uk: масштаб
+  de: der Maßstab
+  meaning: {en: scale}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/масштаб"
+      says: "запозичення з німецької мови"
+    - id: wiktionary
+
+- uk: матриця
+  de: die Matrize
+  meaning: {en: "matrix, die"}
+  status: confirmed
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/матриця"
+      says: "через посередництво німецької мови (н. Matríze) запозичено з французької"
+    - id: wiktionary
+
+- uk: мотор
+  de: der Motor
+  meaning: {en: motor}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/мотор"
+      says: "запозичення з німецької мови"
+    - id: wiktionary
+
+- uk: планка
+  de: die Planke
+  meaning: {en: "slat, plank"}
+  status: confirmed
+  route: {root: French}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/планка"
+      says: "запозичення з німецької мови"
+    - id: wiktionary
+
+- uk: полірувати
+  de: polieren
+  meaning: {en: to polish}
+  status: confirmed
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/полірувати"
+      says: "запозичення з німецької мови"
+    - id: wiktionary
+
+- uk: стелаж
+  de: die Stellage
+  meaning: {en: shelving}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/стелаж"
+      says: "запозичення з німецької мови"
+    - id: wiktionary
+
+- uk: техніка
+  de: die Technik
+  meaning: {en: "technology; technique; machinery"}
+  status: confirmed
+  route: {root: Greek}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/техніка"
+      says: "запозичене з новолатинської мови через німецьку (нім. Téchnik"
+    - id: wiktionary
+
+- uk: торф
+  de: der Torf
+  meaning: {en: peat}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/торф"
+      says: "запозичення з німецької мови"
+    - id: wiktionary
+
+- uk: флігель
+  de: der Flügel
+  meaning: {en: side wing of a building, de: der Seitenflügel (Gebäude)}
+  german_meaning: {en: "wing; grand piano", uk: "крило; рояль"}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/флігель"
+      says: "запозичення з німецької мови"
+    - id: wiktionary
+
+- uk: хвіртка
+  de: das Pförtchen
+  meaning: {en: garden gate, de: die Gartenpforte}
+  german_meaning: {en: little gate, uk: маленькі ворота}
+  status: confirmed
+  route: {via: [Polish], root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/хвіртка"
+      says: "запозичене з німецької мови (можливо, через посередництво польської)"
+    - id: wiktionary
+
+- uk: центрифуга
+  de: die Zentrifuge
+  meaning: {en: centrifuge}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/центрифуга"
+      says: "запозичення з німецької мови"
+    - id: wiktionary
+
+- uk: шаблон
+  de: die Schablone
+  meaning: {en: "template, stencil"}
+  status: confirmed
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/шаблон"
+      says: "запозичення з німецької мови"
+    - id: wiktionary
+
+- uk: шарнір
+  de: das Scharnier
+  meaning: {en: "hinge, joint"}
+  status: confirmed
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/шарнір"
+      says: "запозичене (через німецьке посередництво, н. Scharnier) з французької мови"
+    - id: wiktionary
+
+- uk: шкала
+  de: die Skala
+  meaning: {en: scale (of a gauge)}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/шкала"
+      says: "запозичене, очевидно, за німецьким посередництвом (н. Skala, Skale"
+    - id: wiktionary
+
+- uk: шпунт
+  de: der Spund
+  meaning: {en: tongue (of a board), de: "die Spundung, die Feder"}
+  german_meaning: {en: bung, uk: "чіп, затичка"}
+  status: confirmed
+  route: {root: Italian}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/шпунт"
+      says: "запозичення з німецької мови"
+
+- uk: штепсель
+  de: der Stöpsel
+  meaning: {en: electric plug, de: der Stecker}
+  german_meaning: {en: "stopper, plug", uk: "затичка, корок"}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/штепсель"
+      says: "запозичення з німецької мови"
+    - id: wiktionary
+
+- uk: шурувати
+  de: schüren
+  meaning: {en: "to scrub; to stoke a fire", de: "schrubben, schüren"}
+  german_meaning: {en: "to stoke, to stir up", uk: "підкладати в піч, розпалювати"}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/шурувати"
+      says: "запозичення з німецької мови"
+    - id: wiktionary
+
+- uk: бинда
+  de: die Binde
+  meaning: {en: ribbon (dialect), de: das Band}
+  german_meaning: {en: "bandage; sanitary towel", uk: "бинт, пов'язка"}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/бинда"
+      says: "через польську мову запозичено з німецької"
+
+- uk: дратва
+  de: der Draht
+  meaning: {en: shoemaker's thread, de: der Schusterdraht}
+  german_meaning: {en: wire, uk: дріт}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/дратва"
+      says: "запозичення з польської мови; походить від свн. drāt"
+
+- uk: циферблат
+  de: das Zifferblatt
+  meaning: {en: clock face}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/циферблат"
+      says: "запозичення з німецької мови"
+    - id: wiktionary
+
+- uk: рушт
+  de: der Rost
+  meaning: {en: "grate, grid"}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/рушт"
+      says: "запозичення з польської мови; походить від нім. Rost"
+
+- uk: смарувати
+  de: schmieren
+  meaning: {en: to grease}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/смарувати"
+      says: "запозичення з польської мови; походить від свн. smēr"
+
+- uk: стельмах
+  de: der Stellmacher
+  meaning: {en: wheelwright}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/стельмах"
+      says: "запозичення з польської мови; походить від нім. Stéllmacher"
+
+- uk: цаль
+  de: der Zoll
+  meaning: {en: inch (old measure)}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/цаль"
+      says: "запозичене з німецької мови через посередництво польської"
+
+- uk: шнурок
+  de: die Schnur
+  meaning: {en: "lace, string"}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/шнурок"
+      says: "запозичене з німецької мови, можливо, за посередництвом польської"
+
+- uk: шопа
+  de: der Schuppen
+  meaning: {en: shed}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/шопа"
+      says: "запозичене з німецької мови (можливо, за польським посередництвом)"
+
+- uk: шпихлір
+  de: der Speicher
+  meaning: {en: "granary, storehouse"}
+  status: confirmed
+  route: {via: [Polish], root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/шпихлір"
+      says: "запозичене з німецької мови за посе-редництвом польської"
+
+- uk: шпон
+  de: der Span
+  meaning: {en: veneer, de: das Furnier}
+  german_meaning: {en: "shaving, chip", uk: "стружка, тріска"}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/шпон"
+      says: "запозичення з німецької мови"
+
+- uk: гута
+  de: die Hütte
+  meaning: {en: "glassworks, ironworks (historical)", de: "die Glashütte, die Eisenhütte"}
+  german_meaning: {en: "hut; ironworks", uk: "хатина; металургійний завод"}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/гута"
+      says: "запозичення з польської мови; походить від двн. hutte"
+
+- uk: корба
+  de: die Kurbel
+  meaning: {en: crank handle}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/корба"
+      says: "запозичення з польської мови; виводиться з нім. ст. Kurbe"
+
+- uk: ніт
+  de: der Niet
+  meaning: {en: rivet}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/ніт"
+      says: "запозичення з німецької мови"
+
+- uk: тигель
+  de: der Tiegel
+  meaning: {en: crucible}
+  status: confirmed
+  route: {root: Greek}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/тигель"
+      says: "запозичення з німецької мови"
+
+- uk: фуга
+  de: die Fuge
+  meaning: {en: "joint, gap"}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/фуга"
+      says: "запозичення з німецької мови"
+
+- uk: лютувати
+  de: löten
+  meaning: {en: to solder}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/лютувати"
+      says: "через посередництво польської мови запозичено з німецької"
+
+- uk: ролик
+  de: die Rolle
+  meaning: {en: "roller, small wheel"}
+  status: confirmed
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/ролик"
+      says: "запозичення з німецької мови"
+
+- uk: шнек
+  de: die Schnecke
+  meaning: {en: "auger, screw conveyor", de: die Förderschnecke}
+  german_meaning: {en: "snail; worm gear", uk: "равлик, слимак"}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/шнек"
+      says: "запозичення з німецької мови"
+
+- uk: штабель
+  de: der Stapel
+  meaning: {en: "stack, pile"}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/штабель"
+      says: "запозичення з німецької мови"
+
+- uk: стамеска
+  de: das Stemmeisen
+  meaning: {en: chisel}
+  status: confirmed
+  route: {via: [Russian]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/стамеска"
+      says: "запозичення з російської мови; походить від нн. stemmīzn̥ або"
+    - id: wiktionary
+
+- uk: гаптувати
+  de: heften
+  meaning: {en: to embroider, de: sticken}
+  german_meaning: {en: "to fasten, to stitch loosely", uk: "скріплювати, приметувати"}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/гаптувати"
+      says: "через польське посередництво запозичене з середньоверхньонімецької мови"

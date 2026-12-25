@@ -1,0 +1,277 @@
+- uk: нирка
+  de: die Niere
+  meaning: {en: kidney}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/нирка"
+      says: "через польське посередництво запозичене з німецької мови"
+    - id: besters-dilger-2002
+    - id: blog-glossary
+
+- uk: амбулаторія
+  de: das Ambulatorium
+  meaning: {en: outpatient clinic}
+  status: confirmed
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/амбулаторія"
+      says: "запозичення з німецької мови"
+    - id: wiktionary
+
+- uk: ампутація
+  de: die Amputation
+  meaning: {en: amputation}
+  status: confirmed
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/ампутація"
+      says: "запозичення з німецької мови"
+    - id: wiktionary
+
+- uk: археологія
+  de: die Archäologie
+  meaning: {en: archaeology}
+  status: confirmed
+  route: {via: [Russian], root: Greek}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/археологія"
+      says: "запозичено з німецької мови, мабуть, через російську"
+    - id: wiktionary
+
+- uk: балістика
+  de: die Ballistik
+  meaning: {en: ballistics}
+  status: confirmed
+  route: {root: Greek}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/балістика"
+      says: "запозичення з німецької мови"
+    - id: wiktionary
+
+- uk: бацила
+  de: der Bazillus
+  meaning: {en: bacillus}
+  status: confirmed
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/бацила"
+      says: "запозичення з німецької мови"
+    - id: wiktionary
+
+- uk: ботаніка
+  de: die Botanik
+  meaning: {en: botany}
+  status: confirmed
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/ботаніка"
+      says: "запозичення з німецької мови"
+    - id: wiktionary
+
+- uk: геологія
+  de: die Geologie
+  meaning: {en: geology}
+  status: confirmed
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/геологія"
+      says: "запозичення з німецької мови"
+    - id: wiktionary
+
+- uk: гідравліка
+  de: die Hydraulik
+  meaning: {en: hydraulics}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/гідравліка"
+      says: "очевидно, запозичення з німецької мови"
+    - id: wiktionary
+
+- uk: екватор
+  de: der Äquator
+  meaning: {en: equator}
+  status: unreliable
+  reason: sources-disagree
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/екватор"
+      says: "через посередництво німецької мови (н. Äquátor) запозичено з середньолатинської"
+    - id: wiktionary
+
+- uk: еротика
+  de: die Erotik
+  meaning: {en: eroticism}
+  status: confirmed
+  route: {root: Greek}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/еротика"
+      says: "очевидно, запозичення з німецької мови"
+    - id: wiktionary
+
+- uk: імунітет
+  de: die Immunität
+  meaning: {en: immunity}
+  status: confirmed
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/імунітет"
+      says: "запозичення з німецької мови"
+    - id: wiktionary
+
+- uk: катетер
+  de: der Katheter
+  meaning: {en: catheter}
+  status: confirmed
+  route: {root: Greek}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/катетер"
+      says: "очевидно, через німецьке посередництво (нім. Kathéter) запозичено з латинської мови"
+    - id: wiktionary
+
+- uk: клініка
+  de: die Klinik
+  meaning: {en: "clinic, hospital"}
+  status: confirmed
+  route: {root: Greek}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/клініка"
+      says: "через посередництво німецької мови (н. Klínik) запозичено з французької"
+    - id: wiktionary
+
+- uk: морфологія
+  de: die Morphologie
+  meaning: {en: morphology}
+  status: confirmed
+  route: {root: Greek}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/морфологія"
+      says: "запозичення з німецької мови"
+    - id: wiktionary
+
+- uk: планктон
+  de: das Plankton
+  meaning: {en: plankton}
+  status: confirmed
+  route: {via: [Russian]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/планктон"
+      says: "через російське посередництво запозичено з німецької мови"
+    - id: wiktionary
+
+- uk: препарат
+  de: das Präparat
+  meaning: {en: "preparation, drug"}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/препарат"
+      says: "запозичено з латинської мови, очевидно, через німецьку (н. Präparát)"
+    - id: wiktionary
+
+- uk: рецидив
+  de: das Rezidiv
+  meaning: {en: "relapse; repeat offence"}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/рецидив"
+      says: "очевидно, через польське і німецьке посередництво (н. Rezidív) запозичене з латинської мови"
+    - id: wiktionary
+
+- uk: туберкульоз
+  de: die Tuberkulose
+  meaning: {en: tuberculosis}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/туберкульоз"
+      says: "запозичення з німецької мови"
+    - id: wiktionary
+
+- uk: фонетика
+  de: die Phonetik
+  meaning: {en: phonetics}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/фонетика"
+      says: "запозичений, очевидно, з німецької мови"
+    - id: wiktionary
+
+- uk: циркуляція
+  de: die Zirkulation
+  meaning: {en: circulation}
+  status: confirmed
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/циркуляція"
+      says: "утворене від запозиченого з німецької мови zirkulíeren, що походить з лат. circūlor"
+    - id: wiktionary
+
+- uk: шприц
+  de: die Spritze
+  meaning: {en: syringe}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/шприц"
+      says: "запозичення з німецької мови"
+    - id: wiktionary
+
+- uk: примат
+  de: der Primat
+  meaning: {en: primacy}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/примат"
+      says: "очевидно, через німецьке посередництво (нім. Primát) запозичено з латинської мови"
+    - id: wiktionary
+
+- uk: конспект
+  de: der Konspekt
+  meaning: {en: "written summary, notes"}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/конспект"
+      says: "запозичене з латинської мови, очевидно, через німецьке посередництво (нім. Konspékt)"
+    - id: wiktionary
+
+- uk: шлунок
+  de: das Geschlinge
+  meaning: {en: stomach, de: der Magen}
+  german_meaning: {en: "offal (heart, lungs, liver)", uk: "тельбухи, лівер"}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/шлунок"
+      says: "запозичення з німецької мови"
+
+- uk: шрам
+  de: die Schramme
+  meaning: {en: scar, de: die Narbe}
+  german_meaning: {en: "scratch, graze", uk: подряпина}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/шрам"
+      says: "запозичення з німецької мови"

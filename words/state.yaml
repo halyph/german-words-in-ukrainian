@@ -1,0 +1,427 @@
+- uk: ратуша
+  de: das Rathaus
+  meaning: {en: town hall}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/ратуша"
+      says: "запозичено через польське посередництво з середньоверхньонімецької мови"
+    - id: prokopchuk-prymak
+    - id: besters-dilger-2002
+
+- uk: рада
+  de: der Rat
+  meaning: {en: "council; advice"}
+  status: confirmed
+  route: {via: [Polish, Czech]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/рада"
+      says: "запозичено через посередництво давньопольської або давньочеської мови із середньоверхньонімецької"
+    - id: lutsenko-2024
+    - id: blog-glossary
+
+- uk: бургомістр
+  de: der Bürgermeister
+  meaning: {en: mayor}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/бургомістр"
+      says: "запозичення з середньоверхньонімецької мови"
+    - id: lutsenko-2024
+
+- uk: війт
+  de: der Vogt
+  meaning: {en: village or town head (historical)}
+  status: confirmed
+  route: {via: [Polish], root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/війт"
+      says: "через польське посередництво або й безпосередньо запозичено з середньоверхньонімецької мови"
+    - id: lutsenko-2024
+
+- uk: цех
+  de: die Zeche
+  meaning: {en: "guild; factory shop", de: "die Zunft, die Werkhalle"}
+  german_meaning: {en: "colliery; bill at a pub", uk: "шахта, рахунок у шинку"}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/цех"
+      says: "запозичене з німецької мови, можливо, через посередництво польської"
+    - id: lutsenko-2024
+    - id: besters-dilger-2002
+
+- uk: герцог
+  de: der Herzog
+  meaning: {en: duke}
+  status: confirmed
+  sources:
+    - id: encyclopedia
+
+- uk: лицар
+  de: der Ritter
+  meaning: {en: knight}
+  status: confirmed
+  route: {via: [Polish, Czech]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/рицар"
+      says: "запозичено через посередництво польської і далі, можливо, старочеської мови (ч. ст. rytieř) із середньоверхньонімецької"
+    - id: besters-dilger-2002
+
+- uk: герб
+  de: das Erbe
+  meaning: {en: coat of arms, de: das Wappen}
+  german_meaning: {en: inheritance, uk: спадщина}
+  status: confirmed
+  route: {via: [Polish, Czech]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/герб"
+      says: "запозичене з середньоверхньонімецької мови через старочеське і, далі, польське посередництво"
+    - id: besters-dilger-2002
+  note:
+    en: "A coat of arms is \"das Wappen\" in modern German."
+    uk: "Герб сучасною німецькою – das Wappen."
+    de: "Heute heißt es «das Wappen»."
+
+- uk: ґвалт
+  de: die Gewalt
+  meaning: {en: "uproar, violence"}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/ґвалт"
+      says: "запозичення з польської мови; походить від свн. gewalt"
+    - id: lutsenko-2024
+    - id: blog-glossary
+
+- uk: арешт
+  de: der Arrest
+  meaning: {en: "arrest, detention"}
+  status: confirmed
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/арешт"
+      says: "запозичення з німецької мови"
+    - id: besters-dilger-2002
+
+- uk: тюрма
+  de: der Turm
+  meaning: {en: prison, de: das Gefängnis}
+  german_meaning: {en: tower, uk: "вежа, башта"}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/тюрма"
+      says: "запозиченим через посередництво польської мови із середньоверхньонімецької"
+    - id: besters-dilger-2002
+
+- uk: шпиталь
+  de: das Spital
+  meaning: {en: hospital}
+  status: confirmed
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/шпиталь"
+      says: "запозичення з німецької мови"
+    - id: klimchuk-2009
+    - id: besters-dilger-2002
+    - id: galician-dictionary
+
+- uk: бундестаг
+  de: der Bundestag
+  meaning: {en: Bundestag}
+  status: confirmed
+  sources:
+    - id: encyclopedia
+
+- uk: рейхстаг
+  de: der Reichstag
+  meaning: {en: Reichstag}
+  status: confirmed
+  sources:
+    - id: klimchuk-2009
+
+- uk: ґрунт
+  de: der Grund
+  meaning: {en: "soil, ground"}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/ґрунт"
+      says: "запозичено з середньоверхньонімецької мови"
+    - id: lutsenko-2024
+    - id: besters-dilger-2002
+    - id: blog-glossary
+
+- uk: ґрунтовний
+  de: gründlich
+  meaning: {en: thorough}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/ґрунтовний"
+      says: "запозичено з середньоверхньонімецької мови"
+    - id: blog-glossary
+
+- uk: клейноди
+  de: das Kleinod
+  meaning: {en: regalia, de: die Insignien}
+  german_meaning: {en: "jewel, gem", uk: коштовність}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/клейноди"
+      says: "запозичення з середньоверхньонімецької мови"
+    - id: blog-glossary
+
+- uk: штандарт
+  de: die Standarte
+  meaning: {en: "standard, banner"}
+  status: confirmed
+  route: {via: [Polish, Russian], root: French}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/штандарт"
+      says: "запозичене з німецької мови (очевидно, за російським і польським посередництвом)"
+    - id: lutsenko-2024
+    - id: klimchuk-2009
+
+- uk: каплиця
+  de: die Kapelle
+  meaning: {en: chapel}
+  status: confirmed
+  route: {via: [Polish], root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/каплиця"
+      says: "запозичення з польської мови"
+    - id: blog-glossary
+
+- uk: король
+  de: Karl (der Große)
+  meaning: {en: king}
+  status: unreliable
+  reason: older-loan
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/король"
+      says: "псл. *korljь, що виникло на основі власного імені володаря франків Карла Великого, двн. Karl"
+    - id: prokopchuk-prymak
+
+- uk: князь
+  de: der König
+  meaning: {en: prince, de: der Fürst}
+  german_meaning: {en: king, uk: король}
+  status: unreliable
+  reason: older-loan
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/князь"
+      says: "псл. kъnędzь (‹*kъnęgъ)"
+    - id: encyclopedia
+    - id: prokopchuk-prymak
+
+- uk: палац
+  de: der Palast
+  meaning: {en: palace}
+  status: unreliable
+  reason: other-origin
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/палац"
+      says: "через польське посередництво запозичено з італійської мови"
+    - id: blog-glossary
+
+- uk: адвокат
+  de: der Advokat
+  meaning: {en: lawyer}
+  status: confirmed
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/адвокат"
+      says: "запозичення з німецької мови"
+    - id: wiktionary
+
+- uk: агітація
+  de: die Agitation
+  meaning: {en: political campaigning}
+  status: confirmed
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/агітація"
+      says: "запозичення (крім агітка ) з німецької мови"
+    - id: wiktionary
+
+- uk: архів
+  de: das Archiv
+  meaning: {en: archive}
+  status: confirmed
+  route: {root: Greek}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/архів"
+      says: "запозичено через німецьку мову з латинської"
+    - id: wiktionary
+
+- uk: граф
+  de: der Graf
+  meaning: {en: "count, earl"}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/граф"
+      says: "запозичена, очевидно, безпосередньо з німецької мови, форма грабя – через польську"
+    - id: wiktionary
+
+- uk: лен
+  de: das Lehen
+  meaning: {en: fief (historical)}
+  status: confirmed
+  route: {via: [Polish, Russian, Czech]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/лен"
+      says: "через посередництво російської, а також польської і чеської мов запозичено з німецької"
+    - id: wiktionary
+
+- uk: ленник
+  de: der Lehnsmann
+  meaning: {en: vassal (historical)}
+  status: confirmed
+  route: {via: [Polish, Russian, Czech]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/ленник"
+      says: "через посередництво російської, а також польської і чеської мов запозичено з німецької"
+
+- uk: бунт
+  de: der Bund
+  meaning: {en: rebellion, de: der Aufstand}
+  german_meaning: {en: "league, alliance", uk: "союз, спілка"}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/бунт"
+      says: "давнє запозичення з польської мови; походить від свн. bunt"
+    - id: wiktionary
+
+- uk: нацизм
+  de: der Nazismus
+  meaning: {en: Nazism}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/нацизм"
+      says: "запозичення з німецької мови"
+    - id: wiktionary
+
+- uk: партія
+  de: die Partei
+  meaning: {en: "party; batch"}
+  status: confirmed
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/партія"
+      says: "запозичення з німецької мови"
+    - id: wiktionary
+
+- uk: принц
+  de: der Prinz
+  meaning: {en: prince}
+  status: confirmed
+  route: {root: French}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/принц"
+      says: "запозичення з нововерхньонімецької мови"
+    - id: wiktionary
+
+- uk: фрейліна
+  de: das Fräulein
+  meaning: {en: lady-in-waiting, de: die Hofdame}
+  german_meaning: {en: "miss, young lady", uk: "панна, дівчина"}
+  status: confirmed
+  route: {via: [Russian]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/фрейліна"
+      says: "через посередництво російської мови запозичене з німецької"
+
+- uk: штат
+  de: der Staat
+  meaning: {en: state (of a country), de: der Bundesstaat}
+  german_meaning: {en: "country, state", uk: держава}
+  status: confirmed
+  route: {via: [Russian], root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/штат"
+      says: "запозичене з німецької мови (через російське посередництво)"
+    - id: wiktionary
+
+- uk: проект
+  de: das Projekt
+  meaning: {en: project}
+  status: confirmed
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/проект"
+      says: "запозичення з німецької мови"
+    - id: wiktionary
+
+- uk: резидент
+  de: der Resident
+  meaning: {en: resident}
+  status: confirmed
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/резидент"
+      says: "через німецьке посередництво (н. Residént) запозичено з французької мови"
+    - id: wiktionary
+
+- uk: магістрат
+  de: der Magistrat
+  meaning: {en: city council}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/магістрат"
+      says: "через посередництво польської і німецької мов (н. Magistrát) запозичено з латинської"
+
+- uk: маршалок
+  de: der Marschall
+  meaning: {en: speaker of an assembly (historical), de: "der Landtagsmarschall, der Hofmarschall"}
+  german_meaning: {en: marshal, uk: маршал}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/маршалок"
+      says: "запозичення з польської мови; походить від свн. marschalc"
+
+- uk: солтис
+  de: der Schultheiß
+  meaning: {en: village head (historical)}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/солтис"
+      says: "запозичення з польської мови; походить від нім. Schultheiss"

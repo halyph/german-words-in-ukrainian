@@ -1,0 +1,327 @@
+- uk: шахта
+  de: der Schacht
+  meaning: {en: "mine, shaft"}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/шахта"
+      says: "запозичене (можливо, через польське посередництво) з німецької мови"
+    - id: encyclopedia
+    - id: lutsenko-2024
+    - id: besters-dilger-2002
+    - id: popular-articles
+
+- uk: штольня
+  de: der Stollen
+  meaning: {en: "adit, tunnel"}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/штольня"
+      says: "запозичення з німецької мови"
+    - id: lutsenko-2024
+    - id: prokopchuk-prymak
+
+- uk: штрек
+  de: die Strecke
+  meaning: {en: mine gallery, de: die Strecke (Bergbau)}
+  german_meaning: {en: "route, distance", uk: "відстань, маршрут"}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/штрек"
+      says: "запозичення з німецької мови"
+    - id: encyclopedia
+
+- uk: квершлаг
+  de: der Querschlag
+  meaning: {en: cross-cut (mining)}
+  status: confirmed
+  sources:
+    - id: encyclopedia
+
+- uk: "штейгер, штайгер"
+  de: der Steiger
+  meaning: {en: mine foreman}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/штейгер"
+      says: "запозичення з німецької мови"
+    - id: lutsenko-2024
+
+- uk: маркшейдер
+  de: der Markscheider
+  meaning: {en: mine surveyor}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/маркшейдер"
+      says: "запозичення з німецької мови"
+    - id: prokopchuk-prymak
+
+- uk: швелер
+  de: die Schwelle
+  meaning: {en: channel beam, de: der U-Träger}
+  german_meaning: {en: "threshold, sleeper", uk: "поріг, шпала"}
+  status: confirmed
+  sources:
+    - id: encyclopedia
+
+- uk: сталь
+  de: der Stahl
+  meaning: {en: steel}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/сталь"
+      says: "очевидно, через польську мову запозичено з німецької"
+    - id: lutsenko-2024
+    - id: besters-dilger-2002
+
+- uk: цинк
+  de: das Zink
+  meaning: {en: zinc}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/цинк"
+      says: "запозичення з німецької мови"
+    - id: besters-dilger-2002
+
+- uk: кварц
+  de: der Quarz
+  meaning: {en: quartz}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/кварц"
+      says: "запозичення з німецької мови"
+    - id: besters-dilger-2002
+
+- uk: кобальт
+  de: das Kobalt
+  meaning: {en: cobalt}
+  status: confirmed
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/кобальт"
+      says: "запозичене з німецької мови, можливо, за посередництвом нлат. cobaltum"
+    - id: lutsenko-2024
+
+- uk: латунь
+  de: das Latun
+  meaning: {en: brass}
+  status: unreliable
+  reason: sources-disagree
+  route: {root: Greek}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/латунь"
+      says: "запозичення з німецької або італійської мови"
+    - id: lutsenko-2024
+  note:
+    en: "An old word. Modern German says \"das Messing\"."
+    uk: "Застаріле слово. Сучасною німецькою – das Messing."
+    de: "Veraltet. Heute sagt man «das Messing»."
+
+- uk: графіт
+  de: der Graphit
+  meaning: {en: graphite}
+  status: unreliable
+  reason: sources-disagree
+  route: {root: Greek}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/графіт"
+      says: "запозичення з німецької або французької мови: нім. Graphít (звідки й фр. graphite) є штучним утворенням"
+    - id: lutsenko-2024
+
+- uk: гіпс
+  de: der Gips
+  meaning: {en: plaster}
+  status: confirmed
+  route: {root: Greek}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/гіпс"
+      says: "запозичення з німецької мови"
+    - id: lutsenko-2024
+
+- uk: мергель
+  de: der Mergel
+  meaning: {en: marl}
+  status: confirmed
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/мергель"
+      says: "запозичення з німецької мови"
+    - id: lutsenko-2024
+
+- uk: глянець
+  de: der Glanz
+  meaning: {en: gloss}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/глянець"
+      says: "запозичення з німецької мови"
+    - id: lutsenko-2024
+
+- uk: бурштин
+  de: der Bernstein
+  meaning: {en: amber}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/бурштин"
+      says: "запозичено з німецької мови, мабуть, через польську"
+    - id: lutsenko-2024
+
+- uk: крейда
+  de: die Kreide
+  meaning: {en: chalk}
+  status: confirmed
+  route: {via: [Polish], root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/крейда"
+      says: "через польське посередництво запозичено з німецької мови"
+    - id: besters-dilger-2002
+    - id: popular-articles
+    - id: blog-glossary
+
+- uk: гума
+  de: der Gummi
+  meaning: {en: rubber}
+  status: unreliable
+  reason: other-origin
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/гума"
+      says: "запозичення з середньолатинської мови"
+    - id: blog-glossary
+
+- uk: гумовий
+  de: Gummi-
+  meaning: {en: rubber (adjective)}
+  status: unreliable
+  reason: other-origin
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/гумовий"
+      says: "запозичення з середньолатинської мови"
+    - id: blog-glossary
+
+- uk: гумка
+  de: der Gummi
+  meaning: {en: "eraser, elastic band"}
+  status: unreliable
+  reason: sources-disagree
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/гумка"
+      says: "запозичення з середньолатинської мови"
+    - id: hvozdyak-2016
+
+- uk: порцеляна
+  de: das Porzellan
+  meaning: {en: porcelain}
+  status: unreliable
+  reason: other-origin
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/порцеляна"
+      says: "через польське посередництво запозичено з італійської мови"
+    - id: blog-glossary
+
+- uk: аквамарин
+  de: der Aquamarin
+  meaning: {en: aquamarine}
+  status: confirmed
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/аквамарин"
+      says: "запозичення з німецької мови"
+    - id: wiktionary
+
+- uk: вольфрам
+  de: das Wolfram
+  meaning: {en: tungsten}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/вольфрам"
+      says: "запозичення з німецької мови"
+    - id: wiktionary
+
+- uk: гліцерин
+  de: das Glyzerin
+  meaning: {en: glycerine}
+  status: confirmed
+  route: {root: Greek}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/гліцерин"
+      says: "очевидно, запозичення з німецької мови"
+    - id: wiktionary
+
+- uk: марганець
+  de: das Manganerz
+  meaning: {en: manganese, de: das Mangan}
+  german_meaning: {en: manganese ore, uk: марганцева руда}
+  status: confirmed
+  route: {via: [Russian]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/марганець"
+      says: "запозичення з російської мови"
+    - id: wiktionary
+
+- uk: нікель
+  de: der Nickel
+  meaning: {en: nickel}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/нікель"
+      says: "запозичення з німецької мови"
+    - id: wiktionary
+
+- uk: циркон
+  de: der Zirkon
+  meaning: {en: zircon}
+  status: confirmed
+  route: {root: Arabic}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/циркон"
+      says: "запозичення з німецької мови"
+    - id: wiktionary
+
+- uk: туш
+  de: die Tusche
+  meaning: {en: Indian ink}
+  status: confirmed
+  route: {root: Arabic}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/туш"
+      says: "запозичення з німецької мови"
+    - id: wiktionary
+
+- uk: полімер
+  de: das Polymer
+  meaning: {en: polymer}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/полімер"
+      says: "запозичене, очевидно, з німецької мови"
+    - id: wiktionary

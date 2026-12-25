@@ -1,0 +1,29 @@
+// Checks the words and writes the site to dist/.
+import { cpSync, mkdirSync, rmSync, writeFileSync } from "node:fs";
+import { csv } from "./csv.mjs";
+import { check, load } from "./data.mjs";
+
+const data = load();
+const problems = check(data);
+if (problems.length) {
+  // On GitHub, "::error" shows the mistake next to its line.
+  for (const { file, line, text } of problems) console.error(process.env.GITHUB_ACTIONS ? `::error file=${file},line=${line}::${text}` : `${file}, line ${line}: ${text}`);
+  console.error(`${problems.length} to fix`);
+  process.exit(1);
+}
+
+const FONTS = { "fira-sans-condensed": [400, 600, 700], "roboto-condensed": [400, 700] };
+const { topics, sources, words } = data;
+const repository = process.env.GITHUB_REPOSITORY ?? "halyph/german-words-in-ukrainian";
+
+rmSync("dist", { recursive: true, force: true });
+cpSync("site", "dist", { recursive: true });
+mkdirSync("dist/fonts");
+for (const [font, weights] of Object.entries(FONTS)) {
+  const from = `node_modules/@fontsource/${font}`;
+  cpSync(`${from}/LICENSE`, `dist/fonts/${font}-license.txt`);
+  for (const weight of weights) for (const script of ["latin", "cyrillic"]) cpSync(`${from}/files/${font}-${script}-${weight}-normal.woff2`, `dist/fonts/${font}-${script}-${weight}.woff2`);
+}
+writeFileSync("dist/data.json", JSON.stringify({ repository, topics, sources, words }));
+writeFileSync("dist/german-words-in-ukrainian.csv", csv(data));
+console.log(`${words.length} words, ${words.filter(({ status }) => status === "confirmed").length} confirmed`);

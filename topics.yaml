@@ -1,0 +1,17 @@
+# The topics, in the order the site shows them. The id is the file name in words/.
+- {id: home, en: Home and household, uk: Дім і побут, de: Haus und Haushalt}
+- {id: crafts, en: "Building, crafts and tools", uk: "Будівництво, ремесла, інструменти", de: "Bau, Handwerk und Werkzeug"}
+- {id: materials, en: "Mining, metals and materials", uk: "Гірництво, метали, матеріали", de: "Bergbau, Metalle und Stoffe"}
+- {id: food, en: Food and drink, uk: Їжа та напої, de: Essen und Trinken}
+- {id: clothes, en: "Clothes, cloth and looks", uk: "Одяг, тканини, зовнішність", de: "Kleidung, Stoffe und Aussehen"}
+- {id: trade, en: "Trade, money and offices", uk: "Торгівля, гроші, установи", de: "Handel, Geld und Büro"}
+- {id: state, en: "Town, state and law", uk: "Місто, держава, право", de: "Stadt, Staat und Recht"}
+- {id: army, en: Army, uk: Військо, de: Militär}
+- {id: printing, en: "Printing, writing and learning", uk: "Друк, письмо, навчання", de: "Druck, Schrift und Bildung"}
+- {id: arts, en: "Music, stage and games", uk: "Музика, сцена, ігри", de: "Musik, Bühne und Spiele"}
+- {id: nature, en: "Nature, landscape and travel", uk: "Природа, краєвид, подорожі", de: "Natur, Landschaft und Reisen"}
+- {id: people, en: People and character, uk: Люди та вдача, de: Menschen und Charakter}
+- {id: everyday, en: Useful verbs and other words, uk: Дієслова та інші слова, de: Verben und andere Wörter}
+- {id: science, en: Science and medicine, uk: Наука і медицина, de: Wissenschaft und Medizin}
+- {id: galicia, en: Galicia and Lviv, uk: Галичина і Львів, de: Galizien und Lwiw}
+- {id: transcarpathia, en: Transcarpathia, uk: Закарпаття, de: Transkarpatien}

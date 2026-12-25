@@ -1,0 +1,92 @@
+# Every source once. Words refer to a source by its id.
+# type: dictionary, study, article or blog. A word can only be confirmed by a source with reliable: true.
+esum:
+  short: ЕСУМ
+  title: "Етимологічний словник української мови (О. С. Мельничук та ін.), as shown on Горох"
+  type: dictionary
+  reliable: true
+  url: https://goroh.pp.ua/Етимологія
+lutsenko-2024:
+  short: Lutsenko 2024
+  title: "Луценко П. О. Німецькомовні запозичення в українській мові. Master's thesis, Vasyl' Stus Donetsk National University, Vinnytsia, 2024. 1,077 loanwords from two dictionaries."
+  type: study
+  reliable: true
+  url: https://jqmth.donnu.edu.ua/article/view/18176/18070
+besters-dilger-2002:
+  short: Besters-Dilger 2002
+  title: "Besters-Dilger, Juliane. Deutsche lexikalische Entlehnungen im Ukrainischen. In: Crossroads of Cultures: Central Europe. Brno, 2002, pp. 25–51."
+  type: study
+  reliable: true
+  url: https://digilib.phil.muni.cz/sites/default/files/pdf/132581.pdf
+encyclopedia:
+  short: Encyclopedia
+  title: "Муромцева О. Г., Скачкова В. В. Українсько-німецькі мовні контакти. In: Українська мова. Енциклопедія."
+  type: study
+  reliable: true
+  url: http://litopys.org.ua/ukrmova/um127.htm
+prokopchuk-prymak:
+  short: "Prokopchuk, Prymak"
+  title: "Прокопчук Л. В., Примак О. М. Вплив германізмів на українську мову та українські урбанолекти. Kyiv National Economic University."
+  type: study
+  reliable: true
+  url: https://ir.kneu.edu.ua/bitstreams/571a799b-c1d2-424d-936a-cb11898c9768/download
+hvozdyak-2016:
+  short: Hvozdyak 2016
+  title: "Гвоздяк О. М. Динамічні процеси у складі германізмів українських говірок Закарпаття. 2016."
+  type: study
+  reliable: true
+  url: https://journals.nubip.edu.ua/index.php/Filol/en/article/view/11179/9792
+antoniuk-chernysh-2026:
+  short: "Antoniuk, Chernysh 2026"
+  title: "Antoniuk, Halyna; Tschernysch, Lilia. Die Lemberger Gwara als urbaner Soziolekt zu Beginn des 20. Jahrhunderts. 2026."
+  type: study
+  reliable: true
+  url: https://journals.oa.edu.ua/Philology/article/download/4721/4349/8210
+klimchuk-2009:
+  short: Klimchuk 2009
+  title: "Клімчук Г. П. Лексичні германізми в публіцистиці Михайла Грушевського. Наукові праці, 2009."
+  type: study
+  reliable: true
+  url: https://lib.chmnu.edu.ua/pdf/naukpraci/movoznavtvo/2009/105-92-9.pdf
+yakym-2012:
+  short: Yakym 2012
+  title: "Яким З. М. Німецько-українські лінгво-культурні взаємини XVI–XIX ст. Наукові записки, 2012."
+  type: study
+  reliable: true
+  url: https://lingvj.oa.edu.ua/articles/2012/n23/71.pdf
+wiktionary:
+  short: Wiktionary
+  title: "Wiktionary: Ukrainian terms borrowed from German. Written by volunteers."
+  type: dictionary
+  reliable: false
+  url: https://en.wiktionary.org/wiki/Category:Ukrainian_terms_borrowed_from_German
+everest:
+  short: Everest list
+  title: "Ґерманізми у львівському урбанолекті. Article by the Everest language school."
+  type: article
+  reliable: false
+  url: https://everest-center.com/germanizmi-u-lvivskomu-urbanolekti/
+lviv-dictionary:
+  short: Lviv dictionary
+  title: "Словник львівської говірки (ґвари). It does not mark origins; the German word was matched for this list."
+  type: article
+  reliable: false
+  url: https://prolviv.com/blog/2016/05/11/slovnyk-lvivskoi-hovirky-gvary/
+galician-dictionary:
+  short: Galician dictionary
+  title: "Словник галицького діалекту. It does not mark origins; the German word was matched for this list."
+  type: article
+  reliable: false
+  url: https://spadok.org.ua/etnolingvistyka/slovnyk-galytskogo-dialektu
+popular-articles:
+  short: Popular articles
+  title: "Short articles by 24tv, wp.org.ua and school-german.com. The link opens the longest one."
+  type: article
+  reliable: false
+  url: https://wp.org.ua/zapozycheni-slova-z-nimeczkoyi-movy-istoriya-ta-pryklady/
+blog-glossary:
+  short: Blog glossary
+  title: "A LiveJournal list of about 300 words, without sources of its own (in Russian)."
+  type: blog
+  reliable: false
+  url: https://me.livejournal.com/24716.html

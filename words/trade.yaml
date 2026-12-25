@@ -1,0 +1,560 @@
+- uk: крам
+  de: der Kram
+  meaning: {en: "goods, wares", de: die Ware}
+  german_meaning: {en: "stuff, junk", uk: "мотлох, дрібниці"}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/крам"
+      says: "запозичення з німецької мови, можливо, частково за польським посередництвом"
+    - id: encyclopedia
+    - id: lutsenko-2024
+    - id: prokopchuk-prymak
+    - id: blog-glossary
+
+- uk: крамар
+  de: der Krämer
+  meaning: {en: shopkeeper}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/крамар"
+      says: "запозичення з польської мови: п. [krem(e)r]"
+    - id: blog-glossary
+
+- uk: крамниця
+  de: der Kram
+  meaning: {en: shop, de: der Laden}
+  german_meaning: {en: "stuff, junk", uk: "мотлох, дрібниці"}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/крамниця"
+      says: "запозичення з німецької мови, можливо, частково за польським посередництвом"
+    - id: blog-glossary
+
+- uk: борг
+  de: der Borg
+  meaning: {en: debt}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/борг"
+      says: "через польську мову запозичено з німецької"
+    - id: encyclopedia
+    - id: lutsenko-2024
+    - id: besters-dilger-2002
+    - id: blog-glossary
+  note:
+    en: "Survives in German only in \"auf Borg\", on credit."
+    uk: "У німецькій збереглося лише у вислові auf Borg («у борг»)."
+    de: "Heute nur noch in «auf Borg»."
+
+- uk: кошт
+  de: die Kosten
+  meaning: {en: "cost, expense"}
+  status: confirmed
+  route: {via: [Polish], root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/кошт"
+      says: "запозичено через польське посередництво з німецької мови"
+    - id: encyclopedia
+    - id: lutsenko-2024
+    - id: prokopchuk-prymak
+    - id: blog-glossary
+
+- uk: коштувати
+  de: kosten
+  meaning: {en: to cost}
+  status: confirmed
+  route: {via: [Polish], root: Arabic}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/коштувати"
+      says: "через польське посередництво запозичено з німецької мови"
+    - id: besters-dilger-2002
+    - id: blog-glossary
+
+- uk: кошторис
+  de: der Kostenplan
+  meaning: {en: cost estimate}
+  status: unreliable
+  reason: other-origin
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/кошторис"
+      says: "запозичення з польської мови"
+    - id: blog-glossary
+  note:
+    en: "Made in Polish from two parts. The first, кошт, does come from German."
+    uk: "Утворене в польській мові з двох частин. Перша, «кошт», справді з німецької."
+    de: "Im Polnischen aus zwei Teilen gebildet. Der erste, «кошт», kommt aus dem Deutschen."
+
+- uk: ринок
+  de: der Ring
+  meaning: {en: market, de: der Markt}
+  german_meaning: {en: ring, uk: "кільце, перстень"}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/ринок"
+      says: "запозичення з польської мови; походить від свн. rinс"
+    - id: encyclopedia
+    - id: besters-dilger-2002
+  note:
+    en: "From the ring of houses round the market square."
+    uk: "Від кільця будинків навколо ринкової площі."
+    de: "Vom Ring der Häuser um den Marktplatz."
+
+- uk: ярмарок
+  de: der Jahrmarkt
+  meaning: {en: fair}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/ярмарок"
+      says: "запозичення з німецької мови"
+    - id: encyclopedia
+    - id: lutsenko-2024
+    - id: besters-dilger-2002
+    - id: popular-articles
+    - id: blog-glossary
+
+- uk: рахувати
+  de: rechnen
+  meaning: {en: to count}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/рахувати"
+      says: "запозичено через польське посередництво з середньоверхньонімецької мови"
+    - id: encyclopedia
+    - id: lutsenko-2024
+    - id: hvozdyak-2016
+    - id: blog-glossary
+
+- uk: рахунок
+  de: die Rechnung
+  meaning: {en: "bill, account, score"}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/рахунок"
+      says: "запозичено через польське посередництво з середньоверхньонімецької мови"
+    - id: lutsenko-2024
+    - id: prokopchuk-prymak
+    - id: besters-dilger-2002
+    - id: blog-glossary
+
+- uk: решта
+  de: der Rest
+  meaning: {en: "rest; change (money)"}
+  status: confirmed
+  route: {via: [Polish], root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/решта"
+      says: "через польське посередництво запозичено з німецької мови"
+    - id: encyclopedia
+    - id: blog-glossary
+
+- uk: вага
+  de: die Waage
+  meaning: {en: "weight, scales"}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/вага"
+      says: "запозичено з давньоверхньонімецької мови, можливо, через польську"
+    - id: lutsenko-2024
+    - id: besters-dilger-2002
+    - id: popular-articles
+    - id: blog-glossary
+
+- uk: важити
+  de: "wägen, wiegen"
+  meaning: {en: to weigh}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/важити"
+      says: "запозичено з давньоверхньонімецької мови, можливо, через польську"
+    - id: blog-glossary
+
+- uk: вексель
+  de: der Wechsel
+  meaning: {en: bill of exchange, de: der Wechsel (Bankwesen)}
+  german_meaning: {en: change, uk: "зміна, обмін"}
+  status: confirmed
+  route: {via: [Polish, Russian]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/вексель"
+      says: "пізнє запозичення з німецької мови, очевидно, через російське й польське посередництво"
+    - id: lutsenko-2024
+    - id: besters-dilger-2002
+
+- uk: бухгалтер
+  de: der Buchhalter
+  meaning: {en: bookkeeper}
+  status: confirmed
+  route: {via: [Polish, Russian]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/бухгалтер"
+      says: "запозичено через російську або польську мову з німецької"
+    - id: lutsenko-2024
+    - id: prokopchuk-prymak
+    - id: besters-dilger-2002
+    - id: popular-articles
+    - id: klimchuk-2009
+
+- uk: бухгалтерія
+  de: die Buchhaltung
+  meaning: {en: bookkeeping}
+  status: confirmed
+  route: {via: [Polish, Russian]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/бухгалтерія"
+      says: "запозичено через російську або польську мову з німецької"
+    - id: lutsenko-2024
+
+- uk: біржа
+  de: die Börse
+  meaning: {en: stock exchange}
+  status: confirmed
+  route: {root: Greek}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/біржа"
+      says: "очевидно, запозичення з німецької мови"
+    - id: lutsenko-2024
+
+- uk: маклер
+  de: der Makler
+  meaning: {en: broker}
+  status: confirmed
+  route: {root: Dutch}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/маклер"
+      says: "запозичення з німецької мови"
+    - id: besters-dilger-2002
+
+- uk: ґешефт
+  de: das Geschäft
+  meaning: {en: "(shady) deal", de: das (zwielichtige) Geschäft}
+  german_meaning: {en: "business, shop", uk: "бізнес, справа, магазин"}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/ґешефт"
+      says: "запозичення з німецької мови"
+    - id: lutsenko-2024
+    - id: hvozdyak-2016
+    - id: klimchuk-2009
+    - id: blog-glossary
+    - id: besters-dilger-2002
+
+- uk: гандель
+  de: der Handel
+  meaning: {en: trade}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/гандель"
+      says: "через польську мову запозичене з німецької"
+    - id: encyclopedia
+
+- uk: гендлювати
+  de: handeln
+  meaning: {en: "to trade, to haggle"}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/гендлювати"
+      says: "через польську мову запозичене з німецької"
+    - id: klimchuk-2009
+    - id: blog-glossary
+    - id: hvozdyak-2016
+    - id: besters-dilger-2002
+
+- uk: ґатунок
+  de: die Gattung
+  meaning: {en: "sort, grade", de: "die Sorte, die Qualität"}
+  german_meaning: {en: "genus, genre", uk: "рід, жанр"}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/ґатунок"
+      says: "запозичення з польської мови; походить від нвн. Gáttung"
+    - id: blog-glossary
+
+- uk: фунт
+  de: das Pfund
+  meaning: {en: pound}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/фунт"
+      says: "запозичення з німецької мови"
+    - id: encyclopedia
+
+- uk: штука
+  de: das Stück
+  meaning: {en: "piece, item"}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/штука"
+      says: "запозичене з німецької мови, можливо, частково за посередництвом польської"
+    - id: besters-dilger-2002
+    - id: klimchuk-2009
+
+- uk: штраф
+  de: die Strafe
+  meaning: {en: fine, de: die Geldstrafe}
+  german_meaning: {en: punishment in general, uk: "покарання, кара"}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/штраф"
+      says: "запозичення з німецької мови"
+    - id: lutsenko-2024
+    - id: besters-dilger-2002
+    - id: popular-articles
+
+- uk: квиток
+  de: die Quittung
+  meaning: {en: ticket, de: "die Fahrkarte, die Eintrittskarte"}
+  german_meaning: {en: receipt, uk: "квитанція, розписка"}
+  status: confirmed
+  route: {via: [Polish], root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/квиток"
+      says: "через польське посередництво запозичено з середньоверхньонімецької мови"
+    - id: blog-glossary
+
+- uk: пакувати
+  de: packen
+  meaning: {en: to pack}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/пакувати"
+      says: "через польське посередництво запозичено з німецької мови на початку XVIII ст"
+    - id: besters-dilger-2002
+
+- uk: фасувати
+  de: fassen
+  meaning: {en: "to portion out, to package", de: abpacken}
+  german_meaning: {en: to grasp, uk: "хапати, схоплювати"}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/фасувати"
+      says: "через польське посередництво запозичене з німецької мови"
+    - id: lutsenko-2024
+
+- uk: акцепт
+  de: der Akzept
+  meaning: {en: acceptance (of a bill)}
+  status: unreliable
+  reason: weak-source
+  sources:
+    - id: wiktionary
+
+- uk: ризик
+  de: das Risiko
+  meaning: {en: risk}
+  status: confirmed
+  route: {via: [Polish, Russian], root: Greek}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/ризик"
+      says: "через польське і, далі, німецьке (нім. Rísiko) та через російське і, далі, французьке (фр. risque"
+    - id: blog-glossary
+
+- uk: страйк
+  de: der Streik
+  meaning: {en: strike}
+  status: unreliable
+  reason: other-origin
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/страйк"
+      says: "запозичення з польської мови"
+    - id: blog-glossary
+
+- uk: адреса
+  de: die Adresse
+  meaning: {en: address}
+  status: confirmed
+  route: {via: [Polish], root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/адреса"
+      says: "запозичено з німецької мови, можливо, через польську"
+    - id: wiktionary
+
+- uk: контракт
+  de: der Kontrakt
+  meaning: {en: contract}
+  status: confirmed
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/контракт"
+      says: "запозичення з німецької мови"
+    - id: wiktionary
+
+- uk: концерн
+  de: der Konzern
+  meaning: {en: business group}
+  status: confirmed
+  route: {via: [Russian], root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/концерн"
+      says: "запозичене, очевидно, через російське і німецьке (н. Konzérn) посередництво, з англійської мови"
+    - id: wiktionary
+
+- uk: клієнт
+  de: der Klient
+  meaning: {en: client}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/клієнт"
+      says: "через посередництво німецької мови (н. Kliént, з XVI ст. ) запозичено з латинської"
+    - id: wiktionary
+
+- uk: крах
+  de: der Krach
+  meaning: {en: "collapse, crash", de: "der Zusammenbruch, der Bankrott"}
+  german_meaning: {en: "noise, row", uk: "гуркіт, шум"}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/крах"
+      says: "запозичення з німецької мови"
+    - id: wiktionary
+
+- uk: марка
+  de: die Marke
+  meaning: {en: "stamp; brand"}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/марка"
+      says: "запозичення з німецької мови"
+    - id: wiktionary
+
+- uk: номер
+  de: die Nummer
+  meaning: {en: "number; hotel room", de: "die Nummer, das Hotelzimmer"}
+  german_meaning: {en: number, uk: "номер, число"}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/номер"
+      says: "запозичено з латинської мови через німецьку (коротке u в нім. Nummer"
+    - id: wiktionary
+
+- uk: патент
+  de: das Patent
+  meaning: {en: patent}
+  status: confirmed
+  route: {root: French}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/патент"
+      says: "запозичення з німецької мови"
+    - id: wiktionary
+
+- uk: прейскурант
+  de: der Preiskurant
+  meaning: {en: price list}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/прейскурант"
+      says: "запозичення з німецької мови"
+
+- uk: проба
+  de: die Probe
+  meaning: {en: "test, sample; hallmark"}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/проба"
+      says: "запозичено із середньолатинської мови, очевидно, через польську або нововерхньонімецьку (нвн. Próbe)"
+    - id: wiktionary
+
+- uk: тара
+  de: die Tara
+  meaning: {en: "packaging, containers", de: die Verpackung}
+  german_meaning: {en: weight of the packaging, uk: вага упаковки}
+  status: confirmed
+  route: {root: Arabic}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/тара"
+      says: "запозичено з італійської мови через німецьку (нім. Tára"
+    - id: wiktionary
+
+- uk: брухт
+  de: der Bruch
+  meaning: {en: scrap (metal), de: der Schrott}
+  german_meaning: {en: "break, fracture", uk: "злам, перелом"}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/брухт"
+      says: "запозичення з німецької мови"
+    - id: wiktionary
+
+- uk: таляр
+  de: der Taler
+  meaning: {en: thaler (old coin)}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/таляр"
+      says: "через польську мову запозичено з німецької"
+
+- uk: гросбух
+  de: das Großbuch
+  meaning: {en: ledger (old), de: das Hauptbuch}
+  german_meaning: {en: large book, uk: велика книга}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/гросбух"
+      says: "запозичення з німецької мови"
+
+- uk: клейстер
+  de: der Kleister
+  meaning: {en: paste (glue)}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/клейстер"
+      says: "запозичення з німецької мови"

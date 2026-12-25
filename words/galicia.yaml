@@ -1,0 +1,976 @@
+- uk: анцуґ
+  de: der Anzug
+  meaning: {en: suit}
+  standard: костюм
+  status: confirmed
+  sources:
+    - id: antoniuk-chernysh-2026
+    - id: hvozdyak-2016
+
+- uk: мантель
+  de: der Mantel
+  meaning: {en: coat}
+  standard: пальто
+  status: confirmed
+  sources:
+    - id: antoniuk-chernysh-2026
+    - id: lviv-dictionary
+    - id: hvozdyak-2016
+
+- uk: гальсбіндель
+  de: die Halsbinde
+  meaning: {en: necktie}
+  standard: краватка
+  status: confirmed
+  sources:
+    - id: antoniuk-chernysh-2026
+    - id: lviv-dictionary
+
+- uk: шляфрок
+  de: der Schlafrock
+  meaning: {en: dressing gown}
+  standard: халат
+  status: confirmed
+  route: {via: [Polish, Russian]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/шляфрок"
+      says: "запозичене з німецької мови, можливо, за посередництвом російської і польської"
+    - id: lviv-dictionary
+    - id: galician-dictionary
+
+- uk: лейбик
+  de: das Leibchen
+  meaning: {en: waistcoat}
+  standard: жилет
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/лейбик"
+      says: "через посередництво польської мови запозичено з німецької"
+    - id: prokopchuk-prymak
+    - id: everest
+
+- uk: куфер
+  de: der Koffer
+  meaning: {en: "trunk, suitcase"}
+  standard: "валіза, скриня"
+  status: confirmed
+  route: {via: [Polish], root: Greek}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/куфер"
+      says: "очевидно, через польське посередництво запозичене з німецької мови"
+    - id: antoniuk-chernysh-2026
+    - id: lviv-dictionary
+    - id: galician-dictionary
+
+- uk: шуфля
+  de: die Schaufel
+  meaning: {en: "shovel, scoop"}
+  standard: "лопата, совок"
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/шуфля"
+      says: "запозичене з німецької мови (можливо, через польське посередництво)"
+    - id: everest
+    - id: lviv-dictionary
+    - id: galician-dictionary
+    - id: besters-dilger-2002
+
+- uk: шуфляда
+  de: die Schublade
+  meaning: {en: drawer}
+  standard: шухляда
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/шуфляда"
+      says: "запозичення з німецької мови (польське посередництво необов'язкове)"
+    - id: everest
+    - id: lviv-dictionary
+    - id: hvozdyak-2016
+
+- uk: братрура
+  de: die Bratröhre
+  meaning: {en: oven}
+  standard: духовка
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/братрура"
+      says: "запозичено через польське посередництво з німецької мови"
+    - id: antoniuk-chernysh-2026
+    - id: everest
+    - id: galician-dictionary
+
+- uk: бамбетель
+  de: "die Bank + das Bett"
+  meaning: {en: bench that opens into a bed}
+  standard: розкладна лава-ліжко
+  status: unreliable
+  reason: weak-source
+  sources:
+    - id: everest
+  note:
+    en: "Everest explains it as Baum + Bett. Bank + Bett is likelier."
+    uk: "Everest пояснює як Baum + Bett, але ймовірніше Bank + Bett."
+    de: "Everest erklärt es als Baum + Bett. Wahrscheinlicher ist Bank + Bett."
+
+- uk: шлябан
+  de: die Schlafbank
+  meaning: {en: sleeping bench}
+  standard: лава для спання
+  status: unreliable
+  reason: weak-source
+  sources:
+    - id: everest
+
+- uk: рура
+  de: das Rohr
+  meaning: {en: pipe}
+  standard: труба
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/рура"
+      says: "запозичення з німецької мови"
+    - id: antoniuk-chernysh-2026
+    - id: galician-dictionary
+    - id: blog-glossary
+
+- uk: ринва
+  de: die Rinne
+  meaning: {en: gutter}
+  standard: "ринва, жолоб"
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/ринва"
+      says: "через польське посередництво запозичено із середньоверхньонімецької мови"
+    - id: galician-dictionary
+    - id: blog-glossary
+
+- uk: фотель
+  de: der Fauteuil
+  meaning: {en: armchair}
+  standard: крісло
+  status: unreliable
+  reason: other-origin
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/фотель"
+      says: "запозичення з французької мови"
+    - id: galician-dictionary
+  note:
+    en: "Originally French, through Austrian German."
+    uk: "Первісно французьке, через австрійську німецьку."
+    de: "Ursprünglich französisch, über das österreichische Deutsch."
+
+- uk: креденс
+  de: die Kredenz
+  meaning: {en: sideboard}
+  standard: буфет
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/креденс"
+      says: "запозичення з польської мови"
+    - id: lviv-dictionary
+    - id: galician-dictionary
+
+- uk: вінда
+  de: die Winde
+  meaning: {en: lift, de: der Aufzug}
+  standard: ліфт
+  german_meaning: {en: winch, uk: лебідка}
+  status: unreliable
+  reason: weak-source
+  sources:
+    - id: lviv-dictionary
+
+- uk: штрека
+  de: die Strecke
+  meaning: {en: railway line}
+  standard: залізнична колія
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/штрека"
+      says: "запозичення з німецької мови"
+    - id: antoniuk-chernysh-2026
+    - id: hvozdyak-2016
+    - id: lviv-dictionary
+    - id: besters-dilger-2002
+
+- uk: фіра
+  de: die Fuhre
+  meaning: {en: horse cart, de: der Pferdewagen}
+  standard: віз
+  german_meaning: {en: load, uk: "вантаж, хура"}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/фіра"
+      says: "запозиченого з німецької мови слова [ фура ] (хура ) (н. Fuhre"
+    - id: lviv-dictionary
+
+- uk: фірман
+  de: der Fuhrmann
+  meaning: {en: coachman}
+  standard: візник
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/фірман"
+      says: "запозиченого з німецької мови слова [ фурман ] (н. Fuhrmann), зумовлений, можливо, єврейським посередництвом"
+    - id: everest
+    - id: lviv-dictionary
+    - id: galician-dictionary
+
+- uk: байґель
+  de: der Beugel
+  meaning: {en: bagel}
+  standard: бублик
+  status: confirmed
+  sources:
+    - id: lviv-dictionary
+    - id: antoniuk-chernysh-2026
+
+- uk: прецель
+  de: die Brezel
+  meaning: {en: pretzel}
+  standard: крендель
+  status: confirmed
+  sources:
+    - id: antoniuk-chernysh-2026
+    - id: everest
+
+- uk: цвібак
+  de: der Zwieback
+  meaning: {en: "rusk; fruit cake"}
+  standard: "сухар; кекс"
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/цвібак"
+      says: "запозичення з німецької мови"
+    - id: prokopchuk-prymak
+    - id: everest
+    - id: lviv-dictionary
+
+- uk: ґрис
+  de: der Grieß
+  meaning: {en: semolina}
+  standard: манна крупа
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/ґрис"
+      says: "запозичено через посередництво польської мови (в українську) з німецької"
+    - id: everest
+
+- uk: кварґель
+  de: der Quargel
+  meaning: {en: sour-milk cheese}
+  standard: кисломолочний сир
+  status: confirmed
+  sources:
+    - id: antoniuk-chernysh-2026
+  note:
+    en: "The study compares it with \"Quark\". The cheese is called \"Quargel\" in Austria."
+    uk: "У дослідженні порівняно з Quark. В Австрії сир зветься Quargel."
+    de: "Die Studie vergleicht es mit «Quark». In Österreich heißt der Käse «Quargel»."
+
+- uk: кнайпа
+  de: die Kneipe
+  meaning: {en: pub}
+  standard: "пивна, шинок"
+  status: confirmed
+  sources:
+    - id: antoniuk-chernysh-2026
+    - id: lviv-dictionary
+    - id: galician-dictionary
+    - id: besters-dilger-2002
+
+- uk: гальба
+  de: das Halbe
+  meaning: {en: half-litre mug of beer}
+  standard: півлітровий кухоль
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/гальба"
+      says: "через польське посередництво запозичено з німецької мови"
+    - id: everest
+    - id: lviv-dictionary
+    - id: galician-dictionary
+    - id: yakym-2012
+
+- uk: зайдель
+  de: das Seidel
+  meaning: {en: beer mug}
+  standard: пивний кухоль
+  status: confirmed
+  sources:
+    - id: antoniuk-chernysh-2026
+
+- uk: льокаль
+  de: das Lokal
+  meaning: {en: "restaurant, pub"}
+  standard: "ресторан, заклад"
+  status: unreliable
+  reason: weak-source
+  sources:
+    - id: lviv-dictionary
+    - id: galician-dictionary
+
+- uk: тринґельд
+  de: das Trinkgeld
+  meaning: {en: tip}
+  standard: чайові
+  status: confirmed
+  sources:
+    - id: antoniuk-chernysh-2026
+    - id: besters-dilger-2002
+
+- uk: рата
+  de: die Rate
+  meaning: {en: instalment}
+  standard: "внесок, частина платежу"
+  status: unreliable
+  reason: sources-disagree
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/рата"
+      says: "запозичено, можливо, через польське посередництво з латинської мови"
+    - id: antoniuk-chernysh-2026
+
+- uk: цвікер
+  de: der Zwicker
+  meaning: {en: "pince-nez, glasses"}
+  standard: пенсне
+  status: unreliable
+  reason: weak-source
+  sources:
+    - id: lviv-dictionary
+
+- uk: цедулка
+  de: der Zettel
+  meaning: {en: "note, slip of paper"}
+  standard: записка
+  status: unreliable
+  reason: other-origin
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/цедулка"
+      says: "запозичене з латинської мови, можливо, через польську"
+    - id: lviv-dictionary
+
+- uk: шмінка
+  de: die Schminke
+  meaning: {en: "lipstick, make-up"}
+  standard: "помада, грим"
+  status: unreliable
+  reason: weak-source
+  sources:
+    - id: lviv-dictionary
+
+- uk: файка
+  de: die Pfeife
+  meaning: {en: pipe (tobacco)}
+  standard: люлька
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/файка"
+      says: "очевидно, через польське посередництво запозичене з німецької мови"
+    - id: galician-dictionary
+    - id: besters-dilger-2002
+
+- uk: фризура
+  de: die Frisur
+  meaning: {en: hairstyle}
+  standard: зачіска
+  status: unreliable
+  reason: sources-disagree
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/фризура"
+      says: "запозичення з французької мови"
+    - id: antoniuk-chernysh-2026
+    - id: galician-dictionary
+
+- uk: фризієр
+  de: der Friseur
+  meaning: {en: hairdresser}
+  standard: перукар
+  status: confirmed
+  sources:
+    - id: antoniuk-chernysh-2026
+
+- uk: шваґер
+  de: der Schwager
+  meaning: {en: brother-in-law}
+  standard: "швагро, чоловік сестри"
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/шваґер"
+      says: "запозичене (можливо, через польське посередництво) з німецької мови"
+    - id: everest
+    - id: hvozdyak-2016
+    - id: galician-dictionary
+
+- uk: кумпель
+  de: der Kumpel
+  meaning: {en: "mate, pal"}
+  standard: приятель
+  status: unreliable
+  reason: weak-source
+  sources:
+    - id: everest
+
+- uk: фраєр
+  de: der Freier
+  meaning: {en: "dandy; suitor", de: "der Geck, der Verehrer"}
+  standard: "франт, залицяльник"
+  german_meaning: {en: now a prostitute's client, uk: клієнт повії}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/фраєр"
+      says: "запозичене з німецької мови, можливо, через польське посередництво"
+    - id: everest
+    - id: hvozdyak-2016
+    - id: besters-dilger-2002
+
+- uk: гунцвут
+  de: der Hundsfott
+  meaning: {en: rascal}
+  standard: "шибеник, пройдисвіт"
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/гунцвут"
+      says: "через польську мову запозичено з німецької"
+    - id: prokopchuk-prymak
+    - id: everest
+
+- uk: банькарт
+  de: der Bankert
+  meaning: {en: illegitimate child}
+  standard: байстрюк
+  status: unreliable
+  reason: weak-source
+  sources:
+    - id: everest
+
+- uk: шпіцлик
+  de: der Spitzel
+  meaning: {en: informer}
+  standard: "донощик, шпик"
+  status: confirmed
+  sources:
+    - id: hvozdyak-2016
+
+- uk: лумп
+  de: der Lump
+  meaning: {en: good-for-nothing}
+  standard: "нероба, негідник"
+  status: confirmed
+  sources:
+    - id: hvozdyak-2016
+
+- uk: бакфіш
+  de: der Backfisch
+  meaning: {en: teenage girl}
+  standard: дівчина-підліток
+  status: confirmed
+  sources:
+    - id: lviv-dictionary
+    - id: besters-dilger-2002
+  note:
+    en: "Dated in German too."
+    uk: "Застаріле й у німецькій."
+    de: "Auch im Deutschen veraltet."
+
+- uk: файрант
+  de: der Feierabend
+  meaning: {en: end of the working day}
+  standard: кінець робочого дня
+  status: confirmed
+  sources:
+    - id: antoniuk-chernysh-2026
+    - id: lviv-dictionary
+
+- uk: урльоп
+  de: der Urlaub
+  meaning: {en: "leave, holiday"}
+  standard: відпустка
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/урльоп"
+      says: "через посередництво польської мови запозичене із середньоверхньонімецької"
+    - id: antoniuk-chernysh-2026
+    - id: besters-dilger-2002
+    - id: hvozdyak-2016
+
+- uk: штімунг
+  de: die Stimmung
+  meaning: {en: mood}
+  standard: настрій
+  status: confirmed
+  sources:
+    - id: antoniuk-chernysh-2026
+    - id: lviv-dictionary
+
+- uk: фрайда
+  de: die Freude
+  meaning: {en: joy}
+  standard: радість
+  status: confirmed
+  sources:
+    - id: antoniuk-chernysh-2026
+    - id: lviv-dictionary
+
+- uk: віц
+  de: der Witz
+  meaning: {en: joke}
+  standard: жарт
+  status: confirmed
+  sources:
+    - id: antoniuk-chernysh-2026
+
+- uk: пех
+  de: das Pech
+  meaning: {en: bad luck}
+  standard: невдача
+  status: confirmed
+  sources:
+    - id: everest
+    - id: besters-dilger-2002
+
+- uk: фана
+  de: die Fahne
+  meaning: {en: flag}
+  standard: прапор
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/фана"
+      says: "через польське посередництво запозичене з німецької мови"
+    - id: klimchuk-2009
+    - id: antoniuk-chernysh-2026
+    - id: everest
+    - id: besters-dilger-2002
+
+- uk: ваха
+  de: die Wache
+  meaning: {en: guard}
+  standard: варта
+  status: confirmed
+  sources:
+    - id: antoniuk-chernysh-2026
+    - id: lviv-dictionary
+
+- uk: алярм
+  de: der Alarm
+  meaning: {en: alarm}
+  standard: тривога
+  status: unreliable
+  reason: sources-disagree
+  route: {via: [Polish], root: Italian}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/алярм"
+      says: "запозичено з французької або німецької мови через посередництво польської"
+    - id: antoniuk-chernysh-2026
+    - id: galician-dictionary
+
+- uk: поліцай
+  de: der Polizist
+  meaning: {en: policeman}
+  standard: поліцейський
+  status: confirmed
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/поліцай"
+      says: "видозмінене запозичення з німецької мови"
+    - id: besters-dilger-2002
+
+- uk: ґлянц
+  de: der Glanz
+  meaning: {en: shine}
+  standard: блиск
+  status: confirmed
+  sources:
+    - id: antoniuk-chernysh-2026
+    - id: lviv-dictionary
+    - id: besters-dilger-2002
+
+- uk: цло
+  de: der Zoll
+  meaning: {en: customs duty}
+  standard: мито
+  status: confirmed
+  sources:
+    - id: klimchuk-2009
+
+- uk: фант
+  de: das Pfand
+  meaning: {en: "pledge, forfeit"}
+  standard: застава
+  status: confirmed
+  route: {via: [Polish], root: French}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/фант"
+      says: "через польське посередництво запозичене з німецької мови"
+    - id: klimchuk-2009
+
+- uk: "крейцер, ґрейцар"
+  de: der Kreuzer
+  meaning: {en: kreutzer (coin)}
+  standard: крейцер (монета)
+  status: confirmed
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/крейцер"
+      says: "запозичення з німецької мови"
+    - id: encyclopedia
+    - id: klimchuk-2009
+    - id: lviv-dictionary
+
+- uk: зецер
+  de: der Setzer
+  meaning: {en: typesetter}
+  standard: складач (у друкарні)
+  status: confirmed
+  sources:
+    - id: klimchuk-2009
+
+- uk: шкіц
+  de: die Skizze
+  meaning: {en: sketch}
+  standard: ескіз
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/шкіц"
+      says: "запозичене з італійської мови (через німецьке посередництво, пор. н. Skízze"
+    - id: klimchuk-2009
+
+- uk: матура
+  de: die Matura
+  meaning: {en: school-leaving exam}
+  standard: випускний іспит
+  status: confirmed
+  route: {via: [Polish], root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/матура"
+      says: "через посередництво польської мови запозичено з німецької"
+    - id: lviv-dictionary
+  note:
+    en: "Austrian German."
+    uk: "З австрійської німецької."
+    de: "Österreichisches Deutsch."
+
+- uk: радирка
+  de: der Radiergummi
+  meaning: {en: eraser}
+  standard: гумка
+  status: confirmed
+  sources:
+    - id: antoniuk-chernysh-2026
+    - id: everest
+  note:
+    en: "From \"radieren\", to rub out."
+    uk: "Від radieren – «стирати»."
+    de: "Von «radieren»."
+
+- uk: люфтувати
+  de: lüften
+  meaning: {en: to air (a room)}
+  standard: провітрювати
+  status: confirmed
+  sources:
+    - id: antoniuk-chernysh-2026
+    - id: hvozdyak-2016
+
+- uk: пуцувати
+  de: putzen
+  meaning: {en: "to clean, to polish"}
+  standard: чистити
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/пуцувати"
+      says: "запозичення з німецької мови"
+    - id: prokopchuk-prymak
+    - id: everest
+    - id: hvozdyak-2016
+    - id: galician-dictionary
+    - id: besters-dilger-2002
+
+- uk: мельдувати
+  de: melden
+  meaning: {en: to report}
+  standard: "повідомляти, доповідати"
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/мельдувати"
+      says: "запозичене з німецької мови, можливо, через посередництво польської"
+    - id: prokopchuk-prymak
+    - id: everest
+    - id: hvozdyak-2016
+    - id: galician-dictionary
+    - id: yakym-2012
+
+- uk: маґлювати
+  de: mangeln
+  meaning: {en: to press laundry}
+  standard: качати білизну
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/маґлювати"
+      says: "через посередництво польської мови запозичено з німецької"
+    - id: lviv-dictionary
+
+- uk: штайфувати
+  de: steifen
+  meaning: {en: "to starch, to stiffen"}
+  standard: крохмалити
+  status: confirmed
+  sources:
+    - id: antoniuk-chernysh-2026
+    - id: lviv-dictionary
+
+- uk: шпрехати
+  de: sprechen
+  meaning: {en: to speak (joking)}
+  standard: розмовляти
+  status: confirmed
+  sources:
+    - id: antoniuk-chernysh-2026
+    - id: lviv-dictionary
+    - id: galician-dictionary
+
+- uk: шрайбувати
+  de: schreiben
+  meaning: {en: to write (joking)}
+  standard: писати
+  status: confirmed
+  sources:
+    - id: antoniuk-chernysh-2026
+    - id: lviv-dictionary
+
+- uk: штайгувати
+  de: steigen
+  meaning: {en: to stride, de: schreiten}
+  standard: крокувати
+  german_meaning: {en: to climb, uk: "підніматися, лізти"}
+  status: confirmed
+  sources:
+    - id: antoniuk-chernysh-2026
+    - id: lviv-dictionary
+
+- uk: швіцувати
+  de: schwitzen
+  meaning: {en: to sweat}
+  standard: пітніти
+  status: confirmed
+  sources:
+    - id: antoniuk-chernysh-2026
+
+- uk: шпанувати
+  de: spannen
+  meaning: {en: "to stretch, to tighten"}
+  standard: натягувати
+  status: confirmed
+  sources:
+    - id: antoniuk-chernysh-2026
+    - id: lviv-dictionary
+    - id: yakym-2012
+
+- uk: шпарувати
+  de: sparen
+  meaning: {en: to save (money)}
+  standard: заощаджувати
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/шпарувати"
+      says: "запозичення з німецької мови"
+    - id: antoniuk-chernysh-2026
+    - id: hvozdyak-2016
+
+- uk: кібіцувати
+  de: kiebitzen
+  meaning: {en: "to look on, to give unasked advice"}
+  standard: "спостерігати за грою, підказувати"
+  status: confirmed
+  sources:
+    - id: antoniuk-chernysh-2026
+
+- uk: траґати
+  de: tragen
+  meaning: {en: to carry}
+  standard: носити
+  status: unreliable
+  reason: weak-source
+  sources:
+    - id: everest
+
+- uk: райзувати
+  de: reisen
+  meaning: {en: to travel}
+  standard: подорожувати
+  status: unreliable
+  reason: weak-source
+  sources:
+    - id: everest
+
+- uk: вандрувати
+  de: wandern
+  meaning: {en: to wander, de: "wandern, umherziehen"}
+  standard: мандрувати
+  german_meaning: {en: to hike, uk: ходити в походи}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/вандрувати"
+      says: "запозичення з німецької мови"
+    - id: everest
+
+- uk: гайцувати
+  de: heizen
+  meaning: {en: to heat}
+  standard: "топити, опалювати"
+  status: confirmed
+  sources:
+    - id: everest
+    - id: hvozdyak-2016
+    - id: lviv-dictionary
+
+- uk: райбувати
+  de: reiben
+  meaning: {en: "to rub, to scrub"}
+  standard: терти
+  status: confirmed
+  sources:
+    - id: everest
+    - id: hvozdyak-2016
+
+- uk: "вінчувати, віншувати"
+  de: wünschen
+  meaning: {en: "to congratulate, to give good wishes"}
+  standard: "вітати, бажати"
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/віншувати"
+      says: "через польське посередництво запозичене з середньоверхньонімецької мови"
+    - id: hvozdyak-2016
+    - id: besters-dilger-2002
+
+- uk: ґратулювати
+  de: gratulieren
+  meaning: {en: to congratulate}
+  standard: вітати
+  status: confirmed
+  sources:
+    - id: hvozdyak-2016
+
+- uk: зіхер
+  de: sicher
+  meaning: {en: "surely, safe"}
+  standard: "певно, надійно"
+  status: confirmed
+  sources:
+    - id: antoniuk-chernysh-2026
+    - id: besters-dilger-2002
+
+- uk: фест
+  de: fest
+  meaning: {en: "very; solid"}
+  standard: "дуже; міцний"
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/фест"
+      says: "запозичення з польської мови; походить від нім. fest"
+    - id: prokopchuk-prymak
+    - id: everest
+    - id: hvozdyak-2016
+    - id: lviv-dictionary
+    - id: galician-dictionary
+
+- uk: фертик
+  de: fertig
+  meaning: {en: "finished, that's it"}
+  standard: "готово, кінець"
+  status: confirmed
+  sources:
+    - id: hvozdyak-2016
+    - id: galician-dictionary
+
+- uk: ґанц
+  de: ganz
+  meaning: {en: entirely}
+  standard: цілком
+  status: confirmed
+  sources:
+    - id: hvozdyak-2016
+    - id: lviv-dictionary
+    - id: galician-dictionary
+
+- uk: фурт
+  de: fort
+  meaning: {en: constantly, de: ständig}
+  standard: постійно
+  german_meaning: {en: "away, gone", uk: геть}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/фурт"
+      says: "запозичення з польської мови"
+    - id: antoniuk-chernysh-2026
+    - id: lviv-dictionary
+
+- uk: дурх
+  de: durch
+  meaning: {en: right through}
+  standard: наскрізь
+  status: confirmed
+  sources:
+    - id: antoniuk-chernysh-2026
+
+- uk: "ферфлюхтер, фафлюхтер"
+  de: verflucht
+  meaning: {en: damned}
+  standard: проклятий
+  status: unreliable
+  reason: weak-source
+  sources:
+    - id: everest

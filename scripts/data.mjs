@@ -1,0 +1,121 @@
+// Reads the YAML files and checks them. Used by the build and by the tests.
+import { readFileSync, readdirSync } from "node:fs";
+import { LineCounter, parseDocument } from "yaml";
+
+export const LANGUAGES = ["en", "uk", "de"];
+export const REASONS = ["other-origin", "related-word", "older-loan", "sources-disagree", "weak-source"];
+export const ORIGINS = ["Polish", "Russian", "Czech", "Slovak", "Hungarian", "French", "Italian", "Latin", "Greek", "Arabic", "English", "Dutch", "Spanish", "Turkic", "Gothic", "Persian", "Slavic"];
+export const SOURCE_TYPES = ["dictionary", "study", "article", "blog"];
+const FIELDS = ["uk", "de", "meaning", "standard", "german_meaning", "status", "reason", "route", "sources", "note"];
+
+const root = new URL("..", import.meta.url);
+const isText = (value) => typeof value === "string" && value.trim() !== "";
+const isLink = (value) => isText(value) && /^https?:\/\/\S+$/.test(value);
+const isGroup = (value) => value !== null && typeof value === "object" && !Array.isArray(value);
+const list = (value) => (Array.isArray(value) ? value : value == null ? [] : [value]);
+
+/** Reads one YAML text. Lines are the line numbers of the items when the text is a list. */
+export function read(text, file) {
+  const lineCounter = new LineCounter();
+  const document = parseDocument(text, { lineCounter });
+  const problems = document.errors.map((error) => ({
+    file,
+    line: error.linePos?.[0].line ?? 1,
+    text: `this is not valid YAML. ${error.message.split("\n")[0]}`,
+  }));
+  const lines = (document.contents?.items ?? []).map((item) => (item?.range ? lineCounter.linePos(item.range[0]).line : 1));
+  return { value: problems.length ? null : document.toJS(), lines, problems };
+}
+
+/** Turns the texts of one topic file into words. A source may be written as just its id. */
+export function wordsFrom(text, topic) {
+  const file = `words/${topic}.yaml`;
+  const { value, lines, problems } = read(text, file);
+  if (value != null && !Array.isArray(value)) problems.push({ file, line: 1, text: `the file must be a list, each word starts with "- uk:"` });
+  const words = (Array.isArray(value) ? value : []).map((word, index) => ({
+    ...(isGroup(word) ? word : {}),
+    ...(isGroup(word) && word.sources !== undefined && { sources: list(word.sources).map((source) => (isText(source) ? { id: source } : source)) }),
+    topic,
+    line: lines[index],
+  }));
+  return { words, problems };
+}
+
+export function load() {
+  const open = (file) => readFileSync(new URL(file, root), "utf8");
+  const topics = read(open("topics.yaml"), "topics.yaml");
+  const sources = read(open("sources.yaml"), "sources.yaml");
+  const problems = [...topics.problems, ...sources.problems];
+  const words = [];
+  const files = readdirSync(new URL("words/", root)).filter((file) => !file.startsWith("."));
+  for (const { id } of topics.value ?? []) {
+    if (!files.includes(`${id}.yaml`)) {
+      problems.push({ file: "topics.yaml", line: 1, text: `${id}: the file words/${id}.yaml is missing` });
+      continue;
+    }
+    const topic = wordsFrom(open(`words/${id}.yaml`), id);
+    words.push(...topic.words);
+    problems.push(...topic.problems);
+  }
+  if (topics.value) {
+    for (const file of files) {
+      if (!topics.value.some(({ id }) => file === `${id}.yaml`)) problems.push({ file: `words/${file}`, line: 1, text: "add this topic to topics.yaml" });
+    }
+  }
+  return { topics: topics.value ?? [], sources: sources.value ?? {}, words, problems };
+}
+
+/** Every mistake, with its file and line. */
+export function check({ topics, sources, words, problems: found = [] }) {
+  const problems = [...found];
+  for (const topic of topics) {
+    for (const language of LANGUAGES) {
+      if (!isText(topic[language])) problems.push({ file: "topics.yaml", line: 1, text: `${topic.id}: the name in "${language}" is missing` });
+    }
+  }
+  for (const [id, source] of Object.entries(sources)) {
+    const say = (text) => problems.push({ file: "sources.yaml", line: 1, text: `${id}: ${text}` });
+    for (const field of ["title", "short"]) if (!isText(source?.[field])) say(`"${field}" is missing`);
+    if (!SOURCE_TYPES.includes(source?.type)) say(`"type" must be one of: ${SOURCE_TYPES.join(", ")}`);
+    if (typeof source?.reliable !== "boolean") say(`"reliable" must be true or false`);
+    if (!isLink(source?.url)) say(`"url" must be a link that starts with http`);
+  }
+  // A broken sources file would make every word look wrong.
+  const sourcesKnown = !found.some(({ file }) => file === "sources.yaml");
+  const seen = new Map();
+  for (const word of words) {
+    const file = `words/${word.topic}.yaml`;
+    const say = (text) => problems.push({ file, line: word.line, text: `${isText(word.uk) ? word.uk : "?"}: ${text}` });
+    for (const field of Object.keys(word)) if (!["topic", "line", ...FIELDS].includes(field)) say(`unknown field "${field}"`);
+    if (!isText(word.uk)) say(`"uk" is missing`);
+    if (!isText(word.de)) say(`"de" is missing`);
+    if (word.standard !== undefined && !isText(word.standard)) say(`"standard" must be a word`);
+    if (!isText(word.meaning?.en)) say(`"meaning" needs "en"`);
+    for (const field of ["meaning", "german_meaning"]) {
+      if (word[field] === undefined) continue;
+      if (!isGroup(word[field])) { say(`"${field}" must look like {en: roof}`); continue; }
+      for (const [language, text] of Object.entries(word[field])) if (!LANGUAGES.includes(language) || !isText(text)) say(`"${field}" has a mistake at "${language}"`);
+    }
+    if (word.german_meaning) {
+      if (!isText(word.meaning?.de)) say(`"meaning" needs "de", because the German word means something else`);
+      for (const language of ["en", "uk"]) if (!isText(word.german_meaning[language])) say(`"german_meaning" needs "${language}"`);
+    }
+    if (!["confirmed", "unreliable"].includes(word.status)) say(`"status" must be confirmed or unreliable`);
+    if (word.status === "unreliable" && !REASONS.includes(word.reason)) say(`"reason" must be one of: ${REASONS.join(", ")}`);
+    if (word.status === "confirmed" && word.reason) say(`a confirmed word has no "reason"`);
+    if (word.route !== undefined && !(isGroup(word.route) && (word.route.via === undefined || Array.isArray(word.route.via)))) say(`"route" must look like {via: [Polish], root: Latin}`);
+    else for (const language of [...(word.route?.via ?? []), ...list(word.route?.root)]) if (!ORIGINS.includes(language)) say(`unknown language "${language}" in "route"`);
+    if (word.note !== undefined && !isText(word.note) && !(isGroup(word.note) && Object.keys(word.note).length && Object.entries(word.note).every(([language, text]) => LANGUAGES.includes(language) && isText(text)))) say(`"note" must be a text, or texts for en, uk and de`);
+    const cited = word.sources ?? [];
+    if (!cited.length) say(`"sources" is missing`);
+    for (const source of cited) {
+      if (sourcesKnown && !Object.hasOwn(sources, source?.id)) say(`source "${source?.id}" is not in sources.yaml`);
+      if (source?.url !== undefined && !isLink(source.url)) say(`the "url" of ${source.id} must be a link that starts with http`);
+      if (source?.says !== undefined && !isText(source.says)) say(`"says" of ${source.id} must be a text`);
+    }
+    if (sourcesKnown && word.status === "confirmed" && !cited.some((source) => sources[source?.id]?.reliable)) say("a confirmed word needs a source marked reliable");
+    if (seen.has(word.uk)) say(`is already in ${seen.get(word.uk)}`);
+    else if (isText(word.uk)) seen.set(word.uk, `${file}, line ${word.line}`);
+  }
+  return problems;
+}

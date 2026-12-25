@@ -1,0 +1,364 @@
+- uk: ландшафт
+  de: die Landschaft
+  meaning: {en: landscape}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/ландшафт"
+      says: "запозичення з німецької мови"
+    - id: encyclopedia
+    - id: lutsenko-2024
+    - id: prokopchuk-prymak
+    - id: popular-articles
+
+- uk: курорт
+  de: der Kurort
+  meaning: {en: resort, de: "der Kurort, der Urlaubsort"}
+  german_meaning: {en: spa town only, uk: лікувальний курорт}
+  status: confirmed
+  route: {via: [Russian], root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/курорт"
+      says: "запозичене за посередництвом російської мови з німецької"
+    - id: lutsenko-2024
+    - id: prokopchuk-prymak
+    - id: popular-articles
+
+- uk: айсберг
+  de: der Eisberg
+  meaning: {en: iceberg}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/айсберг"
+      says: "запозичення з німецької мови"
+    - id: lutsenko-2024
+    - id: prokopchuk-prymak
+
+- uk: бухта
+  de: die Bucht
+  meaning: {en: bay}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/бухта"
+      says: "запозичення з німецької мови"
+    - id: lutsenko-2024
+
+- uk: пудель
+  de: der Pudel
+  meaning: {en: poodle}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/пудель"
+      says: "запозичення з німецької мови"
+    - id: lutsenko-2024
+    - id: besters-dilger-2002
+
+- uk: шпіц
+  de: der Spitz
+  meaning: {en: spitz (dog)}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/шпіц"
+      says: "запозичення з німецької мови"
+    - id: lutsenko-2024
+
+- uk: такса
+  de: der Dachshund
+  meaning: {en: dachshund}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/такса"
+      says: "запозичення з німецької мови"
+    - id: lutsenko-2024
+  note:
+    en: "From the short form \"Dachs\"."
+    uk: "Від скороченої форми Dachs."
+    de: "Von der Kurzform «Dachs»."
+
+- uk: айстра
+  de: die Aster
+  meaning: {en: aster}
+  status: confirmed
+  route: {root: Greek}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/айстра"
+      says: "запозичення з німецької мови"
+    - id: wiktionary
+
+- uk: шлагбаум
+  de: der Schlagbaum
+  meaning: {en: "barrier (road, railway)"}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/шлагбаум"
+      says: "запозичення з німецької мови"
+    - id: lutsenko-2024
+    - id: prokopchuk-prymak
+    - id: popular-articles
+  note:
+    en: "Modern German says \"die Schranke\"."
+    uk: "Сучасною німецькою – die Schranke."
+    de: "Heute sagt man meist «die Schranke»."
+
+- uk: автобан
+  de: die Autobahn
+  meaning: {en: motorway}
+  status: confirmed
+  sources:
+    - id: lutsenko-2024
+
+- uk: мопед
+  de: das Moped
+  meaning: {en: moped}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/мопед"
+      says: "запозичення з німецької мови"
+    - id: lutsenko-2024
+
+- uk: фура
+  de: die Fuhre
+  meaning: {en: "wagon, lorry", de: "der Lastwagen, das Fuhrwerk"}
+  german_meaning: {en: load, uk: "вантаж, хура"}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/фура"
+      says: "запозичення з німецької мови"
+    - id: blog-glossary
+
+- uk: фурман
+  de: der Fuhrmann
+  meaning: {en: wagoner}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/фурман"
+      says: "запозичення з німецької мови"
+    - id: blog-glossary
+
+- uk: мандрувати
+  de: wandern
+  meaning: {en: "to travel, to roam", de: "reisen, umherziehen"}
+  german_meaning: {en: to hike, uk: ходити в походи}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/мандрувати"
+      says: "запозичення з німецької мови"
+    - id: besters-dilger-2002
+
+- uk: шлях
+  de: der Schlag
+  meaning: {en: "road, way", de: der Weg}
+  german_meaning: {en: blow, uk: удар}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/шлях"
+      says: "запозичене з німецької мови, можливо, за посередництвом польської"
+    - id: besters-dilger-2002
+    - id: blog-glossary
+
+- uk: бук
+  de: die Buche
+  meaning: {en: beech}
+  status: unreliable
+  reason: older-loan
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/бук"
+      says: "псл. *buky, род. в. *bukъve, що потім змінилось у *bukъ за аналогією до інших назв дерев типу klenъ, ѵęzъ, grabъ, dǫbъ"
+    - id: encyclopedia
+
+- uk: лан
+  de: das Lehen
+  meaning: {en: field, de: das Feld}
+  german_meaning: {en: fief (feudal estate), uk: лен (феодальний наділ)}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/лан"
+      says: "через посередництво польської і чеської мов запозичено з середньоверхньонімецької"
+    - id: blog-glossary
+
+- uk: мінога
+  de: das Neunauge
+  meaning: {en: lamprey}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/мінога"
+      says: "через посередництво польської мови запозичено з німецької"
+    - id: lutsenko-2024
+
+- uk: череда
+  de: die Herde
+  meaning: {en: herd}
+  status: unreliable
+  reason: related-word
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/череда"
+      says: "псл. *čеrda (*kerdā)"
+    - id: blog-glossary
+
+- uk: гай
+  de: der Hain
+  meaning: {en: grove}
+  status: unreliable
+  reason: other-origin
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/гай"
+      says: "псл. *gajь, очевидно, пов'язане з gojiti, укр. гоїти (первісне)"
+    - id: blog-glossary
+
+- uk: метелик
+  de: der Schmetterling
+  meaning: {en: butterfly}
+  status: unreliable
+  reason: other-origin
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/метелик"
+      says: "псл. motylь, metylь"
+    - id: blog-glossary
+
+- uk: ставок
+  de: der Stau
+  meaning: {en: pond, de: der Teich}
+  german_meaning: {en: congestion, uk: "затор, підпір"}
+  status: unreliable
+  reason: other-origin
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/ставок"
+      says: "псл. staviti (stavěti), каузатив до stati"
+    - id: blog-glossary
+
+- uk: вальдшнеп
+  de: die Waldschnepfe
+  meaning: {en: woodcock}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/вальдшнеп"
+      says: "запозичення з німецької мови"
+    - id: wiktionary
+
+- uk: гієна
+  de: die Hyäne
+  meaning: {en: hyena}
+  status: confirmed
+  route: {root: Greek}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/гієна"
+      says: "запозичено в давньоруську мову з грецької і, пізніше, в українську мову з німецької"
+    - id: wiktionary
+
+- uk: пасажир
+  de: der Passagier
+  meaning: {en: passenger}
+  status: confirmed
+  route: {root: Italian}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/пасажир"
+      says: "запозичення з німецької мови"
+    - id: wiktionary
+
+- uk: рейс
+  de: die Reise
+  meaning: {en: "scheduled trip, flight", de: "die Fahrt, der Flug"}
+  german_meaning: {en: journey, uk: подорож}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/рейс"
+      says: "запозичення з німецької мови"
+    - id: wiktionary
+
+- uk: траса
+  de: die Trasse
+  meaning: {en: "route, highway", de: "die Fernstraße, die Trasse"}
+  german_meaning: {en: marked-out route, uk: прокладений маршрут}
+  status: confirmed
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/траса"
+      says: "запозичення з німецької мови"
+    - id: wiktionary
+
+- uk: фен
+  de: der Föhn
+  meaning: {en: foehn (warm wind)}
+  status: confirmed
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/фен"
+      says: "запозичення з німецької мови"
+    - id: wiktionary
+
+- uk: ягдташ
+  de: die Jagdtasche
+  meaning: {en: game bag}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/ягдташ"
+      says: "запозичення з німецької мови"
+
+- uk: квартал
+  de: das Quartal
+  meaning: {en: "city block; quarter of a year", de: "der Häuserblock, das Quartal"}
+  german_meaning: {en: quarter of a year, uk: три місяці}
+  status: unreliable
+  reason: sources-disagree
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/квартал"
+      says: "через посередництво німецької мови (нім. Quartál) запозичено з середньолатинської"
+    - id: wiktionary
+
+- uk: миля
+  de: die Meile
+  meaning: {en: mile}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/миля"
+      says: "через посередництво середньоверхньонімецької мови (свн. mῑle) запозичено з латинської"
+
+- uk: морг
+  de: der Morgen
+  meaning: {en: old measure of land}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/морг"
+      says: "через посередництво польської мови запозичено з німецької"
+
+- uk: фіалка
+  de: das Veilchen
+  meaning: {en: violet}
+  status: confirmed
+  route: {via: [Polish], root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/фіалка"
+      says: "запозичене з німецької мови, можливо, через польське посередництво"

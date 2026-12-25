@@ -1,0 +1,384 @@
+- uk: крумплі
+  de: die Grundbirne
+  meaning: {en: potatoes}
+  standard: картопля
+  status: confirmed
+  route: {via: [Hungarian]}
+  sources:
+    - id: hvozdyak-2016
+  note:
+    en: "From a dialect word for potatoes."
+    uk: "Від діалектної назви картоплі."
+    de: "Von einem mundartlichen Wort für Kartoffeln."
+
+- uk: фрішний
+  de: frisch
+  meaning: {en: fresh}
+  standard: свіжий
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/фрішний"
+      says: "запозичення з німецької мови"
+    - id: hvozdyak-2016
+
+- uk: фріштик
+  de: das Frühstück
+  meaning: {en: breakfast}
+  standard: сніданок
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/фріштик"
+      says: "запозичення з німецької мови"
+    - id: hvozdyak-2016
+
+- uk: фріштикувати
+  de: frühstücken
+  meaning: {en: to have breakfast}
+  standard: снідати
+  status: confirmed
+  sources:
+    - id: hvozdyak-2016
+
+- uk: ташка
+  de: die Tasche
+  meaning: {en: bag}
+  standard: сумка
+  status: confirmed
+  route: {root: Arabic}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/ташка"
+      says: "запозичення з німецької мови"
+    - id: hvozdyak-2016
+
+- uk: фірганґи
+  de: der Vorhang
+  meaning: {en: curtains}
+  standard: фіранки
+  status: confirmed
+  sources:
+    - id: hvozdyak-2016
+
+- uk: штрімфлі
+  de: der Strumpf
+  meaning: {en: "stockings, socks"}
+  standard: "панчохи, шкарпетки"
+  status: confirmed
+  sources:
+    - id: hvozdyak-2016
+
+- uk: шурц
+  de: die Schürze
+  meaning: {en: apron}
+  standard: фартух
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/шурц"
+      says: "запозичення з німецької мови"
+    - id: hvozdyak-2016
+
+- uk: шлаєр
+  de: der Schleier
+  meaning: {en: veil}
+  standard: "вуаль, фата"
+  status: confirmed
+  sources:
+    - id: hvozdyak-2016
+
+- uk: біґлязь
+  de: das Bügeleisen
+  meaning: {en: iron (for clothes)}
+  standard: праска
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/біґлязь"
+      says: "запозичення з німецької мови"
+    - id: hvozdyak-2016
+
+- uk: біґлювати
+  de: bügeln
+  meaning: {en: to iron}
+  standard: прасувати
+  status: confirmed
+  sources:
+    - id: hvozdyak-2016
+
+- uk: шпайз
+  de: die Speisekammer
+  meaning: {en: pantry}
+  standard: комора
+  status: confirmed
+  sources:
+    - id: hvozdyak-2016
+  note:
+    en: "Austrian short form: \"die Speis\"."
+    uk: "Австрійська коротка форма – die Speis."
+    de: "Österreichische Kurzform: «die Speis»."
+
+- uk: канта
+  de: die Kanne
+  meaning: {en: "can, jug"}
+  standard: "бідон, глечик"
+  status: confirmed
+  sources:
+    - id: hvozdyak-2016
+
+- uk: шалка
+  de: die Schale
+  meaning: {en: cup, de: die Tasse}
+  standard: чашка
+  german_meaning: {en: bowl, uk: "миска, чаша"}
+  status: confirmed
+  sources:
+    - id: hvozdyak-2016
+  note:
+    en: "\"Schale\" means a cup in Austria."
+    uk: "В Австрії Schale означає чашку."
+    de: "In Österreich heißt eine Tasse «Schale»."
+
+- uk: бротванка
+  de: die Bratpfanne
+  meaning: {en: roasting tin}
+  standard: "деко, бляшанка для печені"
+  status: confirmed
+  sources:
+    - id: hvozdyak-2016
+
+- uk: танір
+  de: der Teller
+  meaning: {en: plate}
+  standard: тарілка
+  status: unreliable
+  reason: sources-disagree
+  route: {via: [Hungarian]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/танір"
+      says: "запозичення з угорської мови"
+    - id: hvozdyak-2016
+
+- uk: цайґер
+  de: der Zeiger
+  meaning: {en: clock hand}
+  standard: стрілка годинника
+  status: confirmed
+  sources:
+    - id: hvozdyak-2016
+
+- uk: винкель
+  de: der Winkel
+  meaning: {en: "corner; set square", de: "die Ecke, der Winkel"}
+  standard: "куток; косинець"
+  german_meaning: {en: angle, uk: кут}
+  status: confirmed
+  sources:
+    - id: hvozdyak-2016
+
+- uk: цуґ
+  de: der Zug
+  meaning: {en: "train; draught"}
+  standard: "поїзд; протяг"
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/цуґ"
+      says: "запозичене з німецької мови, можливо, через посередництво польської"
+    - id: hvozdyak-2016
+
+- uk: гоблик
+  de: der Hobel
+  meaning: {en: plane (tool)}
+  standard: рубанок
+  status: confirmed
+  sources:
+    - id: hvozdyak-2016
+
+- uk: гоблювати
+  de: hobeln
+  meaning: {en: to plane}
+  standard: стругати
+  status: confirmed
+  sources:
+    - id: hvozdyak-2016
+
+- uk: "гокерлик, гокерло"
+  de: der Hocker
+  meaning: {en: stool}
+  standard: табуретка
+  status: confirmed
+  sources:
+    - id: hvozdyak-2016
+    - id: yakym-2012
+
+- uk: васерваґа
+  de: die Wasserwaage
+  meaning: {en: spirit level}
+  standard: рівень (інструмент)
+  status: confirmed
+  sources:
+    - id: hvozdyak-2016
+    - id: antoniuk-chernysh-2026
+
+- uk: рігель
+  de: der Riegel
+  meaning: {en: bolt}
+  standard: засув
+  status: confirmed
+  sources:
+    - id: hvozdyak-2016
+  note:
+    en: "Hvozdyak records the form ріглі."
+    uk: "Гвоздяк наводить форму «ріглі»."
+    de: "Hwosdjak nennt die Form «ріглі»."
+
+- uk: шутер
+  de: der Schotter
+  meaning: {en: gravel}
+  standard: "гравій, щебінь"
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/шутер"
+      says: "запозичення з німецької мови"
+    - id: hvozdyak-2016
+
+- uk: флінта
+  de: die Flinte
+  meaning: {en: shotgun}
+  standard: рушниця
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/флінта"
+      says: "запозичення з німецької мови"
+    - id: hvozdyak-2016
+
+- uk: трогер
+  de: der Träger
+  meaning: {en: "porter; girder"}
+  standard: "носій; балка"
+  status: confirmed
+  sources:
+    - id: hvozdyak-2016
+
+- uk: шовгор
+  de: der Schwager
+  meaning: {en: brother-in-law}
+  standard: швагро
+  status: confirmed
+  route: {via: [Hungarian]}
+  sources:
+    - id: hvozdyak-2016
+
+- uk: шваблик
+  de: das Schwefelholz
+  meaning: {en: match}
+  standard: сірник
+  status: confirmed
+  route: {via: [Slovak]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/шваблик"
+      says: "запозиченого з німецької мови, можливо, за польським посередництвом, Schwefel (свн. swёvel, swёbel, двн. swёual)"
+    - id: hvozdyak-2016
+  note:
+    en: "The German word is dated. Today it is \"das Streichholz\"."
+    uk: "Німецьке слово застаріле. Сьогодні – das Streichholz."
+    de: "Veraltet. Heute sagt man «das Streichholz»."
+
+- uk: парадички
+  de: der Paradeiser
+  meaning: {en: tomatoes}
+  standard: помідори
+  status: confirmed
+  route: {via: [Hungarian]}
+  sources:
+    - id: hvozdyak-2016
+  note:
+    en: "Austrian German for tomato."
+    uk: "Австрійська назва помідора."
+    de: "Österreichisch für Tomate."
+
+- uk: госундраґи
+  de: der Hosenträger
+  meaning: {en: braces}
+  standard: підтяжки
+  status: confirmed
+  sources:
+    - id: hvozdyak-2016
+
+- uk: "шаланта, шалата"
+  de: der Salat
+  meaning: {en: "lettuce, salad"}
+  standard: салат
+  status: unreliable
+  reason: sources-disagree
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/шалата"
+      says: "через польське посередництво запозичено з італійської мови"
+    - id: hvozdyak-2016
+
+- uk: тинта
+  de: die Tinte
+  meaning: {en: ink}
+  standard: чорнило
+  status: confirmed
+  sources:
+    - id: hvozdyak-2016
+
+- uk: шіковний
+  de: geschickt
+  meaning: {en: skilful}
+  standard: "вправний, спритний"
+  status: confirmed
+  sources:
+    - id: hvozdyak-2016
+
+- uk: штимувати
+  de: stimmen
+  meaning: {en: "to be right, to fit"}
+  standard: "відповідати, пасувати"
+  status: confirmed
+  sources:
+    - id: hvozdyak-2016
+
+- uk: коц
+  de: der Kotzen
+  meaning: {en: coarse blanket}
+  standard: груба ковдра
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/коц"
+      says: "запозичення з давньоверхньонімецької мови"
+    - id: yakym-2012
+  note:
+    en: "Southern German and Austrian."
+    uk: "З південнонімецької та австрійської."
+    de: "Süddeutsch und österreichisch."
+
+- uk: шрубстак
+  de: der Schraubstock
+  meaning: {en: vice}
+  standard: лещата
+  status: confirmed
+  sources:
+    - id: yakym-2012
+    - id: besters-dilger-2002
+
+- uk: обцас
+  de: der Absatz
+  meaning: {en: heel}
+  standard: "каблук, підбор"
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/обцас"
+      says: "запозичення з польської мови; походить від н. Absatz"
+    - id: yakym-2012

@@ -1,0 +1,227 @@
+- uk: фартух
+  de: das Vortuch
+  meaning: {en: apron}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/фартух"
+      says: "через посередництво польської мови запозичене з німецької"
+    - id: besters-dilger-2002
+    - id: popular-articles
+  note:
+    en: "Modern German says \"die Schürze\"."
+    uk: "Сучасною німецькою – die Schürze."
+    de: "Veraltet. Heute sagt man «die Schürze»."
+
+- uk: краватка
+  de: die Krawatte
+  meaning: {en: tie}
+  status: unreliable
+  reason: sources-disagree
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/краватка"
+      says: "через польську мову запозичено з французької"
+    - id: prokopchuk-prymak
+    - id: popular-articles
+    - id: blog-glossary
+
+- uk: галстук
+  de: das Halstuch
+  meaning: {en: tie, de: die Krawatte}
+  german_meaning: {en: neckerchief, uk: шийна хустка}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/галстук"
+      says: "запозичення з німецької мови"
+    - id: lutsenko-2024
+
+- uk: хутро
+  de: das Futter
+  meaning: {en: fur, de: der Pelz}
+  german_meaning: {en: lining, uk: "підкладка, корм"}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/хутро"
+      says: "видозмінене запозичення з німецької мови, можливо, через посередництво польської"
+    - id: lutsenko-2024
+    - id: besters-dilger-2002
+
+- uk: шуба
+  de: die Schaube
+  meaning: {en: fur coat}
+  status: confirmed
+  route: {root: Arabic}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/шуба"
+      says: "запозичене з арабської мови, очевидно, за німецьким та італійським посередництвом"
+    - id: besters-dilger-2002
+  note:
+    en: "The German word is historical."
+    uk: "Німецьке слово вживають лише про історичний одяг."
+    de: "Das deutsche Wort ist historisch."
+
+- uk: кітель
+  de: der Kittel
+  meaning: {en: uniform jacket, de: die Uniformjacke}
+  german_meaning: {en: "smock, work coat", uk: робочий халат}
+  status: confirmed
+  route: {root: Arabic}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/кітель"
+      says: "запозичення з німецької мови"
+    - id: lutsenko-2024
+
+- uk: бавовна
+  de: die Baumwolle
+  meaning: {en: cotton}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/бавовна"
+      says: "запозичено з німецької"
+    - id: encyclopedia
+    - id: lutsenko-2024
+    - id: prokopchuk-prymak
+    - id: besters-dilger-2002
+    - id: blog-glossary
+
+- uk: рюкзак
+  de: der Rucksack
+  meaning: {en: backpack}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/рюкзак"
+      says: "запозичення з німецької мови"
+    - id: lutsenko-2024
+    - id: prokopchuk-prymak
+    - id: besters-dilger-2002
+    - id: popular-articles
+
+- uk: бюстгальтер
+  de: der Büstenhalter
+  meaning: {en: bra}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/бюстгальтер"
+      says: "запозичення з німецької мови"
+    - id: lutsenko-2024
+
+- uk: перука
+  de: die Perücke
+  meaning: {en: wig}
+  status: unreliable
+  reason: other-origin
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/перука"
+      says: "через польське посередництво запозичене з французької мови"
+    - id: blog-glossary
+
+- uk: бакенбарди
+  de: der Backenbart
+  meaning: {en: side whiskers}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/бакенбарди"
+      says: "запозичення з німецької мови"
+    - id: besters-dilger-2002
+
+- uk: штучний
+  de: das Stück
+  meaning: {en: artificial, de: künstlich}
+  german_meaning: {en: piece, uk: "шматок, штука"}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/штучний"
+      says: "запозичене з німецької мови, можливо, частково за посередництвом польської"
+    - id: besters-dilger-2002
+
+- uk: блакитний
+  de: blau
+  meaning: {en: light blue}
+  status: unreliable
+  reason: sources-disagree
+  route: {via: [Polish], root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/блакитний"
+      says: "запозичення з польської мови"
+    - id: blog-glossary
+
+- uk: вовна
+  de: die Wolle
+  meaning: {en: wool}
+  status: unreliable
+  reason: related-word
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/вовна"
+    - id: blog-glossary
+
+- uk: капелюх
+  de: die Kappe
+  meaning: {en: hat}
+  status: unreliable
+  reason: other-origin
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/капелюх"
+      says: "запозичення з польської мови"
+    - id: blog-glossary
+
+- uk: оксамит
+  de: der Samt
+  meaning: {en: velvet}
+  status: unreliable
+  reason: sources-disagree
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/оксамит"
+      says: "запозичення з грецької мови"
+    - id: besters-dilger-2002
+
+- uk: плюш
+  de: der Plüsch
+  meaning: {en: plush}
+  status: confirmed
+  route: {root: Arabic}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/плюш"
+      says: "запозичення з німецької мови"
+    - id: wiktionary
+
+- uk: рейтузи
+  de: die Reithose
+  meaning: {en: "leggings, long underpants", de: die Leggings}
+  german_meaning: {en: riding breeches, uk: штани для верхової їзди}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/рейтузи"
+      says: "запозичено через польське посередництво з німецької мови"
+    - id: wiktionary
+
+- uk: пантофель
+  de: der Pantoffel
+  meaning: {en: slipper}
+  status: confirmed
+  route: {via: [Polish], root: Greek}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/пантофель"
+      says: "очевидно, через польське і німецьке посередництво запозичено з французької мови"

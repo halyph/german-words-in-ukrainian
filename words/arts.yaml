@@ -1,0 +1,339 @@
+- uk: арфа
+  de: die Harfe
+  meaning: {en: harp}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/арфа"
+      says: "через польську мову з німецької"
+    - id: encyclopedia
+    - id: lutsenko-2024
+
+- uk: лютня
+  de: die Laute
+  meaning: {en: lute}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/лютня"
+      says: "через посередництво польської і німецької мов (снн. lūte, нвн. Laute"
+    - id: encyclopedia
+
+- uk: флейта
+  de: die Flöte
+  meaning: {en: flute}
+  status: unreliable
+  reason: sources-disagree
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/флейта"
+      says: "запозичення з італійської мови"
+    - id: encyclopedia
+
+- uk: цитра
+  de: die Zither
+  meaning: {en: zither}
+  status: confirmed
+  route: {root: Greek}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/цитра"
+      says: "запозичення з німецької мови"
+    - id: encyclopedia
+    - id: lutsenko-2024
+
+- uk: валторна
+  de: das Waldhorn
+  meaning: {en: French horn}
+  status: confirmed
+  route: {via: [Polish, Russian]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/валторна"
+      says: "запозичено з німецької мови через польську або російську"
+    - id: lutsenko-2024
+
+- uk: кларнет
+  de: die Klarinette
+  meaning: {en: clarinet}
+  status: unreliable
+  reason: sources-disagree
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/кларнет"
+      says: "запозичене, очевидно, через російську і польську мови з французької"
+    - id: besters-dilger-2002
+
+- uk: балетмейстер
+  de: der Ballettmeister
+  meaning: {en: choreographer}
+  status: confirmed
+  sources:
+    - id: lutsenko-2024
+
+- uk: шлягер
+  de: der Schlager
+  meaning: {en: hit song}
+  status: confirmed
+  sources:
+    - id: encyclopedia
+    - id: lutsenko-2024
+
+- uk: мольберт
+  de: das Malbrett
+  meaning: {en: easel}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/мольберт"
+      says: "запозичення з німецької мови"
+    - id: lutsenko-2024
+  note:
+    en: "Modern German says \"die Staffelei\"."
+    uk: "Сучасною німецькою – die Staffelei."
+    de: "Heute sagt man «die Staffelei»."
+
+- uk: феєрверк
+  de: das Feuerwerk
+  meaning: {en: fireworks}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/феєрверк"
+      says: "запозичення з німецької мови"
+    - id: lutsenko-2024
+    - id: wiktionary
+
+- uk: туз
+  de: das Daus
+  meaning: {en: ace}
+  status: confirmed
+  route: {via: [Polish], root: French}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/туз"
+      says: "очевидно, через посередництво польської мови запозичено з середньоверхньонімецької"
+    - id: besters-dilger-2002
+  note:
+    en: "Modern German says \"das Ass\"."
+    uk: "Сучасною німецькою – das Ass."
+    de: "Heute sagt man «das Ass»."
+
+- uk: цейтнот
+  de: die Zeitnot
+  meaning: {en: time trouble (chess)}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/цейтнот"
+      says: "запозичення з німецької мови"
+    - id: encyclopedia
+    - id: lutsenko-2024
+
+- uk: ендшпіль
+  de: das Endspiel
+  meaning: {en: endgame (chess), de: das Endspiel (Schach)}
+  german_meaning: {en: also the final of a tournament, uk: фінал}
+  status: confirmed
+  sources:
+    - id: encyclopedia
+    - id: lutsenko-2024
+
+- uk: гросмейстер
+  de: der Großmeister
+  meaning: {en: grandmaster}
+  status: confirmed
+  route: {via: [Russian]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/гросмейстер"
+      says: "через російську мову запозичене з німецької"
+    - id: lutsenko-2024
+
+- uk: кегельбан
+  de: die Kegelbahn
+  meaning: {en: bowling alley}
+  status: confirmed
+  sources:
+    - id: encyclopedia
+
+- uk: шахи
+  de: das Schach
+  meaning: {en: chess}
+  status: unreliable
+  reason: other-origin
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/шахи"
+      says: "запозичення з польської мови"
+    - id: blog-glossary
+
+- uk: епос
+  de: das Epos
+  meaning: {en: epic}
+  status: confirmed
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/епос"
+      says: "запозичення з німецької мови"
+    - id: wiktionary
+
+- uk: культура
+  de: die Kultur
+  meaning: {en: culture}
+  status: confirmed
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/культура"
+      says: "запозичення з німецької мови"
+    - id: wiktionary
+
+- uk: лейтмотив
+  de: das Leitmotiv
+  meaning: {en: leitmotif}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/лейтмотив"
+      says: "запозичення з німецької мови"
+    - id: wiktionary
+
+- uk: обертон
+  de: der Oberton
+  meaning: {en: overtone}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/обертон"
+      says: "запозичення з німецької мови"
+    - id: wiktionary
+
+- uk: пауза
+  de: die Pause
+  meaning: {en: pause, de: "die Pause (Musik), das Schweigen"}
+  german_meaning: {en: "break, pause", uk: перерва}
+  status: confirmed
+  route: {root: Greek}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/пауза"
+      says: "запозичення з німецької мови"
+    - id: wiktionary
+
+- uk: портрет
+  de: das Porträt
+  meaning: {en: portrait}
+  status: confirmed
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/портрет"
+      says: "очевидно, за посередництвом німецької мови (н. Porträt) запозичено з французької"
+    - id: wiktionary
+
+- uk: секстет
+  de: das Sextett
+  meaning: {en: sextet}
+  status: confirmed
+  route: {root: Italian}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/секстет"
+      says: "запозичення з німецької мови"
+    - id: wiktionary
+
+- uk: септет
+  de: das Septett
+  meaning: {en: septet}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/септет"
+      says: "запозичення з німецької мови"
+    - id: wiktionary
+
+- uk: туба
+  de: die Tuba
+  meaning: {en: tuba}
+  status: confirmed
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/туба"
+      says: "очевидно, запозичення з німецької мови"
+    - id: wiktionary
+
+- uk: турнір
+  de: das Turnier
+  meaning: {en: tournament}
+  status: confirmed
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/турнір"
+      says: "запозичення з німецької мови"
+    - id: wiktionary
+
+- uk: монумент
+  de: das Monument
+  meaning: {en: monument}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/монумент"
+      says: "запозичення з німецької мови"
+    - id: wiktionary
+
+- uk: музика
+  de: die Musik
+  meaning: {en: music}
+  status: confirmed
+  route: {root: Greek}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/музика"
+      says: "через посередництво російської (з наголосом музика ) та польської (з наголосом музика ) і, далі, очевидно, німецької (нім. Músík) мов запозичено з латинської"
+    - id: wiktionary
+
+- uk: раритет
+  de: die Rarität
+  meaning: {en: rarity}
+  status: confirmed
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/раритет"
+      says: "запозичення з німецької мови"
+    - id: wiktionary
+
+- uk: танець
+  de: der Tanz
+  meaning: {en: dance}
+  status: confirmed
+  route: {via: [Polish], root: French}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/танець"
+      says: "через польське посередництво запозичено із середньоверхньонімецької мови"
+
+- uk: капельмейстер
+  de: der Kapellmeister
+  meaning: {en: "bandmaster, conductor"}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/капельмейстер"
+      says: "запозичення з німецької мови"
+
+- uk: кегля
+  de: der Kegel
+  meaning: {en: "skittle, bowling pin"}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/кегля"
+      says: "запозичення з німецької мови"

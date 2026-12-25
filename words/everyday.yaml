@@ -1,0 +1,460 @@
+- uk: мусити
+  de: müssen
+  meaning: {en: "must, to have to"}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/мусити"
+      says: "через посередництво західнослов'янських мов запозичено з німецької"
+    - id: blog-glossary
+
+- uk: шукати
+  de: suchen
+  meaning: {en: to look for}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/шукати"
+      says: "запозичене за польським посередництвом із нижньонімецької мови"
+    - id: lutsenko-2024
+
+- uk: рятувати
+  de: retten
+  meaning: {en: "to save, to rescue"}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/рятувати"
+      says: "через посередництво польської мови запозичено з німецької"
+    - id: lutsenko-2024
+    - id: blog-glossary
+
+- uk: рятунок
+  de: die Rettung
+  meaning: {en: rescue}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/рятунок"
+      says: "через посередництво польської мови запозичено з німецької"
+    - id: besters-dilger-2002
+
+- uk: дякувати
+  de: danken
+  meaning: {en: to thank}
+  status: confirmed
+  route: {via: [Polish, Slovak]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/дякувати"
+      says: "запозичене з німецької мови через польську (у закарпатські говори, можливо, і через словацьку)"
+    - id: blog-glossary
+
+- uk: гамувати
+  de: hemmen
+  meaning: {en: "to restrain, to calm", de: "bändigen, beruhigen"}
+  german_meaning: {en: to inhibit, uk: "гальмувати, перешкоджати"}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/гамувати"
+      says: "запозичення з польської мови; походить від свн. hamen"
+    - id: lutsenko-2024
+
+- uk: шпацерувати
+  de: spazieren
+  meaning: {en: to stroll}
+  status: confirmed
+  sources:
+    - id: prokopchuk-prymak
+    - id: hvozdyak-2016
+    - id: everest
+    - id: galician-dictionary
+
+- uk: карбувати
+  de: kerben
+  meaning: {en: "to mint, to engrave", de: prägen}
+  german_meaning: {en: to notch, uk: робити зарубки}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/карбувати"
+      says: "через польське посередництво запозичено з німецької мови"
+    - id: blog-glossary
+
+- uk: футрувати
+  de: füttern
+  meaning: {en: "to line, to board up"}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/футрувати"
+      says: "запозичення з німецької мови"
+    - id: lutsenko-2024
+
+- uk: гравірувати
+  de: gravieren
+  meaning: {en: to engrave}
+  status: confirmed
+  route: {root: Dutch}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/гравірувати"
+      says: "запозичення з німецької мови"
+    - id: lutsenko-2024
+
+- uk: штудіювати
+  de: studieren
+  meaning: {en: to study closely, de: gründlich studieren}
+  german_meaning: {en: to be at university, uk: навчатися у виші}
+  status: confirmed
+  sources:
+    - id: lutsenko-2024
+
+- uk: регулювати
+  de: regulieren
+  meaning: {en: to regulate}
+  status: confirmed
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/регулювати"
+      says: "запозичення з німецької мови"
+    - id: lutsenko-2024
+
+- uk: хвиля
+  de: die Welle
+  meaning: {en: "wave; moment"}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/хвиля"
+      says: "запозичене з німецької мови через посередництво польської"
+    - id: lutsenko-2024
+  note:
+    en: "The sense \"moment\" comes from another German word, \"die Weile\"."
+    uk: "Значення «мить» походить від іншого німецького слова – die Weile."
+    de: "In der Bedeutung «Moment» kommt es von «die Weile»."
+
+- uk: рентген
+  de: das Röntgen
+  meaning: {en: X-ray}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/рентген"
+    - id: encyclopedia
+    - id: lutsenko-2024
+  note:
+    en: "Named after the German physicist Wilhelm Conrad Röntgen."
+    uk: "Назване на честь німецького фізика Вільгельма Конрада Рентгена."
+    de: "Nach dem deutschen Physiker Wilhelm Conrad Röntgen."
+
+- uk: скорбут
+  de: der Skorbut
+  meaning: {en: scurvy}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/скорбут"
+      says: "запозичення з німецької мови"
+    - id: blog-glossary
+  note:
+    en: "Modern Ukrainian usually says цинга."
+    uk: "У сучасній українській частіше «цинга»."
+    de: "Heute sagt man auf Ukrainisch meist «цинга»."
+
+- uk: акцентувати
+  de: akzentuieren
+  meaning: {en: to stress}
+  status: unreliable
+  reason: other-origin
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/акцентувати"
+      says: "запозичення з французької мови"
+    - id: blog-glossary
+
+- uk: кримінальний
+  de: kriminell
+  meaning: {en: criminal}
+  status: unreliable
+  reason: other-origin
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/кримінальний"
+      says: "запозичення з латинської мови"
+    - id: blog-glossary
+
+- uk: цивільний
+  de: zivil
+  meaning: {en: "civil, civilian"}
+  status: unreliable
+  reason: other-origin
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/цивільний"
+      says: "запозичення з латинської мови"
+    - id: blog-glossary
+
+- uk: лантух
+  de: das Leintuch
+  meaning: {en: large sack, de: der große Sack}
+  german_meaning: {en: bed sheet, uk: простирадло}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/лантух"
+      says: "через посередництво польської мови запозичене з німецької"
+    - id: blog-glossary
+
+- uk: рама
+  de: der Rahmen
+  meaning: {en: frame}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/рама"
+      says: "очевидно, через польське посередництво запозичено з середньоверхньонімецької мови"
+    - id: besters-dilger-2002
+
+- uk: риса
+  de: der Riss
+  meaning: {en: "line, trait", de: "der Strich, der Charakterzug"}
+  german_meaning: {en: "crack, tear", uk: "тріщина, розрив"}
+  status: confirmed
+  sources:
+    - id: besters-dilger-2002
+
+- uk: стосувати(ся)
+  de: stoßen
+  meaning: {en: to concern, de: betreffen}
+  german_meaning: {en: to push, uk: "штовхати, наштовхнутися"}
+  status: unreliable
+  reason: sources-disagree
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/стосувати"
+      says: "запозичення з польської мови"
+    - id: besters-dilger-2002
+
+- uk: кохати
+  de: kochen
+  meaning: {en: to love, de: lieben}
+  german_meaning: {en: "to cook, to boil", uk: "готувати, варити"}
+  status: unreliable
+  reason: other-origin
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/кохати"
+    - id: blog-glossary
+
+- uk: лишати
+  de: lassen
+  meaning: {en: to leave, de: "lassen, zurücklassen"}
+  german_meaning: {en: "to let, to leave", uk: "залишати, дозволяти"}
+  status: unreliable
+  reason: other-origin
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/лишати"
+      says: "псл. lišiti, lišǫ"
+    - id: blog-glossary
+
+- uk: гукати
+  de: gucken
+  meaning: {en: to call out, de: rufen}
+  german_meaning: {en: to look, uk: дивитися}
+  status: unreliable
+  reason: other-origin
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/гукати"
+    - id: blog-glossary
+
+- uk: стрибати
+  de: streben
+  meaning: {en: to jump, de: springen}
+  german_meaning: {en: to strive, uk: прагнути}
+  status: unreliable
+  reason: other-origin
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/стрибати"
+    - id: blog-glossary
+
+- uk: варто
+  de: wert
+  meaning: {en: it is worth, de: es lohnt sich}
+  german_meaning: {en: worth, uk: вартий}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/варто"
+      says: "запозичено з німецької мови, можливо, через польську"
+    - id: wiktionary
+
+- uk: вібрувати
+  de: vibrieren
+  meaning: {en: to vibrate}
+  status: confirmed
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/вібрувати"
+      says: "запозичення з німецької мови"
+    - id: wiktionary
+
+- uk: імпульс
+  de: der Impuls
+  meaning: {en: impulse}
+  status: confirmed
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/імпульс"
+      says: "запозичення з німецької мови"
+    - id: wiktionary
+
+- uk: інстинкт
+  de: der Instinkt
+  meaning: {en: instinct}
+  status: confirmed
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/інстинкт"
+      says: "запозичення з німецької мови"
+    - id: wiktionary
+
+- uk: серія
+  de: die Serie
+  meaning: {en: series}
+  status: confirmed
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/серія"
+      says: "запозичення з німецької мови"
+    - id: wiktionary
+
+- uk: такт
+  de: der Takt
+  meaning: {en: "tact; beat, bar"}
+  status: confirmed
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/такт"
+      says: "запозичення з німецької і французької мов"
+    - id: wiktionary
+
+- uk: ціль
+  de: das Ziel
+  meaning: {en: "target, aim"}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/ціль"
+      says: "запозичене із середньоверхньонімецької мови через посередництво польської"
+
+- uk: нуль
+  de: die Null
+  meaning: {en: zero}
+  status: confirmed
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/нуль"
+      says: "через німецьку мову (нім. Null) запозичено з італійської"
+
+- uk: бойкот
+  de: der Boykott
+  meaning: {en: boycott}
+  status: confirmed
+  route: {root: English}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/бойкот"
+      says: "запозичення з німецької мови"
+    - id: wiktionary
+
+- uk: путч
+  de: der Putsch
+  meaning: {en: coup}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/путч"
+      says: "запозичення з німецької мови"
+
+- uk: трафити
+  de: treffen
+  meaning: {en: "to hit; to come upon", de: "treffen (ein Ziel), geraten"}
+  german_meaning: {en: "to meet; to hit", uk: "зустрічати; влучати"}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/трафити"
+      says: "через польське посередництво запозичено з німецької мови"
+
+- uk: оригінальний
+  de: originell
+  meaning: {en: "original, unusual"}
+  status: confirmed
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/оригінальний"
+      says: "запозичене з німецької мови, можливо, через польську"
+    - id: wiktionary
+
+- uk: продуктивний
+  de: produktiv
+  meaning: {en: productive}
+  status: confirmed
+  route: {via: [Polish, Russian], root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/продуктивний"
+      says: "очевидно, через російське і через польське посередництво запозичено з німецької мови"
+    - id: wiktionary
+
+- uk: базис
+  de: die Basis
+  meaning: {en: basis}
+  status: confirmed
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/базис"
+      says: "запозичення з німецької мови"
+    - id: wiktionary
+
+- uk: вартість
+  de: der Wert
+  meaning: {en: "value, cost"}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/вартість"
+      says: "запозичено через польську мову з німецької"
+
+- uk: шанувати
+  de: schonen
+  meaning: {en: "to respect, to honour", de: "achten, ehren"}
+  german_meaning: {en: "to spare, to treat gently", uk: "берегти, щадити"}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/шанувати"
+      says: "запозичене через польське посередництво із середньоверхньонімецької мови"

@@ -1,0 +1,296 @@
+- uk: карлик
+  de: der Kerl
+  meaning: {en: dwarf, de: der Zwerg}
+  german_meaning: {en: guy, uk: "хлопець, тип"}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/карлик"
+      says: "через польське посередництво запозичено з німецької мови"
+    - id: besters-dilger-2002
+
+- uk: брутальний
+  de: brutal
+  meaning: {en: "brutal, rude"}
+  status: unreliable
+  reason: other-origin
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/брутальний"
+      says: "запозичене, мабуть, через польське посередництво з французької мови"
+    - id: blog-glossary
+
+- uk: грубіян
+  de: der Grobian
+  meaning: {en: rude person}
+  status: confirmed
+  route: {via: [Polish, Czech]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/грубіян"
+      says: "через посередництво польської (і далі, можливо, чеської) мови запозичено з німецької"
+    - id: besters-dilger-2002
+
+- uk: шахрай
+  de: der Schacherer
+  meaning: {en: swindler, de: der Betrüger}
+  german_meaning: {en: haggler, uk: гендляр}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/шахрай"
+      says: "запозичене з німецької мови за посередництвом польської"
+    - id: blog-glossary
+
+- uk: камердинер
+  de: der Kammerdiener
+  meaning: {en: valet}
+  status: confirmed
+  sources:
+    - id: lutsenko-2024
+
+- uk: швейцар
+  de: der Schweizer
+  meaning: {en: doorman, de: der Portier}
+  german_meaning: {en: Swiss, uk: швейцарець}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/швейцар"
+      says: "запозичення з німецької мови"
+    - id: lutsenko-2024
+
+- uk: штрейкбрехер
+  de: der Streikbrecher
+  meaning: {en: strike-breaker}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/штрейкбрехер"
+      says: "запозичення з німецької мови"
+    - id: lutsenko-2024
+
+- uk: філістер
+  de: der Philister
+  meaning: {en: philistine}
+  status: confirmed
+  route: {root: Greek}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/філістер"
+      says: "запозичення з німецької мови"
+    - id: klimchuk-2009
+
+- uk: ювелір
+  de: der Juwelier
+  meaning: {en: jeweller}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/ювелір"
+      says: "запозичення з німецької мови"
+    - id: besters-dilger-2002
+
+- uk: брудершафт
+  de: die Bruderschaft
+  meaning: {en: drinking to friendship, de: die Brüderschaft trinken}
+  german_meaning: {en: brotherhood, uk: братство}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/брудершафт"
+      says: "запозичення з німецької мови"
+    - id: lutsenko-2024
+
+- uk: файний
+  de: fein
+  meaning: {en: "nice, lovely (western)", de: "schön, nett"}
+  german_meaning: {en: "fine, delicate", uk: "тонкий, вишуканий"}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/файний"
+      says: "запозичення з польської мови; походить від нвн. fein"
+    - id: encyclopedia
+    - id: hvozdyak-2016
+    - id: blog-glossary
+    - id: besters-dilger-2002
+
+- uk: кшталт
+  de: die Gestalt
+  meaning: {en: "kind, manner", de: "die Art, die Weise"}
+  german_meaning: {en: "shape, figure", uk: "постать, форма"}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/кшталт"
+      says: "через польське посередництво запозичене з середньоверхньонімецької мови"
+    - id: lutsenko-2024
+    - id: blog-glossary
+    - id: klimchuk-2009
+
+- uk: траур
+  de: die Trauer
+  meaning: {en: mourning}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/траур"
+      says: "запозичення з німецької мови"
+    - id: besters-dilger-2002
+
+- uk: труна
+  de: die Truhe
+  meaning: {en: coffin, de: der Sarg}
+  german_meaning: {en: chest, uk: скриня}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/труна"
+      says: "запозичення з польської мови; походить від нвн. [truhne]"
+    - id: besters-dilger-2002
+
+- uk: шкода
+  de: der Schaden
+  meaning: {en: "harm; pity"}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/шкода"
+      says: "запозичене з німецької мови за посередництвом польської"
+    - id: lutsenko-2024
+
+- uk: шпигун
+  de: der Spion
+  meaning: {en: spy}
+  status: unreliable
+  reason: other-origin
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/шпигун"
+      says: "запозичення з польської мови"
+    - id: popular-articles
+
+- uk: байстрюк
+  de: der Bastard
+  meaning: {en: illegitimate child, de: das uneheliche Kind}
+  german_meaning: {en: "mixed breed, bastard", uk: "метис, покруч"}
+  status: confirmed
+  route: {via: [Polish], root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/байстрюк"
+      says: "через польське посередництво запозичено з німецької мови"
+    - id: blog-glossary
+
+- uk: матір
+  de: die Mutter
+  meaning: {en: mother}
+  status: unreliable
+  reason: related-word
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/матір"
+      says: "псл. mati, род. в. matere"
+    - id: blog-glossary
+
+- uk: геній
+  de: das Genie
+  meaning: {en: genius}
+  status: confirmed
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/геній"
+      says: "запозичення з німецької мови"
+    - id: wiktionary
+
+- uk: інженер
+  de: der Ingenieur
+  meaning: {en: engineer}
+  status: confirmed
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/інженер"
+      says: "запозичено через посередництво німецької мови (нім. Ingenieur) з французької"
+    - id: wiktionary
+
+- uk: меценат
+  de: der Mäzen
+  meaning: {en: patron of the arts}
+  status: confirmed
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/меценат"
+      says: "запозичення з німецької мови"
+    - id: wiktionary
+
+- uk: опонент
+  de: der Opponent
+  meaning: {en: opponent}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/опонент"
+      says: "запозичення з німецької мови"
+    - id: wiktionary
+
+- uk: стратег
+  de: der Stratege
+  meaning: {en: strategist}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/стратег"
+      says: "запозичення з німецької мови: н. Stratége, як і фр. stratège, походить від гр. στρατηγός"
+    - id: wiktionary
+
+- uk: шпіон
+  de: der Spion
+  meaning: {en: spy}
+  status: confirmed
+  route: {root: French}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/шпіон"
+      says: "запозичення з німецької мови"
+    - id: wiktionary
+
+- uk: фальш
+  de: falsch
+  meaning: {en: falseness, de: die Falschheit}
+  german_meaning: {en: "false, wrong", uk: "неправильний, фальшивий"}
+  status: confirmed
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/фальш"
+      says: "запозичення з німецької мови"
+    - id: wiktionary
+
+- uk: паніка
+  de: die Panik
+  meaning: {en: panic}
+  status: confirmed
+  route: {root: Greek}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/паніка"
+      says: "запозичення з німецької мови"
+    - id: wiktionary
+
+- uk: шельма
+  de: der Schelm
+  meaning: {en: rogue}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/шельма"
+      says: "запозичене з німецької мови через посередництво польської"

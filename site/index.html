@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en" data-look="sign">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>German words in Ukrainian</title>
+<meta name="description" content="Ukrainian words that came from German, with their sources. Німецькі слова в українській мові. Deutsche Wörter im Ukrainischen.">
+<meta property="og:title" content="German words in Ukrainian">
+<meta property="og:description" content="Дах – das Dach. Ukrainian words that came from German, with their sources.">
+<meta name="theme-color" content="#0057b7">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<script>try { if (localStorage.getItem("look") === "board") document.documentElement.dataset.look = "board"; } catch {}</script>
+<link rel="stylesheet" href="style.css">
+<link rel="preload" href="data.json" as="fetch" crossorigin>
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<header>
+  <svg class="fields" aria-hidden="true" viewBox="0 0 1280 160" preserveAspectRatio="none"><path fill="#fac800" d="M0 18C260-6 480 24 700 10S1100-4 1280 16V160H0Z"/><path fill="#edb600" d="M0 78C300 48 640 103 900 73S1180 70 1280 85V160H0Z"/><path fill="#d99f00" d="M0 130C300 108 740 152 1280 118V160H0Z"/></svg>
+  <nav>
+    <a id="to-words" href="#" data-text="words">Words</a>
+    <a id="to-sources" href="#sources" data-text="sources">Sources</a>
+    <button id="look" type="button">
+      <svg class="to-board" aria-hidden="true" viewBox="0 0 24 24"><rect x="2" y="4" width="9" height="16" rx="2"/><rect x="13" y="4" width="9" height="16" rx="2"/><path d="M2 12h9M13 12h9"/></svg>
+      <svg class="to-sign" aria-hidden="true" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="11" rx="2"/><path d="M7 14v7M17 14v7"/></svg>
+      <span></span>
+    </button>
+    <div class="languages" role="group" data-label="language">
+      <button type="button" data-language="en" title="English">EN</button>
+      <button type="button" data-language="uk" title="Українська">UK</button>
+      <button type="button" data-language="de" title="Deutsch">DE</button>
+    </div>
+  </nav>
+  <div class="town">
+    <div class="plate"><div>
+      <h1 data-text="title">German words in Ukrainian</h1>
+      <p id="second-title" lang="uk"></p>
+    </div></div>
+    <div class="posts" aria-hidden="true"><i></i><i></i></div>
+  </div>
+</header>
+
+<section id="board" data-label="board">
+  <div class="wide">
+    <div class="track" aria-hidden="true">
+      <div id="board-de" class="tiles"></div>
+      <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h31M23 8l12 12-12 12"/></svg>
+      <div id="board-uk" class="tiles"></div>
+    </div>
+    <div class="board-line">
+      <p id="board-text" aria-live="polite"></p>
+      <button id="another" type="button" data-text="another">Another word</button>
+    </div>
+  </div>
+</section>
+
+<main class="wide">
+  <div id="words-page">
+    <form class="finder" role="search">
+      <input id="search" type="search" data-label="search" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="search">
+      <select id="topic" data-label="topic"></select>
+      <select id="show" data-label="show"></select>
+    </form>
+    <p id="legend" data-text="legend"></p>
+    <p id="count" role="status"></p>
+    <div class="columns" aria-hidden="true"><span data-text="fromGerman"></span><span data-text="toUkrainian"></span><span data-text="ukMeans"></span><span data-text="topic"></span><span data-text="reliability"></span></div>
+    <ul id="words"></ul>
+    <button id="more" type="button" data-text="more" hidden></button>
+  </div>
+  <div id="sources-page" hidden>
+    <h2 data-text="sources"></h2>
+    <p id="intro"></p>
+    <p data-text="sourcesIntro"></p>
+    <ul id="source-list"></ul>
+  </div>
+</main>
+
+<footer class="wide">
+  <a href="german-words-in-ukrainian.csv" download data-text="download"></a>
+  <a id="github" href="https://github.com/halyph/german-words-in-ukrainian" target="_blank" rel="noopener" data-text="add"></a>
+</footer>
+
+<dialog id="word" aria-labelledby="word-title">
+  <div class="sheet">
+    <button id="close" type="button" data-label="close">×</button>
+    <div id="word-body"></div>
+  </div>
+</dialog>
+<noscript><p class="wide">This page needs JavaScript. Для цієї сторінки потрібен JavaScript. Diese Seite braucht JavaScript.</p></noscript>
+</body>
+</html>

@@ -1,0 +1,290 @@
+- uk: друк
+  de: der Druck
+  meaning: {en: "printing, print"}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/друк"
+      says: "запозичено з німецької мови, можливо, через польську"
+    - id: encyclopedia
+    - id: prokopchuk-prymak
+    - id: besters-dilger-2002
+    - id: popular-articles
+    - id: blog-glossary
+
+- uk: друкувати
+  de: drucken
+  meaning: {en: to print}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/друкувати"
+      says: "запозичено з німецької мови, можливо, через польську"
+    - id: blog-glossary
+
+- uk: друкар
+  de: der Drucker
+  meaning: {en: printer (person)}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/друкар"
+      says: "запозичено з німецької мови, можливо, через польську"
+    - id: blog-glossary
+
+- uk: друкарня
+  de: die Druckerei
+  meaning: {en: printing house}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/друкарня"
+      says: "запозичено з німецької мови, можливо, через польську"
+    - id: blog-glossary
+
+- uk: шрифт
+  de: die Schrift
+  meaning: {en: "typeface, font", de: die Schriftart}
+  german_meaning: {en: any writing, uk: "письмо, писемність"}
+  status: confirmed
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/шрифт"
+      says: "запозичення з німецької мови"
+    - id: encyclopedia
+    - id: besters-dilger-2002
+
+- uk: абзац
+  de: der Absatz
+  meaning: {en: paragraph}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/абзац"
+      says: "запозичення з німецької мови"
+    - id: lutsenko-2024
+    - id: prokopchuk-prymak
+    - id: popular-articles
+
+- uk: шпальта
+  de: die Spalte
+  meaning: {en: newspaper column}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/шпальта"
+      says: "утворена рядом коротких рядків» запозичення з німецької мови"
+    - id: klimchuk-2009
+
+- uk: папір
+  de: das Papier
+  meaning: {en: paper}
+  status: confirmed
+  route: {via: [Polish], root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/папір"
+      says: "запозичено з німецької мови, можливо, за польським посередництвом"
+    - id: popular-articles
+    - id: blog-glossary
+
+- uk: цифра
+  de: die Ziffer
+  meaning: {en: digit}
+  status: confirmed
+  route: {via: [Polish], root: Arabic}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/цифра"
+      says: "запозичене з німецької мови через посередництво польської"
+    - id: besters-dilger-2002
+
+- uk: штрих
+  de: der Strich
+  meaning: {en: "stroke, line"}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/штрих"
+      says: "запозичення з німецької мови"
+    - id: besters-dilger-2002
+
+- uk: гриф
+  de: der Griff
+  meaning: {en: "fingerboard; bar grip; stamp", de: "das Griffbrett, die Hantelstange"}
+  german_meaning: {en: handle, uk: "ручка, держак"}
+  status: confirmed
+  sources:
+    - id: lutsenko-2024
+
+- uk: фах
+  de: das Fach
+  meaning: {en: "profession, speciality"}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/фах"
+      says: "очевидно, через польське посередництво запозичене з німецької мови"
+    - id: besters-dilger-2002
+    - id: blog-glossary
+
+- uk: фахівець
+  de: der Fachmann
+  meaning: {en: specialist}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/фахівець"
+      says: "очевидно, через польське посередництво запозичене з німецької мови"
+    - id: blog-glossary
+
+- uk: доцент
+  de: der Dozent
+  meaning: {en: associate professor, de: "der Dozent, der außerordentliche Professor"}
+  german_meaning: {en: any university lecturer, uk: викладач вишу}
+  status: confirmed
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/доцент"
+      says: "запозичення з німецької мови"
+    - id: lutsenko-2024
+
+- uk: вундеркінд
+  de: das Wunderkind
+  meaning: {en: child prodigy}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/вундеркінд"
+      says: "запозичення з німецької мови"
+    - id: prokopchuk-prymak
+    - id: popular-articles
+
+- uk: фоліант
+  de: der Foliant
+  meaning: {en: folio volume}
+  status: confirmed
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/фоліант"
+      says: "запозичення з німецької мови"
+    - id: lutsenko-2024
+    - id: wiktionary
+
+- uk: аншлаг
+  de: der Anschlag
+  meaning: {en: sold-out house, de: das ausverkaufte Haus}
+  german_meaning: {en: "notice, attack", uk: "оголошення, замах"}
+  status: confirmed
+  sources:
+    - id: encyclopedia
+    - id: lutsenko-2024
+
+- uk: плакат
+  de: das Plakat
+  meaning: {en: poster}
+  status: confirmed
+  route: {root: French}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/плакат"
+      says: "запозичення з німецької мови"
+    - id: wiktionary
+
+- uk: реферат
+  de: das Referat
+  meaning: {en: "summary paper, essay", de: das Referat}
+  german_meaning: {en: "talk, presentation", uk: доповідь}
+  status: confirmed
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/реферат"
+      says: "запозичення з німецької мови"
+    - id: wiktionary
+
+- uk: трактат
+  de: der Traktat
+  meaning: {en: treatise}
+  status: confirmed
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/трактат"
+      says: "запозичення з німецької мови"
+    - id: wiktionary
+
+- uk: циркуляр
+  de: das Zirkular
+  meaning: {en: circular (letter)}
+  status: confirmed
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/циркуляр"
+      says: "запозичення з німецької мови"
+    - id: wiktionary
+
+- uk: пульт
+  de: das Pult
+  meaning: {en: "control panel; music stand", de: "das Steuerpult, das Notenpult"}
+  german_meaning: {en: "desk, lectern", uk: "парта, кафедра"}
+  status: confirmed
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/пульт"
+      says: "запозичення з німецької мови"
+    - id: wiktionary
+
+- uk: пасквіль
+  de: das Pasquill
+  meaning: {en: "lampoon, libel"}
+  status: confirmed
+  route: {root: Italian}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/пасквіль"
+      says: "запозичення з німецької мови"
+    - id: wiktionary
+
+- uk: термінологія
+  de: die Terminologie
+  meaning: {en: terminology}
+  status: confirmed
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/термінологія"
+      says: "запозичення з німецької мови"
+    - id: wiktionary
+
+- uk: суб'єкт
+  de: das Subjekt
+  meaning: {en: subject}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/суб'єкт"
+      says: "очевидно, запозичення з німецької мови"
+    - id: wiktionary
+
+- uk: фальсифікат
+  de: das Falsifikat
+  meaning: {en: forgery}
+  status: confirmed
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/фальсифікат"
+      says: "очевидно, через німецьке посередництво (н. Falsifikát) запозичене із середньовічної латини"
+    - id: wiktionary

@@ -1,0 +1,27 @@
+// The download with all words. It opens in Excel, Numbers and Google Sheets.
+const HEAD = ["Topic", "Ukrainian word", "Standard Ukrainian", "Ukrainian word in English", "Ukrainian word in German", "German word", "German word in English", "German word in Ukrainian", "Meanings differ", "Reliability", "Reason", "Came through", "Oldest known origin", "Note", "Sources", "Dictionary entry"];
+
+const cell = (value) => (/[",\r\n]/.test(value) ? `"${value.replaceAll('"', '""')}"` : value);
+const noteText = (note = "") => (typeof note === "string" ? note : note.en ?? Object.values(note)[0]);
+
+export function csv({ topics, sources, words }) {
+  const rows = words.map((word) => [
+    topics.find(({ id }) => id === word.topic).en,
+    word.uk,
+    word.standard ?? "",
+    word.meaning.en,
+    word.meaning.de ?? "",
+    word.de,
+    word.german_meaning?.en ?? word.meaning.en,
+    word.german_meaning?.uk ?? word.standard ?? word.uk,
+    word.german_meaning ? "yes" : "no",
+    word.status,
+    word.reason ?? "",
+    (word.route?.via ?? []).join("; "),
+    word.route?.root ?? "",
+    noteText(word.note),
+    word.sources.map(({ id }) => sources[id].short).join("; "),
+    word.sources.find(({ url }) => url)?.url ?? "",
+  ]);
+  return `\ufeff${[HEAD, ...rows].map((row) => row.map(cell).join(",")).join("\r\n")}\r\n`;
+}

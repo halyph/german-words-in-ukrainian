@@ -1,0 +1,562 @@
+- uk: штаб
+  de: der Stab
+  meaning: {en: "headquarters, staff"}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/штаб"
+      says: "запозичення з німецької мови"
+    - id: lutsenko-2024
+    - id: popular-articles
+
+- uk: штурм
+  de: der Sturm
+  meaning: {en: assault, de: der Sturmangriff}
+  german_meaning: {en: storm, uk: буря}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/штурм"
+      says: "запозичення з німецької мови"
+    - id: lutsenko-2024
+    - id: popular-articles
+
+- uk: солдат
+  de: der Soldat
+  meaning: {en: soldier}
+  status: unreliable
+  reason: sources-disagree
+  route: {via: [Russian], root: Italian}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/солдат"
+      says: "очевидно, через російське посередництво запозичене із західноєвропейських мов"
+    - id: popular-articles
+
+- uk: офіцер
+  de: der Offizier
+  meaning: {en: officer}
+  status: confirmed
+  route: {via: [Polish, Russian], root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/офіцер"
+      says: "запозичено через російське й польське посередництво (від форм непрямих відмінків) з німецької мови"
+    - id: popular-articles
+
+- uk: жовнір
+  de: der Söldner
+  meaning: {en: "soldier (western Ukraine, historical)", de: der Soldat}
+  german_meaning: {en: mercenary, uk: найманець}
+  status: confirmed
+  route: {via: [Polish], root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/жовнір"
+      says: "запозичення з польської мови; походить від свн. soldenære"
+    - id: blog-glossary
+
+- uk: гауптвахта
+  de: die Hauptwache
+  meaning: {en: guardhouse}
+  status: unreliable
+  reason: weak-source
+  sources:
+    - id: popular-articles
+
+- uk: варта
+  de: die Warte
+  meaning: {en: "guard, watch", de: die Wache}
+  german_meaning: {en: observation point, uk: спостережна вежа}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/варта"
+      says: "запозичено з німецької мови, можливо, через польську"
+    - id: besters-dilger-2002
+    - id: blog-glossary
+
+- uk: вартувати
+  de: warten
+  meaning: {en: to guard, de: bewachen}
+  german_meaning: {en: to wait, uk: чекати}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/вартувати"
+      says: "запозичено з німецької мови, можливо, через польську"
+    - id: hvozdyak-2016
+    - id: blog-glossary
+
+- uk: вахта
+  de: die Wache
+  meaning: {en: "watch, shift"}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/вахта"
+      says: "запозичено через польську мову з німецької"
+    - id: blog-glossary
+
+- uk: форпост
+  de: der Vorposten
+  meaning: {en: outpost}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/форпост"
+      says: "запозичення з німецької мови"
+    - id: lutsenko-2024
+
+- uk: бруствер
+  de: die Brustwehr
+  meaning: {en: parapet}
+  status: confirmed
+  sources:
+    - id: encyclopedia
+
+- uk: патронташ
+  de: die Patronentasche
+  meaning: {en: cartridge belt}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/патронташ"
+      says: "запозичення з німецької мови"
+    - id: encyclopedia
+    - id: lutsenko-2024
+    - id: yakym-2012
+
+- uk: фельдфебель
+  de: der Feldwebel
+  meaning: {en: sergeant major}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/фельдфебель"
+      says: "запозичення з німецької мови"
+    - id: yakym-2012
+
+- uk: єфрейтор
+  de: der Gefreite
+  meaning: {en: lance corporal}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/єфрейтор"
+      says: "запозичення з німецької мови"
+    - id: yakym-2012
+  note:
+    en: "Yakym records the form фрайтер."
+    uk: "Яким наводить форму «фрайтер»."
+    de: "Jakym nennt die Form «фрайтер»."
+
+- uk: юнкер
+  de: der Junker
+  meaning: {en: officer cadet (historical), de: der Offiziersschüler}
+  german_meaning: {en: young nobleman, uk: молодий дворянин}
+  status: confirmed
+  route: {via: [Russian]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/юнкер"
+      says: "запозичене з німецької мови частково за посередництвом російської (у значенні"
+    - id: lutsenko-2024
+
+- uk: єгер
+  de: der Jäger
+  meaning: {en: "gamekeeper; light infantryman", de: der Wildhüter}
+  german_meaning: {en: any hunter, uk: мисливець}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/єгер"
+      says: "запозичення з німецької мови"
+    - id: lutsenko-2024
+
+- uk: гвер
+  de: das Gewehr
+  meaning: {en: "rifle (regional, historical)"}
+  status: confirmed
+  sources:
+    - id: encyclopedia
+    - id: galician-dictionary
+    - id: lviv-dictionary
+
+- uk: бліцкриг
+  de: der Blitzkrieg
+  meaning: {en: blitzkrieg}
+  status: confirmed
+  sources:
+    - id: encyclopedia
+    - id: lutsenko-2024
+    - id: yakym-2012
+
+- uk: бліц
+  de: der Blitz
+  meaning: {en: "camera flash; quick round", de: "das Blitzlicht, die Blitzrunde"}
+  german_meaning: {en: lightning, uk: блискавка}
+  status: confirmed
+  sources:
+    - id: lutsenko-2024
+
+- uk: бункер
+  de: der Bunker
+  meaning: {en: bunker}
+  status: unreliable
+  reason: sources-disagree
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/бункер"
+      says: "запозичення з англійської (і німецької) мови"
+    - id: yakym-2012
+
+- uk: вербувати
+  de: werben
+  meaning: {en: to recruit, de: anwerben}
+  german_meaning: {en: to advertise, uk: рекламувати}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/вербувати"
+      says: "запозичено, очевидно, з польської мови, в якій походить від н. wérben; походить від н. wérben"
+    - id: lutsenko-2024
+    - id: yakym-2012
+
+- uk: спис
+  de: der Spieß
+  meaning: {en: spear}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/спис"
+      says: "очевидно, запозичення з польської мови; походить від нім. Spiess"
+    - id: lutsenko-2024
+    - id: besters-dilger-2002
+    - id: blog-glossary
+
+- uk: блокгауз
+  de: das Blockhaus
+  meaning: {en: blockhouse, de: das Blockhaus (Militär)}
+  german_meaning: {en: log cabin, uk: "зруб, дерев'яний будинок"}
+  status: confirmed
+  sources:
+    - id: lutsenko-2024
+
+- uk: цейхгауз
+  de: das Zeughaus
+  meaning: {en: "arsenal, military store"}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/цейхгауз"
+      says: "запозичення з німецької мови"
+    - id: lutsenko-2024
+
+- uk: шанець
+  de: die Schanze
+  meaning: {en: entrenchment}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/шанець"
+      says: "запозичене (через польське посередництво) з німецької мови"
+    - id: hvozdyak-2016
+  note:
+    en: "Hvozdyak records the form шанц."
+    uk: "Гвоздяк наводить форму «шанц»."
+    de: "Hwosdjak nennt die Form «шанц»."
+
+- uk: багнет
+  de: das Bajonett
+  meaning: {en: bayonet}
+  status: unreliable
+  reason: other-origin
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/багнет"
+      says: "запозичення з польської мови"
+    - id: blog-glossary
+
+- uk: плюндрувати
+  de: plündern
+  meaning: {en: "to plunder, to ravage"}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/плюндрувати"
+      says: "через польське посередництво запозичено з німецької мови"
+    - id: besters-dilger-2002
+    - id: blog-glossary
+
+- uk: фельдшер
+  de: der Feldscher
+  meaning: {en: paramedic, de: "der Arzthelfer, der Sanitäter"}
+  german_meaning: {en: historical army surgeon, uk: військовий цирульник (іст.)}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/фельдшер"
+      says: "запозичення з німецької мови"
+    - id: lutsenko-2024
+    - id: popular-articles
+
+- uk: мундштук
+  de: das Mundstück
+  meaning: {en: "cigarette holder, mouthpiece"}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/мундштук"
+      says: "запозичення з німецької мови"
+    - id: lutsenko-2024
+
+- uk: форейтор
+  de: der Vorreiter
+  meaning: {en: postilion, de: der Vorreiter (auf dem Gespann)}
+  german_meaning: {en: "pioneer, forerunner", uk: першопроходець}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/форейтор"
+      says: "запозичення з німецької мови"
+    - id: lutsenko-2024
+
+- uk: маршрут
+  de: die Marschroute
+  meaning: {en: route}
+  status: confirmed
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/маршрут"
+      says: "запозичення з німецької мови"
+    - id: lutsenko-2024
+
+- uk: капут
+  de: kaputt
+  meaning: {en: "the end, done for", de: "das Ende, Schluss"}
+  german_meaning: {en: broken, uk: "зламаний, розбитий"}
+  status: confirmed
+  route: {root: French}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/капут"
+      says: "запозичення з німецької мови"
+    - id: encyclopedia
+    - id: lutsenko-2024
+    - id: besters-dilger-2002
+
+- uk: гетьман
+  de: der Hauptmann
+  meaning: {en: hetman, de: der Hetman}
+  german_meaning: {en: captain, uk: капітан}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/гетьман"
+      says: "через польську мову запозичене з середньоверхньонімецької"
+    - id: blog-glossary
+
+- uk: адмірал
+  de: der Admiral
+  meaning: {en: admiral}
+  status: confirmed
+  route: {root: Arabic}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/адмірал"
+      says: "запозичення з німецької мови"
+    - id: wiktionary
+
+- uk: генерал
+  de: der General
+  meaning: {en: general}
+  status: confirmed
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/генерал"
+      says: "запозичення з німецької мови"
+    - id: wiktionary
+
+- uk: блокада
+  de: die Blockade
+  meaning: {en: blockade}
+  status: confirmed
+  route: {root: French}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/блокада"
+      says: "запозичено, очевидно, з німецької мови"
+    - id: wiktionary
+
+- uk: вахтер
+  de: der Wächter
+  meaning: {en: doorkeeper, de: der Pförtner}
+  german_meaning: {en: "guard, watchman", uk: вартовий}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/вахтер"
+      says: "запозичено через польську мову з німецької"
+
+- uk: залп
+  de: die Salve
+  meaning: {en: "volley, salvo"}
+  status: confirmed
+  route: {via: [Russian], root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/залп"
+      says: "запозичене через російську мову з німецької"
+    - id: wiktionary
+
+- uk: лагер
+  de: das Lager
+  meaning: {en: "bearing; camp (historical)", de: das Lager}
+  german_meaning: {en: "camp; warehouse; bearing", uk: "табір; склад"}
+  status: confirmed
+  route: {via: [Russian]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/лагер"
+      says: "через посередництво російської мови запозичено з німецької"
+    - id: wiktionary
+
+- uk: лозунг
+  de: die Losung
+  meaning: {en: slogan}
+  status: confirmed
+  route: {via: [Russian]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/лозунг"
+      says: "через посередництво російської мови запозичено з німецької"
+    - id: wiktionary
+
+- uk: міна
+  de: die Mine
+  meaning: {en: mine (explosive)}
+  status: confirmed
+  route: {root: French}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/міна"
+      says: "запозичення з німецької мови"
+    - id: wiktionary
+
+- uk: патрон
+  de: die Patrone
+  meaning: {en: "cartridge; light socket", de: "die Patrone, die Lampenfassung"}
+  german_meaning: {en: cartridge, uk: "набій, картридж"}
+  status: confirmed
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/патрон"
+      says: "запозичення з німецької мови"
+    - id: wiktionary
+
+- uk: провіант
+  de: der Proviant
+  meaning: {en: provisions}
+  status: confirmed
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/провіант"
+      says: "запозичення з німецької мови"
+    - id: wiktionary
+
+- uk: провізія
+  de: die Provision
+  meaning: {en: food supplies, de: der Proviant}
+  german_meaning: {en: commission (payment), uk: комісійні}
+  status: unreliable
+  reason: sources-disagree
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/провізія"
+      says: "через польську або німецьку мову (н. Provisión"
+    - id: wiktionary
+
+- uk: ранг
+  de: der Rang
+  meaning: {en: rank}
+  status: confirmed
+  route: {root: French}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/ранг"
+      says: "запозичення з німецької мови"
+    - id: wiktionary
+
+- uk: фельдмаршал
+  de: der Feldmarschall
+  meaning: {en: field marshal}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/фельдмаршал"
+      says: "запозичення з німецької мови"
+    - id: wiktionary
+
+- uk: маршал
+  de: der Marschall
+  meaning: {en: marshal}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/маршал"
+      says: "запозичення з німецької мови"
+
+- uk: рейтар
+  de: der Reiter
+  meaning: {en: heavy cavalryman (historical), de: der Reiter (Söldner)}
+  german_meaning: {en: "rider, horseman", uk: вершник}
+  status: confirmed
+  route: {via: [Polish, Russian]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/рейтар"
+      says: "запозичено через польське і російське посередництво з німецької мови"
+
+- uk: штурмувати
+  de: stürmen
+  meaning: {en: "to storm, to assault"}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/штурмувати"
+      says: "запозичення з німецької мови"
+
+- uk: унтерофіцер
+  de: der Unteroffizier
+  meaning: {en: non-commissioned officer}
+  status: confirmed
+  route: {via: [Russian]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/унтерофіцер"
+      says: "через посередництво російської мови запозиченого з німецької"
+
+- uk: лафет
+  de: die Lafette
+  meaning: {en: gun carriage}
+  status: confirmed
+  route: {via: [Russian], root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/лафет"
+      says: "через посередництво російської і німецької мов (нім. Lafétte) запозичено з французької"
