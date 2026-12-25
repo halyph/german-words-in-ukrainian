@@ -57,4 +57,4 @@ npm test
 
 ## License
 
-© 2026 [Orest Ivasiv](https://github.com/halyph). [MIT](LICENSE), for the code and the word list. Short quotes from dictionaries and studies belong to their authors. The fonts Fira Sans and Roboto Condensed have the SIL Open Font License.
+© 2026 [Orest Ivasiv](https://halyph.github.io). [MIT](LICENSE), for the code and the word list. Short quotes from dictionaries and studies belong to their authors. The fonts Fira Sans and Roboto Condensed have the SIL Open Font License.
