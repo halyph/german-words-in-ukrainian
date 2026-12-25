@@ -10,6 +10,8 @@ const FIELDS = ["uk", "de", "meaning", "standard", "german_meaning", "status", "
 
 const root = new URL("..", import.meta.url);
 const isText = (value) => typeof value === "string" && value.trim() !== "";
+/** Capitals, stress marks, spaces and the kind of apostrophe do not make a new word. ґ and г do: ґрати, грати. */
+const sameWord = (text) => text.trim().replace(/\s+/g, " ").toLowerCase().replace(/\u0301/g, "").replace(/[’ʼ`]/g, "'");
 const isLink = (value) => isText(value) && /^https?:\/\/\S+$/.test(value);
 const isGroup = (value) => value !== null && typeof value === "object" && !Array.isArray(value);
 const list = (value) => (Array.isArray(value) ? value : value == null ? [] : [value]);
@@ -114,8 +116,11 @@ export function check({ topics, sources, words, problems: found = [] }) {
       if (source?.says !== undefined && !isText(source.says)) say(`"says" of ${source.id} must be a text`);
     }
     if (sourcesKnown && word.status === "confirmed" && !cited.some((source) => sources[source?.id]?.reliable)) say("a confirmed word needs a source marked reliable");
-    if (seen.has(word.uk)) say(`is already in ${seen.get(word.uk)}`);
-    else if (isText(word.uk)) seen.set(word.uk, `${file}, line ${word.line}`);
+    if (isText(word.uk)) {
+      const key = sameWord(word.uk);
+      if (seen.has(key)) say(`is already in ${seen.get(key)}`);
+      else seen.set(key, `${file}, line ${word.line}`);
+    }
   }
   return problems;
 }

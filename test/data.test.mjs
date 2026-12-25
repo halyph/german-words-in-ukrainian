@@ -37,6 +37,15 @@ for (const [name, from, to, expected] of [
   ["a number as a word", "дах", "12", /"uk" is missing/],
 ]) test(`finds ${name}`, () => assert.match(mistakes(GOOD.replace(from, to)).join("\n"), expected));
 test("finds a word that is there twice", () => assert.match(mistakes(GOOD + GOOD)[0], /already in words\/home.yaml, line 1/));
+for (const [name, twin] of [["with a capital", "Дах"], ["with a stress mark", "да\u0301х"]]) {
+  test(`finds a word that is there twice, once ${name}`, () => assert.match(mistakes(GOOD + GOOD.replace("дах", twin))[0], /already in words\/home.yaml, line 1/));
+}
+test("finds a word that is in two topics", () => {
+  const words = ["home", "food"].flatMap((topic) => wordsFrom(GOOD, topic).words);
+  const both = [...topics, { id: "food", en: "Food", uk: "Їжа", de: "Essen" }];
+  assert.match(check({ topics: both, sources, words, problems: [] })[0].text, /already in words\/home.yaml, line 1/);
+});
+test("ґрати and грати are two words", () => assert.deepEqual(mistakes(GOOD.replace("дах", "ґрати") + GOOD.replace("дах", "грати")), []));
 
 test("the CSV file has one line per word and keeps commas", () => {
   const { words } = wordsFrom(GOOD.replace("{en: roof}", '{en: "roof, top"}'), "home");
