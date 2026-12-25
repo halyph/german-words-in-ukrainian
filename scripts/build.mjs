@@ -1,7 +1,9 @@
 // Checks the words and writes the site to dist/.
-import { cpSync, mkdirSync, rmSync, writeFileSync } from "node:fs";
+import { createHash } from "node:crypto";
+import { cpSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from "node:fs";
 import { csv } from "./csv.mjs";
 import { check, load } from "./data.mjs";
+import { withVersion } from "./version.mjs";
 
 const data = load();
 const problems = check(data);
@@ -26,4 +28,8 @@ for (const [font, weights] of Object.entries(FONTS)) {
 }
 writeFileSync("dist/data.json", JSON.stringify({ repository, topics, sources, words }));
 writeFileSync("dist/german-words-in-ukrainian.csv", csv(data));
+
+const files = readdirSync("dist").filter((file) => /\.(html|js|css|json|svg)$/.test(file)).sort();
+const version = files.reduce((hash, file) => hash.update(readFileSync(`dist/${file}`)), createHash("sha256")).digest("hex").slice(0, 10);
+for (const file of files.filter((name) => /\.(html|js)$/.test(name))) writeFileSync(`dist/${file}`, withVersion(readFileSync(`dist/${file}`, "utf8"), version));
 console.log(`${words.length} words, ${words.filter(({ status }) => status === "confirmed").length} confirmed`);
