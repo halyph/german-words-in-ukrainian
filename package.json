@@ -9,6 +9,9 @@
   "scripts": {
     "build": "node scripts/build.mjs",
     "start": "npm run build && node scripts/serve.mjs",
+    "check": "node scripts/check.mjs",
+    "changes": "node scripts/changes.mjs",
+    "quotes": "node scripts/quotes.mjs",
     "test": "node --test test/*.test.mjs"
   },
   "dependencies": {
