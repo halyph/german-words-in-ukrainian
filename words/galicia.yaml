@@ -29,7 +29,7 @@
     - id: antoniuk-chernysh-2026
     - id: lviv-dictionary
 
-- uk: шляфрок
+- uk: шляфрок, шлафрок
   de: der Schlafrock
   meaning: {en: dressing gown}
   standard: халат
@@ -421,7 +421,7 @@
   sources:
     - id: antoniuk-chernysh-2026
 
-- uk: шваґер
+- uk: шваґер, швагер
   de: der Schwager
   meaning: {en: brother-in-law}
   standard: "швагро, чоловік сестри"
@@ -458,7 +458,7 @@
     - id: hvozdyak-2016
     - id: besters-dilger-2002
 
-- uk: гунцвут
+- uk: гунцвут, гунцвот
   de: der Hundsfott
   meaning: {en: rascal}
   standard: "шибеник, пройдисвіт"
@@ -988,3 +988,258 @@
   reason: weak-source
   sources:
     - id: everest
+
+- uk: вахляр
+  de: der Fächer
+  meaning: {en: fan}
+  standard: віяло
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/вахляр"
+      says: "запозичено через польську мову з німецької"
+    - id: besters-dilger-2002
+
+- uk: мева
+  de: die Möwe
+  meaning: {en: seagull}
+  standard: чайка
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/мева"
+      says: "через посередництво польської мови запозичено з німецької"
+    - id: besters-dilger-2002
+
+- uk: льос
+  de: das Los
+  meaning: {en: "fate, lot", de: das Schicksal; das Los}
+  standard: доля
+  german_meaning: {en: lot; lottery ticket, uk: жереб; лотерейний квиток}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/льос"
+      says: "через посередництво польської мови запозичено з середньоверхньонімецької"
+    - id: besters-dilger-2002
+
+- uk: пляц
+  de: der Platz
+  meaning: {en: "plot of land, square", de: das Grundstück; der Platz}
+  standard: "майдан, ділянка"
+  german_meaning: {en: "square, place; seat", uk: "площа, місце"}
+  status: confirmed
+  route: {via: [Russian, Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/пляц"
+      says: "запозичене через російське і польське посередництво з німецької мови"
+    - id: besters-dilger-2002
+
+- uk: шпацір
+  de: der Spaziergang
+  meaning: {en: "walk, stroll"}
+  standard: прогулянка
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/шпацір"
+      says: "запозичення з німецької мови"
+    - id: besters-dilger-2002
+
+- uk: фрасунок
+  de: fressen
+  meaning: {en: "worry, sorrow", de: der Kummer}
+  standard: журба
+  german_meaning: {en: to devour, uk: жерти}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/фрасунок"
+      says: "запозичене з німецької мови за посередництвом польської"
+    - id: besters-dilger-2002
+
+- uk: цинґель
+  de: das Züngel
+  meaning: {en: trigger, de: der Abzug}
+  standard: спусковий гачок
+  german_meaning: {en: little tongue, uk: язичок}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/цинґель"
+      says: "запозичене з німецької мови через польське посередництво"
+    - id: besters-dilger-2002
+
+- uk: флянц
+  de: die Pflanze
+  meaning: {en: seedling, de: der Setzling}
+  standard: саджанець
+  german_meaning: {en: plant, uk: рослина}
+  status: confirmed
+  route: {via: [Polish], root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/флянц"
+      says: "через посередництво польської мови запозичене з німецької"
+
+- uk: брунат
+  de: brunat
+  meaning: {en: brown colour, de: das Braun}
+  standard: коричневий колір
+  german_meaning: {en: dark cloth (Middle High German), uk: темна тканина}
+  status: confirmed
+  route: {root: French}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/брунат"
+      says: "запозичення з середньоверхньонімецької мови"
+    - id: besters-dilger-2002
+
+- uk: тринкаль
+  de: das Trinkgeld
+  meaning: {en: tip}
+  standard: чайові
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/тринкаль"
+      says: "запозичено через польську мову з німецької"
+    - id: besters-dilger-2002
+
+- uk: креплики
+  de: der Kräppel
+  meaning: {en: "small pies with cabbage, plums or fish", de: die Pirogge}
+  standard: пиріжки
+  german_meaning: {en: doughnut, uk: пончик}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/креплики"
+      says: "через польське посередництво запозичено з німецької мови"
+    - id: besters-dilger-2002
+
+- uk: путня
+  de: die Bütte
+  meaning: {en: "bucket, tub", de: der Eimer}
+  standard: відро
+  german_meaning: {en: "tub, vat", uk: "чан, діжка"}
+  status: unreliable
+  reason: sources-disagree
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/путня"
+      says: "вважається запозиченим через польське посередництво з давньоверхньонімецької мови"
+    - id: besters-dilger-2002
+
+- uk: кавалок
+  de: die Kabel
+  meaning: {en: piece, de: das Stück}
+  standard: шматок
+  german_meaning: {en: "lot, share (in drawing lots)", uk: "жереб, частка"}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/кавалок"
+      says: "давнє запозичення з німецької мови"
+    - id: besters-dilger-2002
+
+- uk: "спацер, спацір"
+  de: spazieren
+  meaning: {en: "walk, stroll", de: der Spaziergang}
+  standard: прогулянка
+  german_meaning: {en: to stroll, uk: гуляти}
+  status: confirmed
+  route: {via: [Polish], root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/спацер"
+      says: "походять від нім. spazíeren « тс. »"
+
+- uk: дзиґар
+  de: der Seiger
+  meaning: {en: "clock, watch", de: die Uhr}
+  german_meaning: {en: clock (old word), uk: годинник (застаріле)}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/дзиґар"
+      says: "через посередництво польської мови запозичено з німецької"
+
+- uk: фаля
+  de: die Welle
+  meaning: {en: wave}
+  standard: хвиля
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/фаля"
+      says: "походить від нвн. Welle"
+
+- uk: шварц
+  de: die Schwärze
+  meaning: {en: shoe polish, de: die Schuhcreme}
+  standard: вакса
+  german_meaning: {en: blackness, uk: чорнота}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/шварц"
+      says: "запозичене (через польське посередництво) з німецької мови"
+
+- uk: шандар
+  de: der Gendarm
+  meaning: {en: gendarme}
+  standard: жандарм
+  status: confirmed
+  route: {via: [Polish], root: French}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/шандар"
+      says: "запозичення з польської мови; … джерелом є н. Gendárm"
+
+- uk: шляк
+  de: der Schlag
+  meaning: {en: stroke (illness), de: der Schlaganfall}
+  standard: інсульт
+  german_meaning: {en: blow, uk: удар}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/шляк"
+      says: "запозичення з німецької мови"
+  note: "Known from the curse \"шляк би його трафив\". Another шляк is a border on cloth."
+
+- uk: гадра
+  de: der Hader
+  meaning: {en: quarrelsome woman, de: die Zänkerin}
+  standard: сварлива жінка
+  german_meaning: {en: quarrel, uk: сварка}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/гадра"
+      says: "походить від нім. Háder «сварка, суперечка»"
+
+- uk: літра
+  de: die Leiter
+  meaning: {en: ladder}
+  standard: драбина
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/літра"
+      says: "запозичення з німецької мови"

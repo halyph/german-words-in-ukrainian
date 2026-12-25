@@ -536,7 +536,7 @@
       says: "запозичення з німецької мови"
     - id: wiktionary
 
-- uk: таляр
+- uk: таляр, талер
   de: der Taler
   meaning: {en: thaler (old coin)}
   status: confirmed
@@ -575,3 +575,351 @@
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/поштамт"
       says: "запозичене, очевидно, за посередництвом російської або польської мови з німецької"
+
+- uk: пакет
+  de: das Paket
+  meaning: {en: "packet, bag", de: "das Päckchen, die Tüte"}
+  german_meaning: {en: parcel, uk: "посилка, пакунок"}
+  status: confirmed
+  route: {root: French}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/пакет"
+      says: "запозичено з німецької мови в петровську епоху"
+
+- uk: пака
+  de: der Packen
+  meaning: {en: "bale, bundle"}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/пака"
+      says: "через польське посередництво запозичено з німецької мови на початку XVIII ст"
+    - id: besters-dilger-2002
+
+- uk: пакгауз
+  de: das Packhaus
+  meaning: {en: warehouse}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/пакгауз"
+      says: "запозичено з німецької мови в петровську епоху"
+
+- uk: лот
+  de: das Lot
+  meaning: {en: old unit of weight; sounding lead}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/лот"
+      says: "запозичення з німецької мови"
+
+- uk: центнер
+  de: der Zentner
+  meaning: {en: 100 kilograms, de: der Doppelzentner}
+  german_meaning: {en: 50 kilograms, uk: 50 кілограмів}
+  status: confirmed
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/центнер"
+      says: "запозичення з німецької мови"
+
+- uk: процент
+  de: das Prozent
+  meaning: {en: per cent}
+  status: confirmed
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/процент"
+      says: "запозичення з німецької мови"
+
+- uk: інкасо
+  de: das Inkasso
+  meaning: {en: collection of payments}
+  status: confirmed
+  route: {root: Italian}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/інкасо"
+      says: "через посередництво німецької мови … запозичено з італійської"
+
+- uk: шеляг
+  de: der Schilling
+  meaning: {en: old small coin, de: die alte kleine Münze}
+  german_meaning: {en: shilling, uk: шилінг}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/шеляг"
+      says: "через польське посередництво запозичене з німецької мови"
+    - id: besters-dilger-2002
+
+- uk: чинш
+  de: der Zins
+  meaning: {en: "quitrent, land rent", de: der Grundzins}
+  german_meaning: {en: interest (on money), uk: відсотки}
+  status: confirmed
+  route: {via: [Polish], root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/чинш"
+      says: "запозичене через польське і німецьке … посередництво з латинської мови"
+    - id: besters-dilger-2002
+
+- uk: гульден
+  de: der Gulden
+  meaning: {en: guilder}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/гульден"
+      says: "запозичення з німецької мови"
+    - id: besters-dilger-2002
+
+- uk: спекуляція
+  de: die Spekulation
+  meaning: {en: speculation}
+  status: confirmed
+  route: {via: [Russian, Polish], root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/спекуляція"
+      says: "через посередництво російської і польської мов запозичено з німецької"
+
+- uk: ордер
+  de: die Order
+  meaning: {en: "warrant, written order", de: "die Anordnung, der Befehl"}
+  german_meaning: {en: order; trade order, uk: наказ; замовлення}
+  status: confirmed
+  route: {root: French}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/ордер"
+      says: "через посередництво німецької мови … запозичено з французької"
+
+- uk: продукт
+  de: das Produkt
+  meaning: {en: product}
+  status: confirmed
+  route: {via: [Russian, Polish], root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/продукт"
+      says: "через російське і через польське посередництво запозичено з німецької мови"
+
+- uk: агент
+  de: der Agent
+  meaning: {en: agent}
+  status: confirmed
+  route: {via: [Russian, Polish], root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/агент"
+      says: "запозичено з німецької мови через російське і польське посередництво, про що свідчить подвійний наголос"
+
+- uk: гурт
+  de: der Gurt
+  meaning: {en: rim of a coin, de: der Münzrand}
+  german_meaning: {en: "belt, strap", uk: "пояс, ремінь"}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/гурт"
+      says: "запозичення з німецької мови"
+  note: "Гурт as a group of people is another word."
+
+- uk: штамп
+  de: der Stamp
+  meaning: {en: "stamp, die; cliché", de: der Stempel; die Stanze}
+  german_meaning: {en: stamp, uk: штамп}
+  status: confirmed
+  route: {root: Italian}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/штамп"
+      says: "запозичене за посередництвом німецької мови … з італійської"
+  note: "The German form is the one in ЕСУМ. Today's German says der Stempel."
+
+- uk: тандита
+  de: der Tändelmarkt
+  meaning: {en: trashy goods, de: der Schund}
+  german_meaning: {en: flea market, uk: товкучка}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/тандита"
+      says: "зводяться до нвн. Tändelmarkt «товкучка»"
+
+- uk: банк
+  de: die Bank
+  meaning: {en: bank}
+  status: unreliable
+  reason: sources-disagree
+  route: {root: Italian}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/банк"
+      says: "запозичення з німецької або французької мови"
+
+- uk: гарантія
+  de: die Garantie
+  meaning: {en: guarantee}
+  status: unreliable
+  reason: sources-disagree
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/гарантія"
+      says: "запозичення з німецької або французької мови"
+
+- uk: фрахт
+  de: die Fracht
+  meaning: {en: freight}
+  status: unreliable
+  reason: sources-disagree
+  route: {via: [Russian]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/фрахт"
+      says: "запозичене з голландської або німецької мови через посередництво російської"
+
+- uk: карат
+  de: das Karat
+  meaning: {en: carat}
+  status: unreliable
+  reason: sources-disagree
+  route: {root: Arabic}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/карат"
+      says: "запозичення з німецької або італійської мови"
+
+- uk: мануфактура
+  de: die Manufaktur
+  meaning: {en: manufactory}
+  status: unreliable
+  reason: sources-disagree
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/мануфактура"
+      says: "запозичення з німецької або французької мови"
+
+- uk: рабат
+  de: der Rabatt
+  meaning: {en: discount}
+  standard: знижка
+  status: confirmed
+  route: {root: Italian}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/рабат"
+      says: "запозичення з німецької мови"
+
+- uk: квота
+  de: die Quote
+  meaning: {en: "quota, share"}
+  status: unreliable
+  reason: sources-disagree
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/квота"
+      says: "запозичення з німецької, англійської або італійської мови"
+
+- uk: галантерея
+  de: die Galanterie
+  meaning: {en: haberdashery, de: die Kurzwaren}
+  german_meaning: {en: gallantry, uk: галантність}
+  status: confirmed
+  route: {via: [Russian], root: French}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/галантерея"
+      says: "запозичено з французької мови через посередництво російської і далі, німецької"
+
+- uk: мандель
+  de: die Mandel
+  meaning: {en: fifteen sheaves, de: fünfzehn Garben}
+  german_meaning: {en: fifteen pieces; almond, uk: "п'ятнадцять штук; мигдаль"}
+  status: confirmed
+  route: {via: [Slavic]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/мандель"
+      says: "через посередництво західнослов'янських мов запозичено з німецької"
+  note: "Old word."
+
+- uk: касир
+  de: der Kassier
+  meaning: {en: cashier, de: der Kassierer}
+  german_meaning: {en: "cashier (Austrian, South German)", uk: "касир (австрійське, південнонімецьке)"}
+  status: confirmed
+  route: {root: Italian}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/касир"
+      says: "запозичення з німецької і (друга форма) з польської мов"
+
+- uk: аукціон
+  de: die Auktion
+  meaning: {en: auction}
+  status: confirmed
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/аукціон"
+      says: "через посередництво німецької мови … запозичено з латинської"
+
+- uk: дукат
+  de: der Dukaten
+  meaning: {en: ducat}
+  status: confirmed
+  route: {via: [Polish], root: Italian}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/дукат"
+      says: "запозичено з італійської мови, очевидно, через німецьку та польську"
+
+- uk: гонорар
+  de: das Honorar
+  meaning: {en: fee}
+  status: confirmed
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/гонорар"
+      says: "через німецьке посередництво"
+
+- uk: інвентар
+  de: das Inventar
+  meaning: {en: "inventory, equipment"}
+  status: confirmed
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/інвентар"
+      says: "запозичення з німецької мови"
+
+- uk: капітал
+  de: das Kapital
+  meaning: {en: capital (money)}
+  status: confirmed
+  route: {root: French}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/капітал"
+      says: "через посередництво німецької мови … запозичено з французької"
+
+- uk: оферта
+  de: die Offerte
+  meaning: {en: offer (trade), de: das Angebot}
+  status: confirmed
+  route: {via: [Polish], root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/оферта"
+      says: "запозичено через польське посередництво з німецької мови"

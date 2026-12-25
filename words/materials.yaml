@@ -325,3 +325,300 @@
       url: "https://goroh.pp.ua/Етимологія/полімер"
       says: "запозичене, очевидно, з німецької мови"
     - id: wiktionary
+
+- uk: шпат
+  de: der Spat
+  meaning: {en: spar (mineral)}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/шпат"
+      says: "запозичення з німецької мови"
+
+- uk: шлак
+  de: die Schlacke
+  meaning: {en: slag}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/шлак"
+      says: "запозичення з німецької мови"
+
+- uk: шихта
+  de: die Schicht
+  meaning: {en: charge of a furnace, de: die Beschickung}
+  german_meaning: {en: layer; shift, uk: шар; зміна}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/шихта"
+      says: "запозичення з німецької мови"
+    - id: besters-dilger-2002
+
+- uk: легувати
+  de: legieren
+  meaning: {en: to alloy}
+  status: confirmed
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/легувати"
+      says: "запозичення з німецької мови"
+
+- uk: криця
+  de: das Kritzeisen
+  meaning: {en: steel, de: der Stahl}
+  german_meaning: {en: iron covered with slag, uk: "залізо, вкрите шлаком"}
+  status: unreliable
+  reason: sources-disagree
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/криця"
+      says: "запозичення з німецької мови"
+    - id: besters-dilger-2002
+
+- uk: фольга
+  de: die Folie
+  meaning: {en: foil}
+  status: confirmed
+  route: {via: [Polish], root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/фольга"
+      says: "через посередництво польської мови запозичене з німецької"
+
+- uk: цинобра
+  de: der Zinnober
+  meaning: {en: cinnabar}
+  standard: кіновар
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/цинобра"
+      says: "запозичення з німецької мови"
+
+- uk: рубін
+  de: der Rubin
+  meaning: {en: ruby}
+  status: confirmed
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/рубін"
+      says: "запозичення з німецької мови"
+    - id: besters-dilger-2002
+
+- uk: крап
+  de: der Krapp
+  meaning: {en: madder (dye)}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/крап"
+      says: "запозичено з німецької мови, можливо, через польське посередництво"
+    - id: besters-dilger-2002
+
+- uk: галда
+  de: die Halde
+  meaning: {en: "spoil heap, waste heap"}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/галда"
+      says: "запозичення з німецької мови"
+
+- uk: шмельц
+  de: der Schmelz
+  meaning: {en: "enamel, glaze"}
+  standard: емаль
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/шмельц"
+      says: "запозичення з німецької мови"
+
+- uk: штиб
+  de: das Gestübbe
+  meaning: {en: coal dust, de: der Kohlenstaub}
+  german_meaning: {en: "mix of coal dust and loam, for smelting", uk: суміш вугільного пилу з глиною}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/штиб"
+      says: "запозичення з німецької мови"
+
+- uk: граніт
+  de: der Granit
+  meaning: {en: granite}
+  status: unreliable
+  reason: sources-disagree
+  route: {root: Italian}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/граніт"
+      says: "запозичено через посередництво німецької або французької мови … з італійської"
+
+- uk: йод
+  de: das Jod
+  meaning: {en: iodine}
+  status: unreliable
+  reason: sources-disagree
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/йод"
+      says: "запозичення з німецької чи французької мови"
+
+- uk: мінерал
+  de: das Mineral
+  meaning: {en: mineral}
+  status: unreliable
+  reason: sources-disagree
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/мінерал"
+      says: "запозичення з французької або німецької мови"
+
+- uk: станіоль
+  de: das Stanniol
+  meaning: {en: tin foil}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/станіоль"
+      says: "запозичення з німецької мови"
+
+- uk: ірха
+  de: der Irch
+  meaning: {en: "fine leather, suede", de: das Wildleder}
+  german_meaning: {en: white-tanned goat leather (old word), uk: вибілена козяча шкіра}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/ірха"
+      says: "запозичено через посередництво польської мови з німецької"
+
+- uk: асфальт
+  de: der Asphalt
+  meaning: {en: asphalt}
+  status: confirmed
+  route: {via: [Russian, Polish], root: Greek}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/асфальт"
+      says: "в сучасному значенні засвоєно через російську, польську і німецьку мови"
+
+- uk: алебастр
+  de: der Alabaster
+  meaning: {en: alabaster}
+  status: confirmed
+  route: {via: [Russian], root: Greek}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/алебастр"
+      says: "запозичення з російської мови, до якої ввійшло, очевидно, з німецької"
+
+- uk: купервас
+  de: das Kupferwasser
+  meaning: {en: vitriol, de: das Vitriol}
+  standard: купорос
+  german_meaning: {en: copper water, uk: мідна вода}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/купервас"
+      says: "запозичення з польської мови; … походить від свн. kupfer-waʒʒer"
+
+- uk: селітра
+  de: der Salniter
+  meaning: {en: saltpetre, de: der Salpeter}
+  german_meaning: {en: saltpetre (old word), uk: селітра (застаріле)}
+  status: confirmed
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/селітра"
+      says: "очевидно, через німецьке й італійське посередництво … запозичено з латинської мови"
+
+- uk: лак
+  de: der Lack
+  meaning: {en: "varnish, lacquer"}
+  status: unreliable
+  reason: sources-disagree
+  route: {via: [Russian]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/лак"
+      says: "через посередництво російської і німецької, французької або голландської мов … запозичено з італійської"
+
+- uk: кокс
+  de: der Koks
+  meaning: {en: coke}
+  status: confirmed
+  route: {via: [Russian], root: English}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/кокс"
+      says: "запозичене, очевидно, через російське посередництво з німецької мови"
+
+- uk: бремсберг
+  de: der Bremsberg
+  meaning: {en: inclined haulage way in a mine}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/бремсберг"
+      says: "запозичення з німецької мови"
+
+- uk: шелак
+  de: der Schellack
+  meaning: {en: shellac}
+  status: confirmed
+  route: {root: Dutch}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/шелак"
+      says: "запозичення з голландської мови, очевидно, за німецьким посередництвом"
+
+- uk: штуф
+  de: die Stufe
+  meaning: {en: ore sample, de: das Handstück}
+  german_meaning: {en: step, uk: сходинка}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/штуф"
+      says: "запозичення з німецької мови"
+
+- uk: парафін
+  de: das Paraffin
+  meaning: {en: paraffin}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/парафін"
+      says: "запозичення з німецької мови"
+
+- uk: каніфоль
+  de: das Kolophonium
+  meaning: {en: rosin}
+  status: confirmed
+  route: {via: [Russian], root: Greek}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/каніфоль"
+      says: "через російське посередництво запозичено з німецької мови"
+
+- uk: блейвас
+  de: das Bleiweiß
+  meaning: {en: white lead}
+  standard: свинцеве білило
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/блейвас"
+      says: "через польську мову запозичено з німецької"
+  note: "Old word."

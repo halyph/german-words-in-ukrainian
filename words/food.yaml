@@ -87,7 +87,7 @@
     - id: besters-dilger-2002
     - id: popular-articles
 
-- uk: штрудель
+- uk: штрудель, струдель
   de: der Strudel
   meaning: {en: strudel}
   status: confirmed
@@ -99,7 +99,7 @@
     - id: everest
     - id: besters-dilger-2002
 
-- uk: марципан
+- uk: марципан, марцепан
   de: das Marzipan
   meaning: {en: marzipan}
   status: confirmed
@@ -513,3 +513,322 @@
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/шпик"
       says: "запозичене з німецької мови (можливо, за посередництвом польської)"
+
+- uk: імбир
+  de: der Ingwer
+  meaning: {en: ginger}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/імбир"
+      says: "запозичено (частково через польське посередництво) з німецької мови"
+    - id: besters-dilger-2002
+
+- uk: "квасоля, фасоля"
+  de: die Fisole
+  meaning: {en: beans, de: die Bohne}
+  german_meaning: {en: green bean (in Austria), uk: стручкова квасоля (в Австрії)}
+  status: confirmed
+  route: {via: [Polish], root: Greek}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/фасоля"
+      says: "через польське посередництво запозичено з середньоверхньонімецької мови"
+
+- uk: редиска
+  de: das Radieschen
+  meaning: {en: radish}
+  status: confirmed
+  route: {via: [Russian], root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/редиска"
+      says: "через російське посередництво запозичене з німецької мови"
+
+- uk: цукат
+  de: die Sukkade
+  meaning: {en: candied peel}
+  status: confirmed
+  route: {root: Italian}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/цукат"
+      says: "запозичене з італійської мови через посередництво німецької"
+
+- uk: крендель
+  de: der Kringel
+  meaning: {en: pretzel, de: die Brezel}
+  german_meaning: {en: ring-shaped biscuit, uk: печиво-кільце}
+  status: confirmed
+  route: {via: [Russian]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/крендель"
+      says: "через російське посередництво запозичено з німецької мови"
+
+- uk: паштет
+  de: die Pastete
+  meaning: {en: pâté}
+  status: confirmed
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/паштет"
+      says: "запозичення з німецької мови"
+
+- uk: пампух
+  de: der Pfannkuchen
+  meaning: {en: "doughnut, steamed bun", de: der Krapfen}
+  german_meaning: {en: pancake; doughnut (in Berlin), uk: млинець; пончик (у Берліні)}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/пампух"
+      says: "через польське посередництво запозичено з німецької мови"
+    - id: besters-dilger-2002
+
+- uk: бігос
+  de: der Beiguss
+  meaning: {en: cabbage stew with meat, de: das Bigos}
+  german_meaning: {en: sauce, uk: підлива}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/бігос"
+      says: "через польську мову запозичено з німецької"
+    - id: besters-dilger-2002
+
+- uk: зельц
+  de: die Sülze
+  meaning: {en: "head cheese, brawn", de: der Presskopf}
+  german_meaning: {en: "aspic, jellied meat", uk: холодець}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/зельц"
+      says: "запозичення з німецької мови"
+
+- uk: портвейн
+  de: der Portwein
+  meaning: {en: port wine}
+  status: confirmed
+  route: {via: [Russian], root: English}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/портвейн"
+      says: "за посередництвом російської і німецької мов … запозичено з англійської"
+
+- uk: клюска
+  de: der Kloß
+  meaning: {en: dumpling}
+  standard: галушка
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/клюска"
+      says: "запозичення з німецької мови"
+    - id: besters-dilger-2002
+
+- uk: рислінг
+  de: der Riesling
+  meaning: {en: Riesling}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/рислінг"
+      says: "запозичення з німецької мови"
+
+- uk: зельтерська
+  de: das Selterswasser
+  meaning: {en: "mineral water, soda water"}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/зельтерська"
+      says: "пізнє запозичення з німецької мови"
+
+- uk: спеція
+  de: die Spezies
+  meaning: {en: spice, de: das Gewürz}
+  german_meaning: {en: species, uk: вид (у біології)}
+  status: confirmed
+  route: {via: [Russian], root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/спеція"
+      says: "через посередництво російської мови запозичено з німецької"
+
+- uk: ґоґель-моґель
+  de: der Kuddelmuddel
+  meaning: {en: egg yolk beaten with sugar, de: das Zuckerei}
+  german_meaning: {en: "muddle, mess", uk: "безлад, плутанина"}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/ґоґель-моґель"
+      says: "походить від нім. [Kúddelmuddel] «мішанина, безладдя»"
+
+- uk: кондитер
+  de: der Konditor
+  meaning: {en: confectioner}
+  status: confirmed
+  route: {via: [Russian], root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/кондитер"
+      says: "через посередництво російської мови запозичено з німецької"
+
+- uk: кельнер
+  de: der Kellner
+  meaning: {en: waiter}
+  status: confirmed
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/кельнер"
+      says: "запозичення з німецької мови"
+    - id: besters-dilger-2002
+
+- uk: кухмістер
+  de: der Küchenmeister
+  meaning: {en: "canteen owner, head cook", de: der Speisewirt}
+  german_meaning: {en: chef, uk: шеф-кухар}
+  status: confirmed
+  route: {via: [Czech]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/кухмістер"
+      says: "за посередництвом чеської мови запозичене з середньоверхньонімецької"
+  note: "Old word."
+
+- uk: пляцок
+  de: das Plätzchen
+  meaning: {en: "flat cake, pie", de: der Kuchen}
+  german_meaning: {en: biscuit, uk: печиво}
+  status: confirmed
+  route: {via: [Polish, Czech]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/пляцок"
+      says: "через польське і через чеське посередництво запозичено з німецької мови"
+
+- uk: фрикаделька
+  de: die Frikadelle
+  meaning: {en: meatball (in soup), de: das Fleischklößchen}
+  german_meaning: {en: fried meat patty, uk: смажена котлета}
+  status: confirmed
+  route: {root: Italian}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/фрикаделька"
+      says: "запозичене з італійської мови за посередництвом німецької та французької"
+
+- uk: шоколад
+  de: die Schokolade
+  meaning: {en: chocolate}
+  status: confirmed
+  route: {root: Spanish}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/шоколад"
+      says: "запозичене з іспанської мови за німецьким і французьким посередництвом"
+
+- uk: шафран
+  de: der Safran
+  meaning: {en: saffron}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/шафран"
+      says: "запозичене через польське посередництво із середньоверхньонімецької мови"
+
+- uk: рис
+  de: der Reis
+  meaning: {en: rice}
+  status: confirmed
+  route: {via: [Russian, Polish], root: Greek}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/рис"
+      says: "запозичено із середньоверхньонімецької мови"
+
+- uk: фляга
+  de: die Flasche
+  meaning: {en: flask, de: die Feldflasche}
+  german_meaning: {en: bottle, uk: пляшка}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/фляга"
+      says: "запозиченого через посередництво польської мови з німецької"
+
+- uk: фляки
+  de: die Flecke
+  meaning: {en: tripe (dish), de: die Kutteln}
+  german_meaning: {en: tripe; stains, uk: тельбухи; плями}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/фляки"
+      says: "запозичення з німецької мови"
+
+- uk: сода
+  de: die Soda
+  meaning: {en: soda (baking or washing soda), de: das Natron}
+  german_meaning: {en: washing soda, uk: кальцинована сода}
+  status: confirmed
+  route: {via: [Slavic], root: Arabic}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/сода"
+      says: "через західнослов'янські і німецьку мови … запозичено із середньолатинської"
+
+- uk: шинквас
+  de: das Schenkfass
+  meaning: {en: bar counter, de: der Tresen}
+  german_meaning: {en: vessel for drinks (old word), uk: посудина для напоїв (застаріле)}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/шинквас"
+      says: "запозичення з польської мови; … походить від н. заст. Schenkfas"
+
+- uk: фіга
+  de: die Feige
+  meaning: {en: fig}
+  standard: інжир
+  status: confirmed
+  route: {via: [Polish], root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/фіга"
+      says: "запозичене з німецької мови, можливо, через польську"
+  note: "Also a rude gesture with the thumb."
+
+- uk: гуляш
+  de: das Gulasch
+  meaning: {en: goulash}
+  status: unreliable
+  reason: sources-disagree
+  route: {root: Hungarian}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/гуляш"
+      says: "запозичено, очевидно, через посередництво німецької або французької мови … з угорської"
+
+- uk: крохмаль
+  de: das Kraftmehl
+  meaning: {en: starch, de: die Stärke}
+  german_meaning: {en: starch flour (old word), uk: крохмальне борошно (застаріле)}
+  status: unreliable
+  reason: weak-source
+  route: {via: [Polish]}
+  sources:
+    - id: wiktionary

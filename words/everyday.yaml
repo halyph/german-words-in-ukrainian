@@ -469,3 +469,395 @@
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/шанувати"
       says: "запозичене через польське посередництво із середньоверхньонімецької мови"
+
+- uk: міркувати
+  de: merken
+  meaning: {en: "to think, to reflect", de: nachdenken}
+  german_meaning: {en: "to notice, to remember", uk: "помічати, запам'ятовувати"}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/міркувати"
+      says: "через польське посередництво запозичено з німецької мови"
+
+- uk: мордувати
+  de: morden
+  meaning: {en: to torment, de: quälen}
+  german_meaning: {en: to murder, uk: вбивати}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/мордувати"
+      says: "через посередництво польської мови запозичено з німецької"
+    - id: besters-dilger-2002
+
+- uk: ладувати
+  de: laden
+  meaning: {en: to load}
+  standard: вантажити
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/ладувати"
+      says: "запозичене з середньоверхньонімецької мови, можливо, через посередництво польської"
+    - id: besters-dilger-2002
+
+- uk: анулювати
+  de: annullieren
+  meaning: {en: "to cancel, to annul"}
+  status: confirmed
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/анулювати"
+      says: "запозичення з німецької мови"
+
+- uk: симулювати
+  de: simulieren
+  meaning: {en: "to feign, to simulate"}
+  status: confirmed
+  route: {via: [Polish], root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/симулювати"
+      says: "запозичено з німецької мови, очевидно, через польську"
+
+- uk: цілити
+  de: zielen
+  meaning: {en: to aim}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/цілити"
+      says: "запозичене із середньоверхньонімецької мови через посередництво польської"
+
+- uk: танцювати
+  de: tanzen
+  meaning: {en: to dance}
+  status: confirmed
+  route: {via: [Polish], root: French}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/танцювати"
+      says: "через польське посередництво запозичено із середньоверхньонімецької мови"
+    - id: besters-dilger-2002
+
+- uk: шарувати
+  de: scheuern
+  meaning: {en: to scrub}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/шарувати"
+      says: "запозичене через польське посередництво із середньонижньонімецької мови"
+
+- uk: імпонувати
+  de: imponieren
+  meaning: {en: to impress}
+  status: confirmed
+  route: {via: [Polish, Russian], root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/імпонувати"
+      says: "через польське і російське посередництво запозичено з німецької мови"
+
+- uk: фальшивий
+  de: falsch
+  meaning: {en: "false, fake"}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/фальшивий"
+      says: "запозичення з німецької мови"
+
+- uk: брак
+  de: das Brack
+  meaning: {en: lack; defective goods, de: der Mangel; der Ausschuss}
+  german_meaning: {en: rejected goods, uk: відбракований товар}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/брак"
+      says: "запозичено, мабуть, через польське посередництво, з середньонижньонімецької мови"
+    - id: besters-dilger-2002
+  note: "Das Brack is old or regional in German."
+
+- uk: шмат
+  de: die Schnate
+  meaning: {en: piece, de: das Stück}
+  german_meaning: {en: cut piece; cut shoot, uk: відрізок; зрізаний пагін}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/шмат"
+      says: "видозмінене запозичення з німецької мови (можливо, за посередництвом польської)"
+  note: "The German word is only a dialect one."
+
+- uk: скарб
+  de: der Scherf
+  meaning: {en: treasure, de: der Schatz}
+  german_meaning: {en: old small coin, uk: дрібна монета}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/скарб"
+      says: "через польське посередництво запозичено, очевидно, з давньоверхньонімецької мови"
+  note: "The German word lives on in das Scherflein, a small contribution."
+
+- uk: ланцюг
+  de: der Lannzug
+  meaning: {en: chain, de: die Kette}
+  german_meaning: {en: row of chain links, uk: ряд ланок}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/ланцюг"
+      says: "через посередництво польської мови запозичено з німецької"
+  note: "ЕСУМ reconstructs the German word. It was never found in writing."
+
+- uk: нипати
+  de: nippen
+  meaning: {en: to wander about looking for something, de: herumstöbern}
+  german_meaning: {en: to sip, uk: пити маленькими ковтками}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/нипати"
+      says: "запозичене з німецької мови в основному через польську"
+
+- uk: курбелити
+  de: kurbeln
+  meaning: {en: to whirl (of snow), de: wirbeln}
+  german_meaning: {en: to crank, uk: крутити корбу}
+  status: unreliable
+  reason: sources-disagree
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/курбелити"
+      says: "видозмінене запозичення з німецької мови"
+
+- uk: ферфелити
+  de: der Verfall
+  meaning: {en: to snow heavily, de: dicht schneien}
+  german_meaning: {en: decay, uk: занепад}
+  status: unreliable
+  reason: sources-disagree
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/ферфелити"
+      says: "видозмінене запозичення з німецької мови"
+
+- uk: шнупорити
+  de: schnuppern
+  meaning: {en: "to rummage, to snoop", de: herumstöbern}
+  german_meaning: {en: to sniff, uk: нюхати}
+  status: unreliable
+  reason: sources-disagree
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/шнупорити"
+      says: "запозичення з німецької мови"
+
+- uk: шпора
+  de: der Sporn
+  meaning: {en: spur}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/шпора"
+      says: "запозичення з німецької мови"
+    - id: besters-dilger-2002
+
+- uk: категоричний
+  de: kategorisch
+  meaning: {en: categorical}
+  status: unreliable
+  reason: sources-disagree
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/категоричний"
+      says: "запозичення з німецької або французької мови"
+
+- uk: нейтральний
+  de: neutral
+  meaning: {en: neutral}
+  status: unreliable
+  reason: sources-disagree
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/нейтральний"
+      says: "запозичення з німецької або французької мови"
+
+- uk: спонтанний
+  de: spontan
+  meaning: {en: spontaneous}
+  status: unreliable
+  reason: sources-disagree
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/спонтанний"
+      says: "запозичення з німецької або французької мови"
+
+- uk: грандіозний
+  de: grandios
+  meaning: {en: "grand, magnificent"}
+  status: unreliable
+  reason: sources-disagree
+  route: {root: Italian}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/грандіозний"
+      says: "запозичення з німецької або французької мови"
+
+- uk: конкретний
+  de: konkret
+  meaning: {en: "concrete, specific"}
+  status: unreliable
+  reason: sources-disagree
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/конкретний"
+      says: "видозмінене запозичення з німецької або французької мови"
+
+- uk: "стос, стіс"
+  de: der Stoß
+  meaning: {en: "stack, pile", de: der Stapel}
+  german_meaning: {en: "push, blow; stack", uk: "поштовх, удар; стос"}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/стос"
+      says: "запозичення з польської мови; … походить від нвн. Stoβ"
+
+- uk: сурогат
+  de: das Surrogat
+  meaning: {en: substitute}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/сурогат"
+      says: "запозичення з німецької мови"
+
+- uk: фортель
+  de: der Vorteil
+  meaning: {en: "trick, prank", de: der Streich}
+  german_meaning: {en: advantage, uk: перевага}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/фортель"
+      says: "походить (можливо, через посередництво чеської мови) від н. Vorteil «вигода, користь»"
+
+- uk: керувати
+  de: kehren
+  meaning: {en: "to lead, to steer", de: "leiten, lenken"}
+  german_meaning: {en: to turn; to sweep, uk: повертати; мести}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/керувати"
+      says: "походить від нвн. kehren « тс. »"
+
+- uk: трапити
+  de: treffen
+  meaning: {en: to get somewhere; to hit, de: geraten; treffen}
+  german_meaning: {en: to meet; to hit, uk: зустріти; влучити}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/трапити"
+      says: "через польське посередництво запозичено з німецької мови"
+
+- uk: офіра
+  de: das Opfer
+  meaning: {en: sacrifice}
+  standard: жертва
+  status: confirmed
+  route: {via: [Polish], root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/офіра"
+      says: "походить від двн. opfar"
+
+- uk: ялмужна
+  de: das Almosen
+  meaning: {en: alms}
+  standard: милостиня
+  status: confirmed
+  route: {via: [Polish, Czech], root: Greek}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/ялмужна"
+      says: "запозичене з грецької мови через польське, чеське, німецьке і латинське … посередництво"
+
+- uk: візерунок
+  de: die Visierung
+  meaning: {en: "pattern, ornament", de: das Muster}
+  german_meaning: {en: sketch (old word), uk: ескіз (застаріле)}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/візерунок"
+      says: "запозичення з польської мови; … виводиться від свн. visierunge"
+
+- uk: рабувати
+  de: rauben
+  meaning: {en: to rob}
+  standard: грабувати
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/рабувати"
+      says: "походить від двн. roub «грабіж»"
+
+- uk: обценьки
+  de: die Hebezange
+  meaning: {en: pincers, de: die Kneifzange}
+  german_meaning: {en: lifting tongs, uk: підіймальні кліщі}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/обценьки"
+      says: "походять від нвн. Hébzange"
+
+- uk: цигарка
+  de: die Zigarre
+  meaning: {en: cigarette, de: die Zigarette}
+  german_meaning: {en: cigar, uk: сигара}
+  status: confirmed
+  route: {root: Spanish}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/цигарка"
+      says: "через посередництво німецької та французької мов … запозичене з іспанської"
+
+- uk: інтерес
+  de: das Interesse
+  meaning: {en: interest}
+  status: unreliable
+  reason: sources-disagree
+  route: {via: [Polish], root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/інтерес"
+      says: "запозичене через посередництво польської чи німецької мови … з латинської"

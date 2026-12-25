@@ -44,7 +44,7 @@
       says: "запозичено через російське й польське посередництво (від форм непрямих відмінків) з німецької мови"
     - id: popular-articles
 
-- uk: жовнір
+- uk: жовнір, жолнір
   de: der Söldner
   meaning: {en: "soldier (western Ukraine, historical)", de: der Soldat}
   german_meaning: {en: mercenary, uk: найманець}
@@ -177,7 +177,7 @@
       says: "запозичення з німецької мови"
     - id: lutsenko-2024
 
-- uk: гвер
+- uk: гвер, ґвер
   de: das Gewehr
   meaning: {en: "rifle (regional, historical)"}
   status: confirmed
@@ -223,7 +223,7 @@
   sources:
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/вербувати"
-      says: "запозичено, очевидно, з польської мови, в якій походить від н. wérben; походить від н. wérben"
+      says: "запозичено, очевидно, з польської мови, в якій походить від н. wérben"
     - id: lutsenko-2024
     - id: yakym-2012
 
@@ -560,3 +560,535 @@
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/лафет"
       says: "через посередництво російської і німецької мов (нім. Lafétte) запозичено з французької"
+
+- uk: штик
+  de: der Stich
+  meaning: {en: bayonet, de: das Bajonett}
+  german_meaning: {en: "stab, sting, stitch", uk: "укол, стібок"}
+  status: confirmed
+  route: {via: [Polish, Russian]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/штик"
+      says: "запозичене з німецької мови через російське і польське посередництво"
+
+- uk: штуцер
+  de: der Stutzen
+  meaning: {en: "short rifle, carbine"}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/штуцер"
+      says: "запозичення з німецької мови"
+    - id: besters-dilger-2002
+  note: "Old word."
+
+- uk: гаубиця
+  de: die Haubitze
+  meaning: {en: howitzer}
+  status: confirmed
+  route: {via: [Polish], root: Czech}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/гаубиця"
+      says: "запозичено з німецької мови, очевидно, через польське посередництво"
+
+- uk: ранжир
+  de: die Rangierung
+  meaning: {en: line-up by height, de: die Aufstellung nach Größe}
+  german_meaning: {en: arrangement; shunting, uk: розташування; маневрування}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/ранжир"
+      says: "запозичення з німецької мови"
+
+- uk: муштра
+  de: das Muster
+  meaning: {en: military drill, de: der Drill}
+  german_meaning: {en: "pattern, sample", uk: "зразок, візерунок"}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/муштра"
+      says: "через посередництво польської мови запозичено з німецької"
+    - id: besters-dilger-2002
+
+- uk: ранець
+  de: der Ranzen
+  meaning: {en: "knapsack, satchel"}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/ранець"
+      says: "запозичення з німецької мови"
+    - id: besters-dilger-2002
+
+- uk: панцир
+  de: der Panzer
+  meaning: {en: "armour, shell", de: "die Rüstung, der Panzer"}
+  german_meaning: {en: armour; tank, uk: панцир; танк}
+  status: confirmed
+  route: {via: [Polish, Czech]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/панцир"
+      says: "через польське або чеське посередництво запозичено із середньоверхньонімецької мови"
+    - id: besters-dilger-2002
+
+- uk: рекрут
+  de: der Rekrut
+  meaning: {en: recruit}
+  status: confirmed
+  route: {via: [Polish, Russian], root: French}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/рекрут"
+      says: "запозичено через польське та російське посередництво з німецької мови"
+
+- uk: капрал
+  de: der Korporal
+  meaning: {en: corporal}
+  status: confirmed
+  route: {via: [Polish, Russian], root: Italian}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/капрал"
+      says: "за посередництвом російської і польської мов запозичено з німецької"
+
+- uk: лейтенант
+  de: der Leutnant
+  meaning: {en: lieutenant}
+  status: confirmed
+  route: {via: [Russian], root: French}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/лейтенант"
+      says: "через посередництво російської і німецької мов … запозичено з французької"
+
+- uk: "фельд'єгер"
+  de: der Feldjäger
+  meaning: {en: government or army courier, de: der Militärkurier}
+  german_meaning: {en: military policeman, uk: військовий поліцейський}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/фельд'єгер"
+      says: "запозичення з німецької мови"
+
+- uk: ефес
+  de: das Gefäß
+  meaning: {en: hilt, de: der Säbelgriff}
+  german_meaning: {en: "vessel, container", uk: посудина}
+  status: confirmed
+  route: {via: [Russian]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/ефес"
+      says: "походить від нім. Gefäß"
+
+- uk: фехтувати
+  de: fechten
+  meaning: {en: to fence}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/фехтувати"
+      says: "запозичення з німецької мови"
+
+- uk: фухтель
+  de: die Fuchtel
+  meaning: {en: flat of a sword, de: die flache Klinge}
+  german_meaning: {en: strict control, uk: суворий нагляд}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/фухтель"
+      says: "запозичення з німецької мови"
+  note: "Old word."
+
+- uk: атака
+  de: die Attacke
+  meaning: {en: attack}
+  status: confirmed
+  route: {via: [Russian, Polish], root: French}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/атака"
+      says: "запозичено через російську або польську мову з німецької"
+
+- uk: алебарда
+  de: die Hellebarde
+  meaning: {en: halberd}
+  status: confirmed
+  route: {via: [Russian, Polish, French, Italian]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/алебарда"
+      says: "через посередництво італійської мови запозичено з середньоверхньонімецької"
+
+- uk: казарма
+  de: die Kaserne
+  meaning: {en: barracks}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/казарма"
+      says: "запозичене через посередництво польської мови з німецької"
+
+- uk: штафета
+  de: die Stafette
+  meaning: {en: "messenger, relay"}
+  standard: естафета
+  status: confirmed
+  route: {root: Italian}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/штафета"
+      says: "запозичене за посередництвом німецької … з італійської мови"
+
+- uk: унтер
+  de: der Unteroffizier
+  meaning: {en: non-commissioned officer}
+  status: confirmed
+  route: {via: [Russian]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/унтер"
+      says: "через посередництво російської мови запозиченого з німецької"
+
+- uk: абшит
+  de: der Abschied
+  meaning: {en: discharge from service, de: die Entlassung}
+  german_meaning: {en: farewell, uk: прощання}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/абшит"
+      says: "запозичення з німецької мови"
+    - id: besters-dilger-2002
+  note: "Old word."
+
+- uk: шпіцрутен
+  de: die Spitzrute
+  meaning: {en: rod for flogging soldiers, de: die Spießrute}
+  german_meaning: {en: pointed rod (old word), uk: гострий прут (застаріле)}
+  status: confirmed
+  route: {via: [Russian]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/шпіцрутен"
+      says: "запозичене з німецької мови за посередництвом російської"
+
+- uk: дуель
+  de: das Duell
+  meaning: {en: duel}
+  status: confirmed
+  route: {via: [Russian], root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/дуель"
+      says: "через російську мову запозичено з німецької"
+
+- uk: пушка
+  de: die Büchse
+  meaning: {en: cannon, de: die Kanone}
+  standard: гармата
+  german_meaning: {en: "tin, can; rifle", uk: бляшанка; рушниця}
+  status: confirmed
+  route: {via: [Polish], root: Greek}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/пушка"
+      says: "запозичено через польське посередництво з давньоверхньонімецької мови"
+    - id: besters-dilger-2002
+
+- uk: куля
+  de: die Kugel
+  meaning: {en: "bullet; ball, sphere"}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/куля"
+      says: "запозичене через польське посередництво з середньонімецької мови"
+
+- uk: плац
+  de: der Platz
+  meaning: {en: parade ground, de: der Exerzierplatz}
+  german_meaning: {en: "place, square", uk: "місце, площа"}
+  status: confirmed
+  route: {via: [Russian, Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/плац"
+      says: "запозичене через російське і польське посередництво з німецької мови"
+    - id: besters-dilger-2002
+
+- uk: мундир
+  de: die Montur
+  meaning: {en: uniform, de: die Uniform}
+  german_meaning: {en: "working clothes, gear", uk: "робочий одяг, спорядження"}
+  status: confirmed
+  route: {via: [Russian], root: French}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/мундир"
+      says: "через посередництво російської і далі, очевидно, німецької мов … запозичено з французької"
+
+- uk: бригада
+  de: die Brigade
+  meaning: {en: "brigade, team"}
+  status: unreliable
+  reason: sources-disagree
+  route: {via: [Russian, Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/бригада"
+      says: "через російське і польське посередництво запозичено з німецької або французької мови"
+
+- uk: гарнізон
+  de: die Garnison
+  meaning: {en: garrison}
+  status: unreliable
+  reason: sources-disagree
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/гарнізон"
+      says: "запозичення з німецької або французької мови"
+
+- uk: граната
+  de: die Granate
+  meaning: {en: "grenade, shell"}
+  status: unreliable
+  reason: sources-disagree
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/граната"
+      says: "запозичення з німецької або італійської мови"
+
+- uk: батарея
+  de: die Batterie
+  meaning: {en: battery}
+  status: unreliable
+  reason: sources-disagree
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/батарея"
+      says: "запозичення з німецької або французької мови"
+
+- uk: фланг
+  de: die Flanke
+  meaning: {en: flank}
+  status: unreliable
+  reason: sources-disagree
+  route: {via: [Russian]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/фланг"
+      says: "засвоєно у XVIII ст. через н. Flanke"
+
+- uk: шріт
+  de: das Schrot
+  meaning: {en: small shot; coarse flour}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/шріт"
+      says: "запозичення з німецької мови"
+  note: "Das Schrot also gave шрот"
+
+- uk: форт
+  de: das Fort
+  meaning: {en: fort}
+  status: confirmed
+  route: {root: French}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/форт"
+      says: "запозичення з німецької мови"
+
+- uk: улан
+  de: der Ulan
+  meaning: {en: "uhlan, lancer"}
+  status: confirmed
+  route: {via: [Russian, Polish], root: Turkic}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/улан"
+      says: "через посередництво російської, польської та німецької запозичене з тюркських мов"
+
+- uk: таран
+  de: der Tarant
+  meaning: {en: battering ram, de: der Rammbock}
+  german_meaning: {en: scorpion (old word), uk: скорпіон}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/таран"
+      says: "запозичення із середньоверхньонімецької мови"
+
+- uk: мушкет
+  de: die Muskete
+  meaning: {en: musket}
+  status: unreliable
+  reason: sources-disagree
+  route: {root: Italian}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/мушкет"
+      says: "через посередництво польської та західноєвропейських мов … запозичено з італійської"
+
+- uk: шомпол
+  de: der Stempel
+  meaning: {en: ramrod, de: der Ladestock}
+  german_meaning: {en: stamp, uk: штемпель}
+  status: confirmed
+  route: {via: [Russian, Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/шомпол"
+      says: "запозичене з німецької мови, мабуть, за посередництвом російської та польської"
+  note: "The ramrod is an old meaning of the German word."
+
+- uk: рота
+  de: die Rotte
+  meaning: {en: company (of soldiers), de: die Kompanie}
+  german_meaning: {en: "gang, pack", uk: зграя}
+  status: confirmed
+  route: {via: [Polish], root: French}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/рота"
+      says: "через посередництво німецької та старофранцузької мов"
+
+- uk: жолд
+  de: der Sold
+  meaning: {en: "soldiers' pay"}
+  standard: платня
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/жолд"
+      says: "походить від свн. solt … «плата за службу»"
+  note: "Old word."
+
+- uk: флот
+  de: die Flotte
+  meaning: {en: fleet}
+  status: confirmed
+  route: {via: [Russian, Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/флот"
+      says: "запозичене через посередництво російської та польської мов з німецької та голландської"
+
+- uk: капсуль
+  de: die Kapsel
+  meaning: {en: percussion cap, de: das Zündhütchen}
+  german_meaning: {en: capsule, uk: капсула}
+  status: confirmed
+  route: {via: [Russian, Polish], root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/капсуль"
+      says: "за посередництвом російської, польської і німецької мов … запозичено з латинської"
+
+- uk: бомба
+  de: die Bombe
+  meaning: {en: bomb}
+  status: unreliable
+  reason: sources-disagree
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/бомба"
+      says: "запозичення з німецької або французької мови"
+
+- uk: лазарет
+  de: das Lazarett
+  meaning: {en: military hospital}
+  status: unreliable
+  reason: sources-disagree
+  route: {root: Italian}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/лазарет"
+      says: "через посередництво російської або польської, а також верхньонімецької або французької мов … запозичено з італійської"
+
+- uk: картеч
+  de: die Kartätsche
+  meaning: {en: case shot}
+  status: confirmed
+  route: {via: [Russian]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/картеч"
+      says: "через російське посередництво запозичено з німецької мови"
+
+- uk: аркебуз
+  de: die Arkebuse
+  meaning: {en: arquebus}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/аркебуз"
+      says: "запозичено з німецької мови, очевидно, через посередництво польської"
+
+- uk: інтендант
+  de: der Intendant
+  meaning: {en: quartermaster, de: der Quartiermeister}
+  german_meaning: {en: director of a theatre, uk: директор театру}
+  status: confirmed
+  route: {root: French}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/інтендант"
+      says: "запозичення з німецької мови"
+
+- uk: рапіра
+  de: das Rapier
+  meaning: {en: "rapier, foil", de: das Rapier; das Florett}
+  status: confirmed
+  route: {root: French}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/рапіра"
+      says: "через німецьке посередництво … запозичено з французької"
+
+- uk: ракета
+  de: die Rakete
+  meaning: {en: rocket}
+  status: unreliable
+  reason: sources-disagree
+  route: {root: Italian}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/ракета"
+      says: "запозичення з німецької або голландської мови"
+
+- uk: команда
+  de: das Kommando
+  meaning: {en: command; team, de: der Befehl; die Mannschaft}
+  german_meaning: {en: command; special unit, uk: команда; спецпідрозділ}
+  status: unreliable
+  reason: sources-disagree
+  route: {via: [Russian], root: Italian}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/команда"
+      says: "через російську і, далі, через німецьку чи французьку мови"
+
+- uk: комендант
+  de: der Kommandant
+  meaning: {en: commandant}
+  status: unreliable
+  reason: sources-disagree
+  route: {via: [Russian], root: French}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/комендант"
+      says: "через російське посередництво запозичено з французької або німецької мови"
