@@ -11,6 +11,9 @@
 - uk: шукати
   de: suchen
   meaning: {en: to look for}
+  examples:
+    - uk: Я *шукаю* свої ключі.
+      de: Ich *suche* meine Schlüssel.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -45,6 +48,9 @@
 - uk: дякувати
   de: danken
   meaning: {en: to thank}
+  examples:
+    - uk: "*Дякую* вам за допомогу."
+      de: Ich *danke* Ihnen für die Hilfe.
   status: confirmed
   route: {via: [Polish, Slovak]}
   sources:
@@ -453,6 +459,11 @@
   de: schonen
   meaning: {en: "to respect, to honour", de: "achten, ehren"}
   german_meaning: {en: "to spare, to treat gently", uk: "берегти, щадити"}
+  examples:
+    - uk: Ми *шануємо* своїх учителів.
+      de: Wir achten unsere Lehrer.
+    - de: Nach der Operation muss er sein Knie *schonen*.
+      uk: Після операції він мусить берегти коліно.
   status: confirmed
   sources:
     - id: esum

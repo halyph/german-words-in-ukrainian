@@ -1,8 +1,10 @@
 // The download with all words. It opens in Excel, Numbers and Google Sheets.
-const HEAD = ["Topic", "Ukrainian word", "Standard Ukrainian", "Ukrainian word in English", "Ukrainian word in German", "German word", "German word in English", "German word in Ukrainian", "Meanings differ", "Reliability", "Reason", "Came through", "Oldest known origin", "Note", "Sources", "Dictionary entry"];
+const HEAD = ["Topic", "Ukrainian word", "Standard Ukrainian", "Ukrainian word in English", "Ukrainian word in German", "German word", "German word in English", "German word in Ukrainian", "Meanings differ", "Reliability", "Reason", "Came through", "Oldest known origin", "Note", "Sources", "Dictionary entry", "Examples in Ukrainian", "Examples in German"];
 
 const cell = (value) => (/[",\r\n]/.test(value) ? `"${value.replaceAll('"', '""')}"` : value);
 const noteText = (note = "") => (typeof note === "string" ? note : note.en ?? Object.values(note)[0]);
+
+const examples = (word, language) => (word.examples ?? []).map((example) => example[language].replaceAll("*", "")).join(" / ");
 
 export function csv({ topics, sources, words }) {
   const rows = words.map((word) => [
@@ -22,6 +24,8 @@ export function csv({ topics, sources, words }) {
     noteText(word.note),
     word.sources.map(({ id }) => sources[id].short).join("; "),
     word.sources.find(({ url }) => url)?.url ?? "",
+    examples(word, "uk"),
+    examples(word, "de"),
   ]);
   return `\ufeff${[HEAD, ...rows].map((row) => row.map(cell).join(",")).join("\r\n")}\r\n`;
 }

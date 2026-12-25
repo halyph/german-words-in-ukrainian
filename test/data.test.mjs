@@ -38,6 +38,28 @@ for (const [name, from, to, expected] of [
 ]) test(`finds ${name}`, () => assert.match(mistakes(GOOD.replace(from, to)).join("\n"), expected));
 test("finds a word that is there twice", () => assert.match(mistakes(GOOD + GOOD)[0], /already in words\/home.yaml, line 1/));
 
+const WITH = (...examples) => GOOD.replace("  status:", `  examples:\n${examples.map(([uk, de]) => `    - uk: "${uk}"\n      de: "${de}"\n`).join("")}  status:`);
+const CAT = ["Кіт спить на *даху*.", "Die Katze schläft auf dem *Dach*."];
+test("a correct example passes, also without the German word", () => {
+  assert.deepEqual(mistakes(WITH(CAT)), []);
+  assert.deepEqual(mistakes(WITH(["*Дахи* старі.", "Die *Dächer* sind alt."])), []);
+  assert.deepEqual(mistakes(WITH([CAT[0], "Die Katze schläft oben."])), []);
+});
+for (const [name, text, expected] of [
+  ["without German", GOOD.replace("  status:", "  examples:\n    - uk: На *даху*.\n  status:"), /needs both "uk" and "de"/],
+  ["that is not in a list", GOOD.replace("  status:", "  examples: На *даху*.\n  status:"), /must be a list/],
+  ["without a marked word", WITH(["Кіт спить.", "Die Katze schläft."]), /has no word between stars/],
+  ["with one star", WITH(["Кіт на *даху.", CAT[1]]), /between two stars/],
+  ["with another word marked", WITH(["*Кіт* на даху.", CAT[1]]), /"Кіт" does not look like a form of "дах"/],
+  ["with a stress mark", WITH(["Кіт на *даху\u0301*.", CAT[1]]), /without stress marks/],
+  ["that is there twice", WITH(CAT, CAT), /already an example of дах/],
+  ["only for one of two meanings", WITH([CAT[0], "Die Katze schläft oben."]).replace("{en: roof}", "{en: roof, de: Haus}\n  german_meaning: {en: top, uk: верх}"), /no example shows the German word/],
+]) test(`finds an example ${name}`, () => assert.match(mistakes(text).join("\n"), expected));
+
+test("the CSV file shows examples without stars", () => {
+  const { words } = wordsFrom(WITH(CAT), "home");
+  assert.match(csv({ topics, sources, words }), /,Кіт спить на даху\.,Die Katze schläft auf dem Dach\.\r\n$/);
+});
 test("the CSV file has one line per word and keeps commas", () => {
   const { words } = wordsFrom(GOOD.replace("{en: roof}", '{en: "roof, top"}'), "home");
   const lines = csv({ topics, sources, words }).trim().split("\r\n");

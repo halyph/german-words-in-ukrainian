@@ -1,6 +1,9 @@
 - uk: дах
   de: das Dach
   meaning: {en: roof}
+  examples:
+    - uk: Кіт спить на *даху*.
+      de: Die Katze schläft auf dem *Dach*.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -18,6 +21,11 @@
   de: der Gang
   meaning: {en: porch, de: "die Vortreppe, die Veranda"}
   german_meaning: {en: "corridor, walk", uk: "коридор, хід"}
+  examples:
+    - uk: Увечері ми сидимо на *ґанку*.
+      de: Abends sitzen wir auf der Veranda.
+    - de: Das Bad ist am Ende des *Gangs*.
+      uk: Ванна кімната в кінці коридору.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -43,6 +51,11 @@
   de: die Brücke
   meaning: {en: paving stones, de: das Pflaster}
   german_meaning: {en: bridge, uk: міст}
+  examples:
+    - uk: Після дощу *брук* слизький.
+      de: Nach dem Regen ist das Pflaster rutschig.
+    - de: Die *Brücke* führt über den Fluss.
+      uk: Міст веде через річку.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -56,6 +69,11 @@
   de: das Loch
   meaning: {en: cellar, de: der Keller}
   german_meaning: {en: hole, uk: "діра, отвір"}
+  examples:
+    - uk: Картопля лежить у *льоху*.
+      de: Die Kartoffeln liegen im Keller.
+    - de: In meiner Socke ist ein *Loch*.
+      uk: У моїй шкарпетці діра.
   status: confirmed
   sources:
     - id: esum
@@ -356,6 +374,9 @@
 - uk: ґудзик
   de: der Gussknopf
   meaning: {en: button}
+  examples:
+    - uk: На сорочці бракує *ґудзика*.
+      de: Am Hemd fehlt ein Knopf.
   status: unreliable
   reason: other-origin
   sources:

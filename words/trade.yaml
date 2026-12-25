@@ -351,6 +351,9 @@
 - uk: пакувати
   de: packen
   meaning: {en: to pack}
+  examples:
+    - uk: Вона *пакує* валізу.
+      de: Sie *packt* den Koffer.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -382,6 +385,9 @@
 - uk: ризик
   de: das Risiko
   meaning: {en: risk}
+  examples:
+    - uk: Це великий *ризик*.
+      de: Das ist ein großes *Risiko*.
   status: confirmed
   route: {via: [Polish, Russian], root: Greek}
   sources:

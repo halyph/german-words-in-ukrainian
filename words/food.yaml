@@ -115,6 +115,11 @@
   de: das Butterbrot
   meaning: {en: open sandwich, de: das belegte Brot}
   german_meaning: {en: only bread and butter, uk: хліб з маслом}
+  examples:
+    - uk: На сніданок я їм *бутерброд* із сиром.
+      de: Zum Frühstück esse ich ein Käsebrot.
+    - de: Das Kind isst ein *Butterbrot* ohne Wurst.
+      uk: Дитина їсть хліб з маслом без ковбаси.
   status: confirmed
   route: {via: [Russian], root: Latin}
   sources:
@@ -279,6 +284,11 @@
   de: der Brauer
   meaning: {en: brewery, de: die Brauerei}
   german_meaning: {en: brewer, uk: пивовар}
+  examples:
+    - uk: У місті відкрили новий *бровар*.
+      de: In der Stadt wurde eine neue Brauerei eröffnet.
+    - de: Der *Brauer* probiert das neue Bier.
+      uk: Пивовар куштує нове пиво.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -444,6 +454,11 @@
   de: der Zucker
   meaning: {en: sweet, de: das Bonbon}
   german_meaning: {en: sugar, uk: цукор}
+  examples:
+    - uk: Бабуся дала дітям *цукерки*.
+      de: Oma hat den Kindern Bonbons gegeben.
+    - de: Ich trinke Kaffee ohne *Zucker*.
+      uk: Я п'ю каву без цукру.
   status: confirmed
   route: {via: [Polish], root: Italian}
   sources:

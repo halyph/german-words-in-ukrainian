@@ -108,6 +108,11 @@
   de: fein
   meaning: {en: "nice, lovely (western)", de: "schön, nett"}
   german_meaning: {en: "fine, delicate", uk: "тонкий, вишуканий"}
+  examples:
+    - uk: Сьогодні *файна* погода.
+      de: Heute ist schönes Wetter.
+    - de: Sie hat sehr *feines* Haar.
+      uk: У неї дуже тонке волосся.
   status: confirmed
   sources:
     - id: esum
