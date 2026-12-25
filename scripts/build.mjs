@@ -29,6 +29,11 @@ for (const [font, weights] of Object.entries(FONTS)) {
 writeFileSync("dist/data.json", JSON.stringify({ repository, topics, sources, words }));
 writeFileSync("dist/german-words-in-ukrainian.csv", csv(data));
 
+// Only the published site counts visitors. "spa: false" counts a visit once, not every opened word.
+const token = process.env.CLOUDFLARE_ANALYTICS_TOKEN;
+const counter = token ? `<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='${JSON.stringify({ token, spa: false })}'></script>` : "";
+writeFileSync("dist/index.html", readFileSync("dist/index.html", "utf8").replace("<!-- visitor counter -->\n", counter && `${counter}\n`));
+
 const files = readdirSync("dist").filter((file) => /\.(html|js|css|json|svg)$/.test(file)).sort();
 const version = files.reduce((hash, file) => hash.update(readFileSync(`dist/${file}`)), createHash("sha256")).digest("hex").slice(0, 10);
 for (const file of files.filter((name) => /\.(html|js)$/.test(name))) writeFileSync(`dist/${file}`, withVersion(readFileSync(`dist/${file}`, "utf8"), version));

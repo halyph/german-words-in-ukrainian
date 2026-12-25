@@ -53,6 +53,7 @@ npm test
 - `site/` is the page: plain JavaScript and CSS, no framework. It loads all words once and searches in the browser.
 - `site/texts.js` holds every text of the page in three languages.
 - `site/style.css` holds both looks, the town sign and the departure board.
+- Cloudflare Web Analytics counts visits on the published site only, without cookies. Its token is in `.github/workflows/site.yml`.
 - `.github/workflows/site.yml` checks every change and publishes `main` to GitHub Pages.
 
 ## License

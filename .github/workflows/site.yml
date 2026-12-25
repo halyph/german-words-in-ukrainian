@@ -16,6 +16,9 @@ jobs:
         with: { node-version: 24, cache: npm }
       - run: npm ci
       - run: npm run build
+        env:
+          # Not a secret: every visitor's browser gets it.
+          CLOUDFLARE_ANALYTICS_TOKEN: d4e58ee480d34f359c7997441b489aca
       - run: npm test
       - uses: actions/upload-pages-artifact@v5
         if: github.ref == 'refs/heads/main'

@@ -16,7 +16,9 @@ const saved = (name) => { try { return localStorage.getItem(name); } catch { ret
 const save = (name, value) => { try { localStorage.setItem(name, value); } catch { /* not remembered */ } };
 let language = oneOf(parameters.get("lang"), LANGUAGES) ?? oneOf(saved("language"), LANGUAGES) ?? navigator.languages?.map((tag) => tag.slice(0, 2)).find((tag) => LANGUAGES.includes(tag)) ?? "en";
 let look = oneOf(saved("look"), Object.keys(LOOKS)) ?? "sign";
+// The search stays in this tab and out of the address, because the visitor counter sees the address.
 let query = parameters.get("q") ?? "";
+try { query ||= sessionStorage.getItem("search") ?? ""; } catch { /* not remembered */ }
 let topic = parameters.get("topic") ?? "";
 let show = oneOf(parameters.get("show"), SHOW) ?? "all";
 let limit = PAGE;
@@ -174,10 +176,11 @@ function draw() {
   drawPlace();
 }
 
-/** Keeps the search in the address, so that it can be shared and survives a reload. */
+/** Keeps the choices in the address, so that they can be shared and survive a reload. */
 function remember() {
-  const now = new URLSearchParams(Object.entries({ lang: language, q: query, topic, show: show === "all" ? "" : show }).filter(([, value]) => value));
+  const now = new URLSearchParams(Object.entries({ lang: language, topic, show: show === "all" ? "" : show }).filter(([, value]) => value));
   history.replaceState(history.state, "", `?${now}${location.hash}`);
+  try { sessionStorage.setItem("search", query); } catch { /* not remembered */ }
 }
 
 function search() {
@@ -232,6 +235,7 @@ $("word").addEventListener("click", (event) => { if (event.target === $("word"))
 addEventListener("hashchange", drawPlace);
 
 $("search").value = query;
+if (parameters.has("q")) remember();
 draw();
 try {
   const response = await fetch("data.json");
