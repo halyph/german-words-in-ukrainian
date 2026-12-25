@@ -131,9 +131,11 @@ function details(word) {
       row(t().reliability, word.status === "confirmed" ? t().confirmedOne : [unsure(), ` ${t().reasons[word.reason]}`]),
       route && row(t().origin, route),
       row(t().topic, data.topics.find(({ id }) => id === word.topic)[language]),
-      note && row(t().note, note),
-      row(t().sourcesOf, h("ul", { class: "cited" }, word.sources.map(({ id, url, says }) =>
-        h("li", {}, outside(url ?? data.sources[id].url, data.sources[id].short), !data.sources[id].reliable && h("span", { class: "quiet" }, ` (${t().weak.toLowerCase()})`), says && h("q", { lang: "uk" }, says)))))),
+      note && row(t().note, note)),
+    h("details", { class: "fold" },
+      h("summary", {}, t().sources, h("span", { class: "number" }, word.sources.length)),
+      h("ul", { class: "cited" }, word.sources.map(({ id, url, says }) =>
+        h("li", {}, outside(url ?? data.sources[id].url, data.sources[id].short), !data.sources[id].reliable && h("span", { class: "quiet" }, ` (${t().weak.toLowerCase()})`), says && h("q", { lang: "uk" }, says))))),
     h("p", {}, outside(`https://github.com/${data.repository}/blob/main/words/${word.topic}.yaml?plain=1#L${word.line}`, t().edit)),
   ].flat();
 }
