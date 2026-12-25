@@ -158,7 +158,10 @@ q { display: block; font-style: italic; margin-bottom: 4px; }
 .fold summary::-webkit-details-marker { display: none; }
 .fold summary::after { content: ""; width: 8px; height: 8px; margin: -5px 5px 0 auto; border: solid var(--ink); border-width: 0 2.5px 2.5px 0; transform: rotate(45deg); }
 .fold[open] summary::after { margin-top: 5px; transform: rotate(225deg); }
-.fold .cited { padding-bottom: 8px; }
+/* The window grows upwards when the list opens, so the second click of a double click would land on a link. */
+.fold[open] .cited { padding-bottom: 8px; animation: settle .5s; }
+@keyframes settle { from, to { pointer-events: none; } }
+.fold .cited a { padding: 6px 0; }
 .number { min-width: 24px; padding: 1px 7px; border-radius: 12px; background: var(--unsure); color: var(--ink); text-align: center; }
 
 /* Sources */
