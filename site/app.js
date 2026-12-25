@@ -240,6 +240,7 @@ try {
   for (const word of data.words) word.text = searchText(word);
   if (!data.topics.some(({ id }) => id === topic)) topic = "";
   $("github").href = `https://github.com/${data.repository}/tree/main/words`;
+  $("license").href = `https://github.com/${data.repository}/blob/main/LICENSE`;
   draw();
   anotherWord(false);
 } catch (error) {
