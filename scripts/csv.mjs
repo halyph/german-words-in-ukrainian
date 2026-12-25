@@ -1,7 +1,9 @@
 // The download with all words. It opens in Excel, Numbers and Google Sheets.
 const HEAD = ["Topic", "Ukrainian word", "Standard Ukrainian", "Ukrainian word in English", "Ukrainian word in German", "German word", "German word in English", "German word in Ukrainian", "Meanings differ", "Reliability", "Reason", "Came through", "Oldest known origin", "Note", "Sources", "Dictionary entry", "Examples in Ukrainian", "Examples in German"];
 
-const cell = (value) => (/[",\r\n]/.test(value) ? `"${value.replaceAll('"', '""')}"` : value);
+// A cell that starts with = + - or @ is a formula for Excel, so it gets an apostrophe, which Excel does not show.
+const text = (value) => (/^[=+\-@\t\r]/.test(value) ? `'${value}` : value);
+const cell = (value) => (/[",\r\n]/.test(text(value)) ? `"${text(value).replaceAll('"', '""')}"` : text(value));
 const noteText = (note = "") => (typeof note === "string" ? note : note.en ?? Object.values(note)[0]);
 
 const examples = (word, language) => (word.examples ?? []).map((example) => example[language].replaceAll("*", "")).join(" / ");

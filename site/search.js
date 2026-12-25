@@ -4,11 +4,13 @@
 export const plain = (text) =>
   text.toLowerCase().replace(/ґ/g, "г").replace(/ß/g, "ss").replace(/[’ʼ`]/g, "'").replace(/й/g, "\u0001").replace(/ї/g, "\u0002")
     .normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/\u0001/g, "й").replace(/\u0002/g, "ї").trim();
+/** "крейцер, ґрейцар" is two forms of one word, and "стосувати(ся)" is стосувати and стосуватися. */
+export const forms = (text) => [...new Set(text.split(",").flatMap((form) => [form.replace(/\(.*?\)/g, ""), form.replace(/[()]/g, "")]).map((form) => form.trim()).filter(Boolean))];
 const umlauts = (text) => text.toLowerCase().replace(/ä/g, "ae").replace(/ö/g, "oe").replace(/ü/g, "ue");
 
 /** Everything a word can be found by: both words and all their translations. */
 export function searchText({ uk, de, standard = "", meaning, german_meaning = {} }) {
-  const all = [uk, standard, de, ...Object.values(meaning), ...Object.values(german_meaning)].join(" | ");
+  const all = [forms(uk).join(", "), standard, de, ...Object.values(meaning), ...Object.values(german_meaning)].join(" | ");
   return `${plain(all)} | ${plain(umlauts(all))}`;
 }
 

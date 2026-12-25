@@ -2,14 +2,13 @@
 import { createHash } from "node:crypto";
 import { cpSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from "node:fs";
 import { csv } from "./csv.mjs";
-import { check, load } from "./data.mjs";
+import { check, load, printed } from "./data.mjs";
 import { withVersion } from "./version.mjs";
 
 const data = load();
 const problems = check(data);
 if (problems.length) {
-  // On GitHub, "::error" shows the mistake next to its line.
-  for (const { file, line, text } of problems) console.error(process.env.GITHUB_ACTIONS ? `::error file=${file},line=${line}::${text}` : `${file}, line ${line}: ${text}`);
+  for (const line of printed(problems)) console.error(line);
   console.error(`${problems.length} to fix`);
   process.exit(1);
 }

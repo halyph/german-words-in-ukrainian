@@ -13,3 +13,6 @@ test("й and и stay different letters", () => assert.notEqual(plain("й"), plai
 test("a word is not found by its example sentence", () => assert.ok(!find("кіт спить").includes("дах")));
 test("signs in the search are not a pattern", () => assert.deepEqual(find("(.*"), []));
 test("no search shows every word", () => assert.equal(find("").length, words.length));
+test("a word with an ending in brackets is found with and without it", () => {
+  for (const query of ["стосувати", "стосуватися"]) assert.equal(score(searchText({ uk: "стосувати(ся)", de: "stoßen", meaning: { en: "to concern" } }), plain(query)), 4);
+});

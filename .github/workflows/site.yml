@@ -12,9 +12,17 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
+        # The whole history, to compare the words with the version before.
+        with: { fetch-depth: 0 }
       - uses: actions/setup-node@v7
         with: { node-version: 24, cache: npm }
       - run: npm ci
+      - run: npm run check
+      # The summary of the run lists every added, removed and changed word.
+      # Losing many words at once is an accident: raise the number here, in the same change, if it is meant.
+      - run: npm run changes -- "$BEFORE" --max-removed 20
+        env:
+          BEFORE: ${{ github.event.pull_request.base.sha || github.event.before }}
       - run: npm run build
         env:
           # Not a secret: every visitor's browser gets it.
