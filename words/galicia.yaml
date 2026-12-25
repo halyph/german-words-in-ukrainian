@@ -891,8 +891,8 @@
   meaning: {en: "to congratulate, to give good wishes"}
   standard: "вітати, бажати"
   examples:
-    - uk: "*Віншую* тебе з днем народження!"
-      de: Ich *wünsche* dir alles Gute zum Geburtstag!
+    - uk: "*Вінчуємо* вам на Різдво щастя й здоров'я!"
+      de: Wir *wünschen* euch zu Weihnachten Glück und Gesundheit!
   status: confirmed
   route: {via: [Polish]}
   sources:
