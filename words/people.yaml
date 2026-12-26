@@ -2,6 +2,11 @@
   de: der Kerl
   meaning: {en: dwarf, de: der Zwerg}
   german_meaning: {en: guy, uk: "хлопець, тип"}
+  examples:
+    - uk: У казці *карлик* охороняє скарб.
+      de: Im Märchen bewacht ein Zwerg den Schatz.
+    - de: Dein Bruder ist ein netter *Kerl*.
+      uk: Твій брат — славний хлопець.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -24,6 +29,9 @@
 - uk: грубіян
   de: der Grobian
   meaning: {en: rude person}
+  examples:
+    - uk: Цей *грубіян* навіть не вибачився.
+      de: Dieser *Grobian* hat sich nicht einmal entschuldigt.
   status: confirmed
   route: {via: [Polish, Czech]}
   sources:
@@ -36,6 +44,11 @@
   de: der Schacherer
   meaning: {en: swindler, de: der Betrüger}
   german_meaning: {en: haggler, uk: гендляр}
+  examples:
+    - uk: Не вір йому, він *шахрай*.
+      de: Glaub ihm nicht, er ist ein Betrüger.
+    - de: Der *Schacherer* streitet um jeden Cent.
+      uk: Гендляр торгується за кожен цент.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -47,6 +60,9 @@
 - uk: камердинер
   de: der Kammerdiener
   meaning: {en: valet}
+  examples:
+    - uk: "*Камердинер* допоміг королю одягнутися."
+      de: Der *Kammerdiener* half dem König beim Anziehen.
   status: confirmed
   sources:
     - id: lutsenko-2024
@@ -55,6 +71,11 @@
   de: der Schweizer
   meaning: {en: doorman, de: der Portier}
   german_meaning: {en: Swiss, uk: швейцарець}
+  examples:
+    - uk: "*Швейцар* відчинив нам двері готелю."
+      de: Der Portier öffnete uns die Tür des Hotels.
+    - de: Mein Nachbar ist *Schweizer*.
+      uk: Мій сусід — швейцарець.
   status: confirmed
   sources:
     - id: esum
@@ -99,6 +120,9 @@
 - uk: штрейкбрехер
   de: der Streikbrecher
   meaning: {en: strike-breaker}
+  examples:
+    - uk: Робітники сварилися зі *штрейкбрехерами*.
+      de: Die Arbeiter stritten mit den *Streikbrechern*.
   status: confirmed
   sources:
     - id: esum
@@ -109,6 +133,9 @@
 - uk: філістер
   de: der Philister
   meaning: {en: philistine}
+  examples:
+    - uk: Для *філістера* мистецтво — марна трата часу.
+      de: Für den *Philister* ist Kunst Zeitverschwendung.
   status: confirmed
   route: {root: Greek}
   sources:
@@ -120,6 +147,9 @@
 - uk: ювелір
   de: der Juwelier
   meaning: {en: jeweller}
+  examples:
+    - uk: "*Ювелір* полагодив мою каблучку."
+      de: Der *Juwelier* hat meinen Ring repariert.
   status: confirmed
   sources:
     - id: esum
@@ -131,6 +161,11 @@
   de: die Bruderschaft
   meaning: {en: drinking to friendship, de: die Brüderschaft trinken}
   german_meaning: {en: brotherhood, uk: братство}
+  examples:
+    - uk: Вони випили на *брудершафт*.
+      de: Sie haben Brüderschaft getrunken.
+    - de: Die *Bruderschaft* hilft den Armen.
+      uk: Братство допомагає бідним.
   status: confirmed
   sources:
     - id: esum
@@ -161,6 +196,11 @@
   de: die Gestalt
   meaning: {en: "kind, manner", de: "die Art, die Weise"}
   german_meaning: {en: "shape, figure", uk: "постать, форма"}
+  examples:
+    - uk: Це щось на *кшталт* музею.
+      de: Das ist eine Art Museum.
+    - de: Im Nebel stand eine dunkle *Gestalt*.
+      uk: У тумані стояла темна постать.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -174,6 +214,9 @@
 - uk: траур
   de: die Trauer
   meaning: {en: mourning}
+  examples:
+    - uk: Уся країна в *траурі*.
+      de: Das ganze Land ist in *Trauer*.
   status: confirmed
   sources:
     - id: esum
@@ -185,6 +228,11 @@
   de: die Truhe
   meaning: {en: coffin, de: der Sarg}
   german_meaning: {en: chest, uk: скриня}
+  examples:
+    - uk: "*Труну* опустили в могилу."
+      de: Der Sarg wurde ins Grab gesenkt.
+    - de: In der *Truhe* liegen alte Kleider.
+      uk: У скрині лежить старий одяг.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -196,6 +244,9 @@
 - uk: шкода
   de: der Schaden
   meaning: {en: "harm; pity"}
+  examples:
+    - uk: Буря завдала великої *шкоди*.
+      de: Der Sturm hat großen *Schaden* angerichtet.
   status: confirmed
   sources:
     - id: esum
@@ -218,6 +269,11 @@
   de: der Bastard
   meaning: {en: illegitimate child, de: das uneheliche Kind}
   german_meaning: {en: "mixed breed, bastard", uk: "метис, покруч"}
+  examples:
+    - uk: У селі його дражнили *байстрюком*.
+      de: Im Dorf verspottete man ihn als uneheliches Kind.
+    - de: Unser Hund ist ein *Bastard*.
+      uk: Наш собака — метис.
   status: confirmed
   route: {via: [Polish], root: Latin}
   sources:
@@ -240,6 +296,9 @@
 - uk: геній
   de: das Genie
   meaning: {en: genius}
+  examples:
+    - uk: Усі вважали його *генієм*.
+      de: Alle hielten ihn für ein *Genie*.
   status: confirmed
   route: {root: Latin}
   sources:
@@ -251,6 +310,9 @@
 - uk: інженер
   de: der Ingenieur
   meaning: {en: engineer}
+  examples:
+    - uk: "*Інженер* будує міст."
+      de: Der *Ingenieur* baut eine Brücke.
   status: confirmed
   route: {root: Latin}
   sources:
@@ -262,6 +324,9 @@
 - uk: меценат
   de: der Mäzen
   meaning: {en: patron of the arts}
+  examples:
+    - uk: "*Меценат* подарував музею картину."
+      de: Der *Mäzen* schenkte dem Museum ein Gemälde.
   status: confirmed
   route: {root: Latin}
   sources:
@@ -273,6 +338,9 @@
 - uk: опонент
   de: der Opponent
   meaning: {en: opponent}
+  examples:
+    - uk: Мій *опонент* мав кращі аргументи.
+      de: Mein *Opponent* hatte bessere Argumente.
   status: confirmed
   sources:
     - id: esum
@@ -283,6 +351,9 @@
 - uk: стратег
   de: der Stratege
   meaning: {en: strategist}
+  examples:
+    - uk: Добрий *стратег* думає наперед.
+      de: Ein guter *Stratege* denkt voraus.
   status: confirmed
   sources:
     - id: esum
@@ -293,6 +364,9 @@
 - uk: шпіон
   de: der Spion
   meaning: {en: spy}
+  examples:
+    - uk: "*Шпіон* фотографував секретні папери."
+      de: Der *Spion* fotografierte geheime Papiere.
   status: confirmed
   route: {root: French}
   sources:
@@ -305,6 +379,11 @@
   de: falsch
   meaning: {en: falseness, de: die Falschheit}
   german_meaning: {en: "false, wrong", uk: "неправильний, фальшивий"}
+  examples:
+    - uk: У його голосі чути *фальш*.
+      de: In seiner Stimme hört man Falschheit.
+    - de: Diese Antwort ist *falsch*.
+      uk: Ця відповідь неправильна.
   status: confirmed
   route: {root: Latin}
   sources:
@@ -316,6 +395,9 @@
 - uk: паніка
   de: die Panik
   meaning: {en: panic}
+  examples:
+    - uk: Під час пожежі почалася *паніка*.
+      de: Bei dem Brand brach *Panik* aus.
   status: confirmed
   route: {root: Greek}
   sources:
@@ -327,6 +409,9 @@
 - uk: шельма
   de: der Schelm
   meaning: {en: rogue}
+  examples:
+    - uk: Ця *шельма* знову мене обдурила.
+      de: Dieser *Schelm* hat mich wieder hereingelegt.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -338,6 +423,9 @@
   de: der Kamerad
   meaning: {en: comrade}
   standard: товариш
+  examples:
+    - uk: Він зустрів старого *камрата* з війська.
+      de: Er traf einen alten *Kameraden* aus der Armee.
   status: confirmed
   route: {root: French}
   sources:
@@ -349,6 +437,9 @@
 - uk: шваб
   de: der Schwabe
   meaning: {en: Swabian; German settler}
+  examples:
+    - uk: Це село заснували *шваби*.
+      de: Dieses Dorf wurde von *Schwaben* gegründet.
   status: confirmed
   sources:
     - id: esum
