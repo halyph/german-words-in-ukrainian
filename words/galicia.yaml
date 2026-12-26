@@ -500,6 +500,9 @@
   de: der Backfisch
   meaning: {en: teenage girl}
   standard: дівчина-підліток
+  examples:
+    - uk: На фото бабця ще молодий *бакфіш*.
+      de: Auf dem Foto ist Oma noch ein junger *Backfisch*.
   status: confirmed
   sources:
     - id: lviv-dictionary
@@ -513,6 +516,9 @@
   de: der Feierabend
   meaning: {en: end of the working day}
   standard: кінець робочого дня
+  examples:
+    - uk: П'ята година, хлопці, *файрант*!
+      de: Fünf Uhr, Jungs, *Feierabend*!
   status: confirmed
   sources:
     - id: antoniuk-chernysh-2026
@@ -522,6 +528,9 @@
   de: der Urlaub
   meaning: {en: "leave, holiday"}
   standard: відпустка
+  examples:
+    - uk: Улітку ми беремо *урльоп* і їдемо в Карпати.
+      de: Im Sommer nehmen wir *Urlaub* und fahren in die Karpaten.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -536,6 +545,9 @@
   de: die Stimmung
   meaning: {en: mood}
   standard: настрій
+  examples:
+    - uk: На забаві був добрий *штімунг*.
+      de: Auf dem Fest war die *Stimmung* gut.
   status: confirmed
   sources:
     - id: antoniuk-chernysh-2026
@@ -545,6 +557,9 @@
   de: die Freude
   meaning: {en: joy}
   standard: радість
+  examples:
+    - uk: Яка *фрайда*, що ви приїхали!
+      de: Was für eine *Freude*, dass ihr gekommen seid!
   status: confirmed
   sources:
     - id: antoniuk-chernysh-2026
@@ -554,6 +569,9 @@
   de: der Witz
   meaning: {en: joke}
   standard: жарт
+  examples:
+    - uk: Вуйко розповів добрий *віц*.
+      de: Der Onkel hat einen guten *Witz* erzählt.
   status: confirmed
   sources:
     - id: antoniuk-chernysh-2026
@@ -562,6 +580,9 @@
   de: das Pech
   meaning: {en: bad luck}
   standard: невдача
+  examples:
+    - uk: "Маю *пех*: утік останній трамвай."
+      de: "So ein *Pech*: Die letzte Straßenbahn ist weg."
   status: confirmed
   sources:
     - id: everest
@@ -571,6 +592,9 @@
   de: die Fahne
   meaning: {en: flag}
   standard: прапор
+  examples:
+    - uk: На ратуші висить *фана*.
+      de: Am Rathaus hängt eine *Fahne*.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -586,6 +610,9 @@
   de: die Wache
   meaning: {en: guard}
   standard: варта
+  examples:
+    - uk: Уночі на *вахі* стояли двоє.
+      de: In der Nacht standen zwei Mann *Wache*.
   status: confirmed
   sources:
     - id: antoniuk-chernysh-2026
@@ -609,6 +636,9 @@
   de: der Polizist
   meaning: {en: policeman}
   standard: поліцейський
+  examples:
+    - uk: "*Поліцай* зупинив машину."
+      de: Der *Polizist* hat das Auto angehalten.
   status: confirmed
   route: {root: Latin}
   sources:
@@ -621,6 +651,9 @@
   de: der Glanz
   meaning: {en: shine}
   standard: блиск
+  examples:
+    - uk: Він начистив мешти до *ґлянцу*.
+      de: Er hat die Schuhe auf *Glanz* poliert.
   status: confirmed
   sources:
     - id: antoniuk-chernysh-2026
@@ -631,6 +664,9 @@
   de: der Zoll
   meaning: {en: customs duty}
   standard: мито
+  examples:
+    - uk: На кордоні купець заплатив *цло*.
+      de: An der Grenze bezahlte der Händler den *Zoll*.
   status: confirmed
   sources:
     - id: klimchuk-2009
@@ -639,6 +675,9 @@
   de: das Pfand
   meaning: {en: "pledge, forfeit"}
   standard: застава
+  examples:
+    - uk: Хто програв, віддає *фант*.
+      de: Wer verliert, gibt ein *Pfand* ab.
   status: confirmed
   route: {via: [Polish], root: French}
   sources:
@@ -651,6 +690,9 @@
   de: der Kreuzer
   meaning: {en: kreutzer (coin)}
   standard: крейцер (монета)
+  examples:
+    - uk: Булка коштувала один *крейцер*.
+      de: Das Brötchen kostete einen *Kreuzer*.
   status: confirmed
   route: {root: Latin}
   sources:
@@ -665,6 +707,9 @@
   de: der Setzer
   meaning: {en: typesetter}
   standard: складач (у друкарні)
+  examples:
+    - uk: "*Зецер* складав газету вночі."
+      de: Der *Setzer* setzte die Zeitung in der Nacht.
   status: confirmed
   sources:
     - id: klimchuk-2009
@@ -673,6 +718,9 @@
   de: die Skizze
   meaning: {en: sketch}
   standard: ескіз
+  examples:
+    - uk: Художниця зробила швидкий *шкіц* олівцем.
+      de: Die Künstlerin machte schnell eine *Skizze* mit Bleistift.
   status: confirmed
   sources:
     - id: esum
@@ -684,6 +732,9 @@
   de: die Matura
   meaning: {en: school-leaving exam}
   standard: випускний іспит
+  examples:
+    - uk: Після *матури* вона поїхала до Львова.
+      de: Nach der *Matura* ging sie nach Lemberg.
   status: confirmed
   route: {via: [Polish], root: Latin}
   sources:
@@ -700,6 +751,9 @@
   de: der Radiergummi
   meaning: {en: eraser}
   standard: гумка
+  examples:
+    - uk: Дай мені *радирку*, я помилився.
+      de: Gib mir den *Radiergummi*, ich habe mich verschrieben.
   status: confirmed
   sources:
     - id: antoniuk-chernysh-2026
@@ -713,6 +767,9 @@
   de: lüften
   meaning: {en: to air (a room)}
   standard: провітрювати
+  examples:
+    - uk: Відчини вікно, треба *люфтувати* хату.
+      de: Mach das Fenster auf, wir müssen das Haus *lüften*.
   status: confirmed
   sources:
     - id: antoniuk-chernysh-2026
@@ -722,6 +779,9 @@
   de: putzen
   meaning: {en: "to clean, to polish"}
   standard: чистити
+  examples:
+    - uk: Перед святами ми *пуцуємо* вікна.
+      de: Vor den Feiertagen *putzen* wir die Fenster.
   status: confirmed
   sources:
     - id: esum
@@ -737,6 +797,9 @@
   de: melden
   meaning: {en: to report}
   standard: "повідомляти, доповідати"
+  examples:
+    - uk: Вартовий *мельдує*, що все спокійно.
+      de: Der Wachposten *meldet*, dass alles ruhig ist.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -753,6 +816,9 @@
   de: mangeln
   meaning: {en: to press laundry}
   standard: качати білизну
+  examples:
+    - uk: Бабця *маґлює* постіль.
+      de: Oma *mangelt* die Bettwäsche.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -765,6 +831,9 @@
   de: steifen
   meaning: {en: "to starch, to stiffen"}
   standard: крохмалити
+  examples:
+    - uk: Вона *штайфує* комірець до сорочки.
+      de: Sie *steift* den Hemdkragen.
   status: confirmed
   sources:
     - id: antoniuk-chernysh-2026
@@ -774,6 +843,9 @@
   de: sprechen
   meaning: {en: to speak (joking)}
   standard: розмовляти
+  examples:
+    - uk: Ти *шпрехаєш* німецькою?
+      de: "*Sprichst* du Deutsch?"
   status: confirmed
   sources:
     - id: antoniuk-chernysh-2026
@@ -784,6 +856,9 @@
   de: schreiben
   meaning: {en: to write (joking)}
   standard: писати
+  examples:
+    - uk: Він щось *шрайбує* у зошит.
+      de: Er *schreibt* etwas ins Heft.
   status: confirmed
   sources:
     - id: antoniuk-chernysh-2026
@@ -794,6 +869,11 @@
   meaning: {en: to stride, de: schreiten}
   standard: крокувати
   german_meaning: {en: to climb, uk: "підніматися, лізти"}
+  examples:
+    - uk: Він гордо *штайгує* через площу.
+      de: Er schreitet stolz über den Platz.
+    - de: Wir *steigen* auf den höchsten Berg.
+      uk: Ми піднімаємося на найвищу гору.
   status: confirmed
   sources:
     - id: antoniuk-chernysh-2026
@@ -803,6 +883,9 @@
   de: schwitzen
   meaning: {en: to sweat}
   standard: пітніти
+  examples:
+    - uk: У такій спеці всі *швіцують*.
+      de: Bei dieser Hitze *schwitzen* alle.
   status: confirmed
   sources:
     - id: antoniuk-chernysh-2026
@@ -811,6 +894,9 @@
   de: spannen
   meaning: {en: "to stretch, to tighten"}
   standard: натягувати
+  examples:
+    - uk: Він *шпанує* мотуз між деревами.
+      de: Er *spannt* ein Seil zwischen die Bäume.
   status: confirmed
   sources:
     - id: antoniuk-chernysh-2026
@@ -821,6 +907,9 @@
   de: sparen
   meaning: {en: to save (money)}
   standard: заощаджувати
+  examples:
+    - uk: Вони *шпарують* гроші на нову хату.
+      de: Sie *sparen* Geld für ein neues Haus.
   status: confirmed
   sources:
     - id: esum
