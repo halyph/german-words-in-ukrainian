@@ -545,6 +545,9 @@
 - uk: риф
   de: das Riff
   meaning: {en: reef}
+  examples:
+    - uk: Човен сів на *риф*.
+      de: Das Boot lief auf ein *Riff*.
   status: confirmed
   sources:
     - id: esum
@@ -555,6 +558,11 @@
   de: die Krone
   meaning: {en: crown of a tree, de: die Baumkrone}
   german_meaning: {en: crown, uk: "корона, крона"}
+  examples:
+    - uk: Птахи гніздяться у *кроні* дуба.
+      de: Die Vögel nisten in der Baumkrone der Eiche.
+    - de: Die Königin trägt eine goldene *Krone*.
+      uk: Королева носить золоту корону.
   status: confirmed
   route: {root: Latin}
   sources:
@@ -566,6 +574,9 @@
   de: der Orkan
   meaning: {en: hurricane}
   standard: ураган
+  examples:
+    - uk: "*Оркан* зірвав дахи з будинків."
+      de: Der *Orkan* hat die Dächer von den Häusern gerissen.
   status: confirmed
   route: {root: Dutch}
   sources:
@@ -578,6 +589,11 @@
   de: der Wallach
   meaning: {en: "gelding, wether", de: der Wallach; der Hammel}
   german_meaning: {en: gelding (only a horse), uk: кастрований кінь}
+  examples:
+    - uk: Пастух відділив *валахів* від овець.
+      de: Der Hirt trennte die Hammel von den Schafen.
+    - de: Mein Pferd ist ein ruhiger *Wallach*.
+      uk: Мій кінь кастрований і спокійний.
   status: confirmed
   sources:
     - id: esum
@@ -589,6 +605,11 @@
   de: die Barke
   meaning: {en: river barge, de: der Lastkahn}
   german_meaning: {en: small boat, uk: човен}
+  examples:
+    - uk: "*Барка* везе вугілля річкою."
+      de: Der Lastkahn bringt Kohle über den Fluss.
+    - de: Eine kleine *Barke* schaukelt auf dem See.
+      uk: На озері гойдається маленький човен.
   status: confirmed
   route: {root: Latin}
   sources:
@@ -599,6 +620,9 @@
 - uk: пікірувати
   de: pikieren
   meaning: {en: to prick out seedlings}
+  examples:
+    - uk: У квітні ми *пікіруємо* розсаду помідорів.
+      de: Im April *pikieren* wir die Tomatensetzlinge.
   status: confirmed
   route: {root: French}
   sources:
@@ -612,6 +636,11 @@
   de: der Bord
   meaning: {en: "clamp, heap (of beets or potatoes)", de: die Miete}
   german_meaning: {en: "edge; ship's side", uk: край; борт}
+  examples:
+    - uk: Буряки на зиму складають у *бурт*.
+      de: Rüben lagert man im Winter in einer Miete.
+    - de: Der Matrose stand am *Bord* des Schiffes.
+      uk: Матрос стояв біля борту корабля.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -624,6 +653,11 @@
   de: die Vegetation
   meaning: {en: "plant growth, growing season", de: das Pflanzenwachstum}
   german_meaning: {en: plants of an area, uk: рослинність}
+  examples:
+    - uk: Навесні починається *вегетація*.
+      de: Im Frühling beginnt das Pflanzenwachstum.
+    - de: Die *Vegetation* in der Wüste ist spärlich.
+      uk: Рослинність у пустелі вбога.
   status: confirmed
   route: {root: Latin}
   sources:
@@ -634,6 +668,9 @@
 - uk: вайда
   de: der Waid
   meaning: {en: woad (dye plant)}
+  examples:
+    - uk: Із *вайди* добували синю фарбу.
+      de: Aus *Waid* gewann man blaue Farbe.
   status: confirmed
   sources:
     - id: esum
@@ -644,6 +681,11 @@
   de: der Stamm
   meaning: {en: lower trunk of a tree, de: der untere Baumstamm}
   german_meaning: {en: trunk; tribe, uk: "стовбур; плем'я"}
+  examples:
+    - uk: Садівник білить *штамби* яблунь.
+      de: Der Gärtner streicht die unteren Baumstämme der Apfelbäume weiß.
+    - de: Der *Stamm* der alten Eiche ist hohl.
+      uk: Стовбур старого дуба порожній усередині.
   status: confirmed
   route: {via: [Russian]}
   sources:
@@ -655,6 +697,9 @@
   de: der Truthahn
   meaning: {en: turkey cock}
   standard: індик
+  examples:
+    - uk: "*Трухан* розпустив хвіст."
+      de: Der *Truthahn* schlug ein Rad.
   status: confirmed
   sources:
     - id: esum
@@ -665,6 +710,9 @@
 - uk: компас
   de: der Kompass
   meaning: {en: compass}
+  examples:
+    - uk: Стрілка *компаса* показує на північ.
+      de: Die Nadel des *Kompasses* zeigt nach Norden.
   status: confirmed
   route: {root: Italian}
   sources:
@@ -675,6 +723,9 @@
 - uk: трензель
   de: die Trense
   meaning: {en: snaffle bit}
+  examples:
+    - uk: Вершниця одягла коневі *трензель*.
+      de: Die Reiterin legte dem Pferd die *Trense* an.
   status: confirmed
   sources:
     - id: esum
@@ -685,6 +736,11 @@
   de: die Rose
   meaning: {en: mallow, de: "die Malve, die Stockrose"}
   german_meaning: {en: rose, uk: троянда}
+  examples:
+    - uk: Біля хати цвітуть високі *рожі*.
+      de: Vor dem Haus blühen hohe Stockrosen.
+    - de: Er schenkte ihr eine rote *Rose*.
+      uk: Він подарував їй червону троянду.
   status: confirmed
   route: {via: [Polish], root: Latin}
   sources:
@@ -696,6 +752,9 @@
 - uk: стодола
   de: der Stadel
   meaning: {en: barn, de: die Scheune}
+  examples:
+    - uk: Сіно сушиться у *стодолі*.
+      de: Das Heu trocknet im *Stadel*.
   status: confirmed
   route: {via: [Polish, Czech]}
   sources:
@@ -708,6 +767,11 @@
   meaning: {en: hoe, de: die Hacke}
   standard: "сапа, мотика"
   german_meaning: {en: scraper, uk: скребачка}
+  examples:
+    - uk: Бабуся полола грядку *ґрасою*.
+      de: Oma jätete das Beet mit der Hacke.
+    - de: Mit der *Kratze* entfernt er den Rost.
+      uk: Скребачкою він знімає іржу.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -718,6 +782,9 @@
 - uk: фільварок
   de: das Vorwerk
   meaning: {en: "farm, small manor"}
+  examples:
+    - uk: Пан мав *фільварок* за селом.
+      de: Der Gutsherr besaß ein *Vorwerk* hinter dem Dorf.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -729,6 +796,9 @@
 - uk: петрушка
   de: die Petersilie
   meaning: {en: parsley}
+  examples:
+    - uk: Посип картоплю *петрушкою*.
+      de: Streu *Petersilie* auf die Kartoffeln.
   status: confirmed
   route: {via: [Polish], root: Greek}
   sources:
@@ -739,6 +809,9 @@
 - uk: любисток
   de: der Liebstöckel
   meaning: {en: lovage}
+  examples:
+    - uk: Мама додає до бульйону *любисток*.
+      de: Mama gibt *Liebstöckel* in die Brühe.
   status: confirmed
   route: {via: [Polish], root: Latin}
   sources:
@@ -749,6 +822,9 @@
 - uk: павіан
   de: der Pavian
   meaning: {en: baboon}
+  examples:
+    - uk: "*Павіан* показав зуби."
+      de: Der *Pavian* zeigte die Zähne.
   status: confirmed
   route: {root: French}
   sources:
@@ -759,6 +835,9 @@
 - uk: страус
   de: der Strauß
   meaning: {en: ostrich}
+  examples:
+    - uk: "*Страус* бігає швидше за коня."
+      de: Der *Strauß* läuft schneller als ein Pferd.
   status: confirmed
   route: {via: [Russian], root: Greek}
   sources:
@@ -771,6 +850,11 @@
   meaning: {en: cornflower, de: die Kornblume}
   standard: волошка
   german_meaning: {en: blue, uk: синій}
+  examples:
+    - uk: У житі синіють *блавати*.
+      de: Im Roggen blühen Kornblumen.
+    - de: Der Himmel ist heute ganz *blau*.
+      uk: Небо сьогодні зовсім синє.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -784,6 +868,11 @@
   meaning: {en: fyke net, de: die Reuse}
   standard: ятір
   german_meaning: {en: "bag, sack", uk: мішок}
+  examples:
+    - uk: Рибалка поставив на річці *жак*.
+      de: Der Fischer stellte im Fluss eine Reuse auf.
+    - de: Im Keller steht ein *Sack* Mehl.
+      uk: У підвалі стоїть мішок борошна.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -796,6 +885,11 @@
   de: der Zug
   meaning: {en: team of horses in a row, de: das Gespann}
   german_meaning: {en: train; pull, uk: потяг; тяга}
+  examples:
+    - uk: Карету тягнув *цуг* із шести коней.
+      de: Ein Gespann aus sechs Pferden zog die Kutsche.
+    - de: Der *Zug* nach Berlin hat Verspätung.
+      uk: Потяг до Берліна запізнюється.
   status: confirmed
   sources:
     - id: esum
@@ -806,6 +900,9 @@
 - uk: редька
   de: der Rettich
   meaning: {en: radish}
+  examples:
+    - uk: Дідусь їсть чорну *редьку* з медом.
+      de: Opa isst schwarzen *Rettich* mit Honig.
   status: confirmed
   route: {root: Latin}
   sources:
@@ -816,6 +913,9 @@
 - uk: пастернак
   de: die Pastinake
   meaning: {en: parsnip}
+  examples:
+    - uk: Я додаю в юшку корінь *пастернаку*.
+      de: Ich gebe eine *Pastinake* in die Suppe.
   status: confirmed
   route: {via: [Polish], root: Latin}
   sources:
@@ -827,6 +927,11 @@
   de: der Bugsierer
   meaning: {en: "tugboat, tow", de: der Schlepper}
   german_meaning: {en: tugboat (old word), uk: буксирне судно (застаріле)}
+  examples:
+    - uk: "*Буксир* тягне корабель у порт."
+      de: Der Schlepper zieht das Schiff in den Hafen.
+    - de: Ein Schleppschiff nannte man früher *Bugsierer*.
+      uk: Буксирне судно колись називали «буґсірер».
   status: confirmed
   route: {via: [Russian], root: Dutch}
   sources:
@@ -837,6 +942,9 @@
 - uk: доберман
   de: der Dobermann
   meaning: {en: Dobermann (dog)}
+  examples:
+    - uk: Склад охороняє чорний *доберман*.
+      de: Ein schwarzer *Dobermann* bewacht das Lager.
   status: confirmed
   sources:
     - id: esum
@@ -846,6 +954,9 @@
 - uk: кокос
   de: die Kokosnuss
   meaning: {en: coconut}
+  examples:
+    - uk: Мавпа кинула *кокос* із пальми.
+      de: Der Affe warf eine *Kokosnuss* von der Palme.
   status: confirmed
   route: {via: [Russian]}
   sources:
@@ -857,6 +968,11 @@
   de: die Lasur
   meaning: {en: "azure, sky blue", de: das Himmelblau}
   german_meaning: {en: glaze (clear paint), uk: "прозоре покриття, лесування"}
+  examples:
+    - uk: У небі ні хмаринки, сама *лазур*.
+      de: Keine Wolke am Himmel, nur Himmelblau.
+    - de: Die *Lasur* schützt das Holz vor Regen.
+      uk: Прозоре покриття захищає дерево від дощу.
   status: confirmed
   route: {via: [Polish], root: Arabic}
   sources:
@@ -867,6 +983,9 @@
 - uk: борт
   de: der Bord
   meaning: {en: side of a ship; edge}
+  examples:
+    - uk: За *борт* упав рятувальний круг.
+      de: Ein Rettungsring fiel über *Bord*.
   status: confirmed
   route: {via: [Russian, Polish]}
   sources:
