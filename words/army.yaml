@@ -207,7 +207,7 @@
   de: der Bunker
   meaning: {en: bunker}
   status: unreliable
-  reason: sources-disagree
+  reason: german-or-other
   sources:
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/бункер"
@@ -277,7 +277,7 @@
   de: die Granate
   meaning: {en: "grenade, shell"}
   status: unreliable
-  reason: sources-disagree
+  reason: german-or-other
   sources:
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/граната"
@@ -287,12 +287,12 @@
   de: die Flanke
   meaning: {en: flank}
   status: unreliable
-  reason: sources-disagree
+  reason: german-or-other
   route: {via: [Russian]}
   sources:
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/фланг"
-      says: "засвоєно у XVIII ст. через н. Flanke"
+      says: "засвоєно у XVIII ст. через н. Flanke … або гол. flank"
 
 - uk: мушкет
   de: die Muskete
@@ -309,7 +309,7 @@
   de: die Rakete
   meaning: {en: rocket}
   status: unreliable
-  reason: sources-disagree
+  reason: german-or-other
   route: {root: Italian}
   sources:
     - id: esum
@@ -527,7 +527,7 @@
   meaning: {en: food supplies, de: der Proviant}
   german_meaning: {en: commission (payment), uk: комісійні}
   status: unreliable
-  reason: sources-disagree
+  reason: german-or-other
   route: {via: [Polish]}
   sources:
     - id: esum

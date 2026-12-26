@@ -315,7 +315,7 @@
   de: die Fracht
   meaning: {en: freight}
   status: unreliable
-  reason: sources-disagree
+  reason: german-or-other
   route: {via: [Russian]}
   sources:
     - id: esum
@@ -326,7 +326,7 @@
   de: das Karat
   meaning: {en: carat}
   status: unreliable
-  reason: sources-disagree
+  reason: german-or-other
   route: {root: Arabic}
   sources:
     - id: esum
@@ -337,7 +337,7 @@
   de: die Quote
   meaning: {en: "quota, share"}
   status: unreliable
-  reason: sources-disagree
+  reason: german-or-other
   sources:
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/квота"

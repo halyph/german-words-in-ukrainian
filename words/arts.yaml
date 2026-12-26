@@ -175,7 +175,7 @@
   meaning: {en: accordion, de: die Ziehharmonika}
   german_meaning: {en: accordion; mouth organ, uk: гармонь; губна гармоніка}
   status: unreliable
-  reason: sources-disagree
+  reason: german-or-other
   route: {via: [Russian]}
   sources:
     - id: esum
@@ -186,7 +186,7 @@
   de: der Kantor
   meaning: {en: church singer}
   status: unreliable
-  reason: sources-disagree
+  reason: german-or-other
   route: {root: Latin}
   sources:
     - id: esum

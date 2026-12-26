@@ -149,7 +149,7 @@
   de: das Gymnasium
   meaning: {en: grammar school}
   status: unreliable
-  reason: sources-disagree
+  reason: german-or-other
   route: {root: Greek}
   sources:
     - id: esum
@@ -160,7 +160,7 @@
   de: die Karte
   meaning: {en: map; playing card}
   status: unreliable
-  reason: sources-disagree
+  reason: german-or-other
   route: {root: French}
   sources:
     - id: esum

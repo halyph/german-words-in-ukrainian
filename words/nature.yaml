@@ -184,7 +184,7 @@
   de: der Mops
   meaning: {en: pug}
   status: unreliable
-  reason: sources-disagree
+  reason: german-or-other
   sources:
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/мопс"
@@ -194,7 +194,7 @@
   de: der Ballast
   meaning: {en: ballast}
   status: unreliable
-  reason: sources-disagree
+  reason: german-or-other
   route: {via: [Russian]}
   sources:
     - id: esum
@@ -206,7 +206,7 @@
   meaning: {en: "ship's toilet", de: die Schiffstoilette}
   german_meaning: {en: front part of a ship, uk: передня частина корабля}
   status: unreliable
-  reason: sources-disagree
+  reason: german-or-other
   route: {via: [Russian]}
   sources:
     - id: esum
@@ -217,7 +217,7 @@
   de: der Kiel
   meaning: {en: keel}
   status: unreliable
-  reason: sources-disagree
+  reason: german-or-other
   sources:
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/кіль"
@@ -238,7 +238,7 @@
   de: die Rahe
   meaning: {en: yard (on a mast)}
   status: unreliable
-  reason: sources-disagree
+  reason: german-or-other
   sources:
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/рея"
@@ -248,7 +248,7 @@
   de: die Brigg
   meaning: {en: brig (ship)}
   status: unreliable
-  reason: sources-disagree
+  reason: german-or-other
   sources:
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/бриг"
@@ -258,7 +258,7 @@
   de: der Brander
   meaning: {en: fire ship}
   status: unreliable
-  reason: sources-disagree
+  reason: german-or-other
   sources:
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/брандер"
@@ -268,7 +268,7 @@
   de: der Damm
   meaning: {en: "dam, embankment"}
   status: unreliable
-  reason: sources-disagree
+  reason: german-or-other
   route: {via: [Russian]}
   sources:
     - id: esum
@@ -279,7 +279,7 @@
   de: die Want
   meaning: {en: shrouds (ropes that hold a mast)}
   status: unreliable
-  reason: sources-disagree
+  reason: german-or-other
   sources:
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/вант"

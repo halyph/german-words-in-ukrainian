@@ -243,7 +243,7 @@
   de: das Interesse
   meaning: {en: interest}
   status: unreliable
-  reason: sources-disagree
+  reason: german-or-other
   route: {via: [Polish], root: Latin}
   sources:
     - id: esum

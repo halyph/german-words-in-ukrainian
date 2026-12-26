@@ -211,7 +211,7 @@
   de: der Kandidat
   meaning: {en: candidate}
   status: unreliable
-  reason: sources-disagree
+  reason: german-or-other
   route: {root: Latin}
   sources:
     - id: esum

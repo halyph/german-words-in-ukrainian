@@ -123,7 +123,7 @@
   de: der Aufschlag
   meaning: {en: cuff}
   status: unreliable
-  reason: sources-disagree
+  reason: german-or-other
   route: {via: [Russian]}
   sources:
     - id: esum

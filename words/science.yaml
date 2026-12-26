@@ -145,7 +145,7 @@
   de: der Lackmus
   meaning: {en: litmus}
   status: unreliable
-  reason: sources-disagree
+  reason: german-or-other
   route: {via: [Russian]}
   sources:
     - id: esum
@@ -157,7 +157,7 @@
   de: der Lattich
   meaning: {en: lettuce}
   status: unreliable
-  reason: sources-disagree
+  reason: german-or-other
   sources:
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/латук"
