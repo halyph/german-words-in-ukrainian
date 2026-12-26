@@ -2,6 +2,11 @@
   de: der Kram
   meaning: {en: "goods, wares", de: die Ware}
   german_meaning: {en: "stuff, junk", uk: "мотлох, дрібниці"}
+  examples:
+    - uk: Купець розклав свій *крам* на столі.
+      de: Der Kaufmann legte seine Ware auf den Tisch.
+    - de: Räum deinen *Kram* vom Sofa!
+      uk: Прибери свій мотлох із дивана!
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -16,6 +21,9 @@
 - uk: крамар
   de: der Krämer
   meaning: {en: shopkeeper}
+  examples:
+    - uk: "*Крамар* зважив мені кілограм цукру."
+      de: Der *Krämer* wog mir ein Kilo Zucker ab.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -28,6 +36,11 @@
   de: der Kram
   meaning: {en: shop, de: der Laden}
   german_meaning: {en: "stuff, junk", uk: "мотлох, дрібниці"}
+  examples:
+    - uk: За рогом є маленька *крамниця*.
+      de: Um die Ecke gibt es einen kleinen Laden.
+    - de: Im Keller liegt viel alter *Kram*.
+      uk: У підвалі лежить багато старого мотлоху.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -39,6 +52,9 @@
 - uk: борг
   de: der Borg
   meaning: {en: debt}
+  examples:
+    - uk: Він купив коня в *борг*.
+      de: Er hat das Pferd auf *Borg* gekauft.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -57,6 +73,9 @@
 - uk: кошт
   de: die Kosten
   meaning: {en: "cost, expense"}
+  examples:
+    - uk: Подорож була за *кошт* фірми.
+      de: Die Reise ging auf *Kosten* der Firma.
   status: confirmed
   route: {via: [Polish], root: Latin}
   sources:
@@ -71,6 +90,9 @@
 - uk: коштувати
   de: kosten
   meaning: {en: to cost}
+  examples:
+    - uk: Скільки *коштує* цей квиток?
+      de: Wie viel *kostet* diese Fahrkarte?
   status: confirmed
   route: {via: [Polish], root: Arabic}
   sources:
@@ -99,6 +121,11 @@
   de: der Ring
   meaning: {en: market, de: der Markt}
   german_meaning: {en: ring, uk: "кільце, перстень"}
+  examples:
+    - uk: На *ринку* продають свіжі овочі.
+      de: Auf dem Markt gibt es frisches Gemüse.
+    - de: Sie trägt einen *Ring* am Finger.
+      uk: Вона носить на пальці перстень.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -115,6 +142,9 @@
 - uk: ярмарок
   de: der Jahrmarkt
   meaning: {en: fair}
+  examples:
+    - uk: На *ярмарку* діти каталися на каруселі.
+      de: Auf dem *Jahrmarkt* fuhren die Kinder Karussell.
   status: confirmed
   sources:
     - id: esum
@@ -129,6 +159,9 @@
 - uk: рахувати
   de: rechnen
   meaning: {en: to count}
+  examples:
+    - uk: Вона швидко *рахує* в голові.
+      de: Sie *rechnet* schnell im Kopf.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -143,6 +176,9 @@
 - uk: рахунок
   de: die Rechnung
   meaning: {en: "bill, account, score"}
+  examples:
+    - uk: Принесіть, будь ласка, *рахунок*.
+      de: Bringen Sie bitte die *Rechnung*.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -157,6 +193,9 @@
 - uk: решта
   de: der Rest
   meaning: {en: "rest; change (money)"}
+  examples:
+    - uk: "*Решту* історії я розповім завтра."
+      de: Den *Rest* der Geschichte erzähle ich morgen.
   status: confirmed
   route: {via: [Polish], root: Latin}
   sources:
@@ -200,6 +239,9 @@
 - uk: вага
   de: die Waage
   meaning: {en: "weight, scales"}
+  examples:
+    - uk: Постав кошик на *вагу*.
+      de: Stell den Korb auf die *Waage*.
   status: confirmed
   sources:
     - id: esum
@@ -213,6 +255,9 @@
 - uk: важити
   de: "wägen, wiegen"
   meaning: {en: to weigh}
+  examples:
+    - uk: Кавун *важить* п'ять кілограмів.
+      de: Die Wassermelone *wiegt* fünf Kilo.
   status: confirmed
   sources:
     - id: esum
@@ -224,6 +269,11 @@
   de: der Wechsel
   meaning: {en: bill of exchange, de: der Wechsel (Bankwesen)}
   german_meaning: {en: change, uk: "зміна, обмін"}
+  examples:
+    - uk: Купець підписав *вексель* на сто гульденів.
+      de: Der Kaufmann unterschrieb einen *Wechsel* über hundert Gulden.
+    - de: Der *Wechsel* der Jahreszeiten gefällt mir.
+      uk: Мені подобається зміна пір року.
   status: confirmed
   route: {via: [Polish, Russian]}
   sources:
@@ -236,6 +286,9 @@
 - uk: бухгалтер
   de: der Buchhalter
   meaning: {en: bookkeeper}
+  examples:
+    - uk: "*Бухгалтер* перевіряє витрати фірми."
+      de: Der *Buchhalter* prüft die Ausgaben der Firma.
   status: confirmed
   route: {via: [Polish, Russian]}
   sources:
@@ -251,6 +304,9 @@
 - uk: бухгалтерія
   de: die Buchhaltung
   meaning: {en: bookkeeping}
+  examples:
+    - uk: Рахунки надсилайте в *бухгалтерію*.
+      de: Schicken Sie die Rechnungen an die *Buchhaltung*.
   status: confirmed
   route: {via: [Polish, Russian]}
   sources:
@@ -262,6 +318,9 @@
 - uk: біржа
   de: die Börse
   meaning: {en: stock exchange}
+  examples:
+    - uk: Акції торгуються на *біржі*.
+      de: Die Aktien werden an der *Börse* gehandelt.
   status: confirmed
   route: {root: Greek}
   sources:
@@ -273,6 +332,9 @@
 - uk: маклер
   de: der Makler
   meaning: {en: broker}
+  examples:
+    - uk: "*Маклер* показав нам три квартири."
+      de: Der *Makler* hat uns drei Wohnungen gezeigt.
   status: confirmed
   route: {root: Dutch}
   sources:
@@ -285,6 +347,11 @@
   de: das Geschäft
   meaning: {en: "(shady) deal", de: das (zwielichtige) Geschäft}
   german_meaning: {en: "business, shop", uk: "бізнес, справа, магазин"}
+  examples:
+    - uk: На війні він робив брудні *ґешефти*.
+      de: Im Krieg machte er schmutzige *Geschäfte*.
+    - de: Das *Geschäft* öffnet um neun Uhr.
+      uk: Магазин відчиняється о дев'ятій.
   status: confirmed
   sources:
     - id: esum
@@ -299,6 +366,9 @@
 - uk: гандель
   de: der Handel
   meaning: {en: trade}
+  examples:
+    - uk: Його батько жив із *ганделю* кіньми.
+      de: Sein Vater lebte vom *Handel* mit Pferden.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -310,6 +380,9 @@
 - uk: гендлювати
   de: handeln
   meaning: {en: "to trade, to haggle"}
+  examples:
+    - uk: Вони *гендлюють* старими меблями.
+      de: Sie *handeln* mit alten Möbeln.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -325,6 +398,11 @@
   de: die Gattung
   meaning: {en: "sort, grade", de: "die Sorte, die Qualität"}
   german_meaning: {en: "genus, genre", uk: "рід, жанр"}
+  examples:
+    - uk: Це кава найвищого *ґатунку*.
+      de: Das ist Kaffee der besten Sorte.
+    - de: Der Krimi ist eine beliebte literarische *Gattung*.
+      uk: Детектив — популярний літературний жанр.
   status: confirmed
   sources:
     - id: esum
@@ -335,6 +413,9 @@
 - uk: фунт
   de: das Pfund
   meaning: {en: pound}
+  examples:
+    - uk: Вона купила *фунт* масла.
+      de: Sie hat ein *Pfund* Butter gekauft.
   status: confirmed
   sources:
     - id: esum
@@ -377,6 +458,9 @@
 - uk: штука
   de: das Stück
   meaning: {en: "piece, item"}
+  examples:
+    - uk: Ці булочки коштують двадцять гривень за *штуку*.
+      de: Diese Brötchen kosten zwanzig Hrywnja das *Stück*.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -390,6 +474,11 @@
   de: die Strafe
   meaning: {en: fine, de: die Geldstrafe}
   german_meaning: {en: punishment in general, uk: "покарання, кара"}
+  examples:
+    - uk: За паркування тут платять *штраф*.
+      de: Fürs Parken zahlt man hier eine Geldstrafe.
+    - de: Zur *Strafe* darf er heute nicht fernsehen.
+      uk: За покарання йому сьогодні не можна дивитися телевізор.
   status: confirmed
   sources:
     - id: esum
@@ -403,6 +492,11 @@
   de: die Quittung
   meaning: {en: ticket, de: "die Fahrkarte, die Eintrittskarte"}
   german_meaning: {en: receipt, uk: "квитанція, розписка"}
+  examples:
+    - uk: Покажіть, будь ласка, ваш *квиток*.
+      de: Zeigen Sie bitte Ihre Fahrkarte.
+    - de: Ohne *Quittung* können Sie nichts umtauschen.
+      uk: Без квитанції ви нічого не обміняєте.
   status: confirmed
   route: {via: [Polish], root: Latin}
   sources:
@@ -429,6 +523,11 @@
   de: fassen
   meaning: {en: "to portion out, to package", de: abpacken}
   german_meaning: {en: to grasp, uk: "хапати, схоплювати"}
+  examples:
+    - uk: На фабриці *фасують* чай у пачки.
+      de: In der Fabrik packt man Tee in Päckchen ab.
+    - de: Er *fasste* sie am Arm.
+      uk: Він схопив її за руку.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -473,6 +572,9 @@
 - uk: адреса
   de: die Adresse
   meaning: {en: address}
+  examples:
+    - uk: Напиши мені свою нову *адресу*.
+      de: Schreib mir deine neue *Adresse*.
   status: confirmed
   route: {via: [Polish], root: Latin}
   sources:
@@ -484,6 +586,9 @@
 - uk: контракт
   de: der Kontrakt
   meaning: {en: contract}
+  examples:
+    - uk: Співачка підписала *контракт* на два роки.
+      de: Die Sängerin unterschrieb einen *Kontrakt* für zwei Jahre.
   status: confirmed
   route: {root: Latin}
   sources:
@@ -495,6 +600,9 @@
 - uk: концерн
   de: der Konzern
   meaning: {en: business group}
+  examples:
+    - uk: Цей *концерн* виробляє автомобілі.
+      de: Dieser *Konzern* stellt Autos her.
   status: confirmed
   route: {via: [Russian], root: Latin}
   sources:
@@ -506,6 +614,9 @@
 - uk: клієнт
   de: der Klient
   meaning: {en: client}
+  examples:
+    - uk: Наш *клієнт* чекає на відповідь.
+      de: Unser *Klient* wartet auf eine Antwort.
   status: confirmed
   sources:
     - id: esum
@@ -517,6 +628,11 @@
   de: der Krach
   meaning: {en: "collapse, crash", de: "der Zusammenbruch, der Bankrott"}
   german_meaning: {en: "noise, row", uk: "гуркіт, шум"}
+  examples:
+    - uk: Після *краху* банку люди втратили гроші.
+      de: Nach dem Zusammenbruch der Bank verloren die Leute ihr Geld.
+    - de: Die Nachbarn machen jeden Abend *Krach*.
+      uk: Сусіди щовечора здіймають шум.
   status: confirmed
   sources:
     - id: esum
@@ -527,6 +643,9 @@
 - uk: марка
   de: die Marke
   meaning: {en: "stamp; brand"}
+  examples:
+    - uk: Наклей на лист *марку*.
+      de: Kleb eine *Marke* auf den Brief.
   status: confirmed
   sources:
     - id: esum
@@ -538,6 +657,11 @@
   de: die Nummer
   meaning: {en: "number; hotel room", de: "die Nummer, das Hotelzimmer"}
   german_meaning: {en: number, uk: "номер, число"}
+  examples:
+    - uk: Ми забронювали *номер* із видом на море.
+      de: Wir haben ein Hotelzimmer mit Meerblick gebucht.
+    - de: Meine *Nummer* hat sich geändert.
+      uk: Мій номер телефону змінився.
   status: confirmed
   sources:
     - id: esum
@@ -548,6 +672,9 @@
 - uk: патент
   de: das Patent
   meaning: {en: patent}
+  examples:
+    - uk: Вона отримала *патент* на свій винахід.
+      de: Sie bekam ein *Patent* auf ihre Erfindung.
   status: confirmed
   route: {root: French}
   sources:
