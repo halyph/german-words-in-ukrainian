@@ -142,9 +142,17 @@ main { padding-block: 0 32px; min-height: 60vh; }
 .sure::before { content: "✓"; font-weight: 700; margin-right: 5px; }
 
 /* One word */
-dialog { width: min(100%, 560px); max-width: none; max-height: 88vh; margin: auto auto 0; padding: 0; border: 0; border-radius: var(--round) var(--round) 0 0; color: inherit; background: var(--raised); overscroll-behavior: contain; }
+/* dvh is what Safari really shows between its bars. With vh the top of a long window is under the address bar. */
+dialog { width: min(100%, 560px); max-width: none; max-height: calc(100vh - 52px); max-height: calc(100dvh - 52px); scroll-padding-top: 60px; margin: auto auto 0; padding: 0; border: 0; border-radius: var(--round) var(--round) 0 0; color: inherit; background: var(--raised); overscroll-behavior: contain; }
 dialog::backdrop { background: rgb(0 0 0 / .6); }
-.sheet { position: relative; }
+.stays { position: sticky; top: 0; z-index: 1; height: 0; }
+#small-sign { display: flex; align-items: center; gap: 10px; height: 54px; margin: 0; padding: 0 54px 0 var(--edge); background: var(--yellow); color: var(--on-yellow); border-bottom: 3px solid var(--on-yellow); font-size: 23px; font-weight: 700; white-space: nowrap; visibility: hidden; }
+#small-sign.shown { visibility: visible; }
+#small-sign.unreliable { background: var(--unsure); color: var(--ink); border-bottom: 3px dashed var(--unsure-line); }
+#small-sign .german { min-width: 0; overflow: hidden; text-overflow: ellipsis; padding: 1px 9px; background: var(--paper); border-radius: 5px; font-size: 19px; }
+#small-sign.long { gap: 7px; font-size: 18px; }
+#small-sign.long .german { padding-inline: 6px; font-size: 16px; }
+#small-sign .none { color: var(--ink); }
 .detail-top { padding: 22px 56px 16px; text-align: center; background: var(--yellow); color: var(--on-yellow); border-bottom: 3px solid var(--on-yellow); }
 .detail-top.unreliable { background: var(--unsure); color: var(--ink); border-bottom: 3px dashed var(--unsure-line); }
 .detail-top h2 { margin: 0; font-size: 38px; line-height: 1.1; overflow-wrap: anywhere; }
