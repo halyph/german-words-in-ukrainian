@@ -801,6 +801,11 @@
   de: das Gefäß
   meaning: {en: hilt, de: der Säbelgriff}
   german_meaning: {en: "vessel, container", uk: посудина}
+  examples:
+    - uk: "*Ефес* шаблі прикрашений золотом."
+      de: Der Säbelgriff ist mit Gold verziert.
+    - de: Das *Gefäß* ist aus Ton.
+      uk: Посудина зроблена з глини.
   status: confirmed
   route: {via: [Russian]}
   sources:
@@ -811,6 +816,9 @@
 - uk: фехтувати
   de: fechten
   meaning: {en: to fence}
+  examples:
+    - uk: Вона *фехтує* з десяти років.
+      de: Sie *ficht*, seit sie zehn ist.
   status: confirmed
   sources:
     - id: esum
@@ -821,6 +829,11 @@
   de: die Fuchtel
   meaning: {en: flat of a sword, de: die flache Klinge}
   german_meaning: {en: strict control, uk: суворий нагляд}
+  examples:
+    - uk: Офіцер ударив його *фухтелем*.
+      de: Der Offizier schlug ihn mit der flachen Klinge.
+    - de: Er steht unter der *Fuchtel* seiner Tante.
+      uk: Він живе під суворим наглядом тітки.
   status: confirmed
   sources:
     - id: esum
@@ -831,6 +844,9 @@
 - uk: атака
   de: die Attacke
   meaning: {en: attack}
+  examples:
+    - uk: Нічна *атака* була несподіваною.
+      de: Die *Attacke* in der Nacht kam überraschend.
   status: confirmed
   route: {via: [Russian, Polish], root: French}
   sources:
@@ -841,6 +857,9 @@
 - uk: алебарда
   de: die Hellebarde
   meaning: {en: halberd}
+  examples:
+    - uk: Вартовий тримав у руках *алебарду*.
+      de: Der Wächter hielt eine *Hellebarde* in den Händen.
   status: confirmed
   route: {via: [Russian, Polish, French, Italian]}
   sources:
@@ -852,6 +871,9 @@
 - uk: казарма
   de: die Kaserne
   meaning: {en: barracks}
+  examples:
+    - uk: Солдати повернулися до *казарми*.
+      de: Die Soldaten kehrten in die *Kaserne* zurück.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -863,6 +885,9 @@
   de: die Stafette
   meaning: {en: "messenger, relay"}
   standard: естафета
+  examples:
+    - uk: "*Штафета* принесла звістку від короля."
+      de: Die *Stafette* brachte eine Nachricht vom König.
   status: confirmed
   route: {root: Italian}
   sources:
@@ -873,6 +898,9 @@
 - uk: унтер
   de: der Unteroffizier
   meaning: {en: non-commissioned officer}
+  examples:
+    - uk: Старий *унтер* мав сиві вуса.
+      de: Der alte *Unteroffizier* hatte einen grauen Schnurrbart.
   status: confirmed
   route: {via: [Russian]}
   sources:
@@ -884,6 +912,11 @@
   de: der Abschied
   meaning: {en: discharge from service, de: die Entlassung}
   german_meaning: {en: farewell, uk: прощання}
+  examples:
+    - uk: Після двадцяти років служби він отримав *абшит*.
+      de: Nach zwanzig Jahren Dienst bekam er die Entlassung.
+    - de: Der *Abschied* von den Freunden war traurig.
+      uk: Прощання з друзями було сумним.
   status: confirmed
   sources:
     - id: esum
@@ -896,6 +929,11 @@
   de: die Spitzrute
   meaning: {en: rod for flogging soldiers, de: die Spießrute}
   german_meaning: {en: pointed rod (old word), uk: гострий прут (застаріле)}
+  examples:
+    - uk: Солдата покарали *шпіцрутенами*.
+      de: Der Soldat musste Spießruten laufen.
+    - de: Eine *Spitzrute* ist ein dünner, spitzer Stock.
+      uk: Гострий прут — це тонка загострена палиця.
   status: confirmed
   route: {via: [Russian]}
   sources:
@@ -906,6 +944,9 @@
 - uk: дуель
   de: das Duell
   meaning: {en: duel}
+  examples:
+    - uk: Він викликав суперника на *дуель*.
+      de: Er forderte seinen Rivalen zum *Duell*.
   status: confirmed
   route: {via: [Russian], root: Latin}
   sources:
@@ -918,6 +959,11 @@
   meaning: {en: cannon, de: die Kanone}
   standard: гармата
   german_meaning: {en: "tin, can; rifle", uk: бляшанка; рушниця}
+  examples:
+    - uk: "*Пушка* вистрілила з мурів замку."
+      de: Die Kanone schoss von der Burgmauer.
+    - de: In der *Büchse* sind Kekse.
+      uk: У бляшанці лежить печиво.
   status: confirmed
   route: {via: [Polish], root: Greek}
   sources:
@@ -929,6 +975,9 @@
 - uk: куля
   de: die Kugel
   meaning: {en: "bullet; ball, sphere"}
+  examples:
+    - uk: "*Куля* пробила дерев'яні двері."
+      de: Die *Kugel* durchschlug die Holztür.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -940,6 +989,11 @@
   de: der Platz
   meaning: {en: parade ground, de: der Exerzierplatz}
   german_meaning: {en: "place, square", uk: "місце, площа"}
+  examples:
+    - uk: Солдати марширують на *плацу*.
+      de: Die Soldaten marschieren auf dem Exerzierplatz.
+    - de: Ist dieser *Platz* noch frei?
+      uk: Це місце ще вільне?
   status: confirmed
   route: {via: [Russian, Polish]}
   sources:
@@ -952,6 +1006,11 @@
   de: die Montur
   meaning: {en: uniform, de: die Uniform}
   german_meaning: {en: "working clothes, gear", uk: "робочий одяг, спорядження"}
+  examples:
+    - uk: Генерал одягнув парадний *мундир*.
+      de: Der General zog seine Uniform für die Parade an.
+    - de: Der Mechaniker trägt eine blaue *Montur*.
+      uk: Механік носить синій робочий одяг.
   status: confirmed
   route: {via: [Russian], root: French}
   sources:
@@ -963,6 +1022,9 @@
   de: das Schrot
   meaning: {en: small shot; coarse flour}
   standard: дріб
+  examples:
+    - uk: Мисливець зарядив рушницю *шротом*.
+      de: Der Jäger lud sein Gewehr mit *Schrot*.
   status: confirmed
   sources:
     - id: esum
@@ -973,6 +1035,9 @@
 - uk: форт
   de: das Fort
   meaning: {en: fort}
+  examples:
+    - uk: Старий *форт* стоїть над морем.
+      de: Das alte *Fort* steht am Meer.
   status: confirmed
   route: {root: French}
   sources:
@@ -983,6 +1048,9 @@
 - uk: улан
   de: der Ulan
   meaning: {en: "uhlan, lancer"}
+  examples:
+    - uk: "*Улани* мали довгі списи."
+      de: Die *Ulanen* hatten lange Lanzen.
   status: confirmed
   route: {via: [Russian, Polish], root: Turkic}
   sources:
@@ -994,6 +1062,11 @@
   de: tarant
   meaning: {en: battering ram, de: der Rammbock}
   german_meaning: {en: siege engine; scorpion (Middle High German), uk: облогова машина; скорпіон}
+  examples:
+    - uk: Воїни розбили ворота *тараном*.
+      de: Die Krieger brachen das Tor mit einem Rammbock auf.
+    - de: Im Mittelalter nannte man eine Belagerungsmaschine *tarant*.
+      uk: У середньовіччі облогову машину називали «тарант».
   status: confirmed
   sources:
     - id: esum
@@ -1005,6 +1078,11 @@
   de: der Stempel
   meaning: {en: ramrod, de: der Ladestock}
   german_meaning: {en: stamp, uk: штемпель}
+  examples:
+    - uk: Він чистить рушницю *шомполом*.
+      de: Er reinigt das Gewehr mit dem Ladestock.
+    - de: Auf dem Brief fehlt der *Stempel*.
+      uk: На листі бракує штемпеля.
   status: confirmed
   route: {via: [Russian, Polish]}
   sources:
@@ -1017,6 +1095,11 @@
   de: die Rotte
   meaning: {en: company (of soldiers), de: die Kompanie}
   german_meaning: {en: "gang, pack", uk: зграя}
+  examples:
+    - uk: У *роті* сто двадцять солдатів.
+      de: Die Kompanie hat hundertzwanzig Soldaten.
+    - de: Eine *Rotte* Wildschweine lief über das Feld.
+      uk: Зграя диких свиней бігла полем.
   status: confirmed
   route: {via: [Polish], root: French}
   sources:
@@ -1028,6 +1111,9 @@
   de: der Sold
   meaning: {en: "soldiers' pay"}
   standard: платня
+  examples:
+    - uk: Наймане військо чекало на *жолд*.
+      de: Das Söldnerheer wartete auf den *Sold*.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -1039,6 +1125,9 @@
 - uk: флот
   de: die Flotte
   meaning: {en: fleet}
+  examples:
+    - uk: "*Флот* вийшов у море."
+      de: Die *Flotte* lief aus.
   status: confirmed
   route: {via: [Russian, Polish]}
   sources:
@@ -1050,6 +1139,11 @@
   de: die Kapsel
   meaning: {en: percussion cap, de: das Zündhütchen}
   german_meaning: {en: capsule, uk: капсула}
+  examples:
+    - uk: Курок ударив по *капсулю*.
+      de: Der Hahn schlug auf das Zündhütchen.
+    - de: Nehmen Sie jeden Morgen eine *Kapsel*.
+      uk: Приймайте щоранку одну капсулу.
   status: confirmed
   route: {via: [Russian, Polish], root: Latin}
   sources:
@@ -1060,6 +1154,9 @@
 - uk: картеч
   de: die Kartätsche
   meaning: {en: case shot}
+  examples:
+    - uk: Гармати стріляли *картеччю*.
+      de: Die Kanonen schossen mit *Kartätschen*.
   status: confirmed
   route: {via: [Russian]}
   sources:
@@ -1070,6 +1167,9 @@
 - uk: аркебуз
   de: die Arkebuse
   meaning: {en: arquebus}
+  examples:
+    - uk: "*Аркебуз* стріляв повільно й неточно."
+      de: Die *Arkebuse* schoss langsam und ungenau.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -1081,6 +1181,11 @@
   de: der Intendant
   meaning: {en: quartermaster, de: der Quartiermeister}
   german_meaning: {en: director of a theatre, uk: директор театру}
+  examples:
+    - uk: "*Інтендант* видав солдатам хліб."
+      de: Der Quartiermeister gab den Soldaten Brot aus.
+    - de: Die *Intendantin* plant das neue Theaterprogramm.
+      uk: Директорка театру планує нову програму.
   status: confirmed
   route: {root: French}
   sources:
@@ -1091,6 +1196,9 @@
 - uk: рапіра
   de: das Rapier
   meaning: {en: "rapier, foil", de: das Rapier; das Florett}
+  examples:
+    - uk: Фехтувальниця тримає *рапіру* в лівій руці.
+      de: Die Fechterin hält das *Rapier* in der linken Hand.
   status: confirmed
   route: {root: French}
   sources:
