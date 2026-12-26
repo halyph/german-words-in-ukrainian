@@ -524,6 +524,9 @@
 - uk: базис
   de: die Basis
   meaning: {en: basis}
+  examples:
+    - uk: Довіра — це *базис* дружби.
+      de: Vertrauen ist die *Basis* der Freundschaft.
   status: confirmed
   route: {root: Latin}
   sources:
@@ -535,6 +538,9 @@
 - uk: вартість
   de: der Wert
   meaning: {en: "value, cost"}
+  examples:
+    - uk: "*Вартість* будинку зросла."
+      de: Der *Wert* des Hauses ist gestiegen.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -561,6 +567,11 @@
   de: merken
   meaning: {en: "to think, to reflect", de: nachdenken}
   german_meaning: {en: "to notice, to remember", uk: "помічати, запам'ятовувати"}
+  examples:
+    - uk: Він довго *міркував* над відповіддю.
+      de: Er dachte lange über die Antwort nach.
+    - de: Ich kann mir Namen schlecht *merken*.
+      uk: Я погано запам'ятовую імена.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -572,6 +583,11 @@
   de: morden
   meaning: {en: to torment, de: quälen}
   german_meaning: {en: to murder, uk: вбивати}
+  examples:
+    - uk: Не *мордуй* коня!
+      de: Quäl das Pferd nicht!
+    - de: Im Krimi *mordet* der Gärtner.
+      uk: У детективі вбиває садівник.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -584,6 +600,9 @@
   de: laden
   meaning: {en: to load; to charge (a gun)}
   standard: вантажити
+  examples:
+    - uk: Хлопці *ладують* меблі на машину.
+      de: Die Jungen *laden* Möbel auf den Wagen.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -595,6 +614,9 @@
 - uk: анулювати
   de: annullieren
   meaning: {en: "to cancel, to annul"}
+  examples:
+    - uk: Компанія *анулювала* договір.
+      de: Die Firma *annullierte* den Vertrag.
   status: confirmed
   route: {root: Latin}
   sources:
@@ -605,6 +627,9 @@
 - uk: симулювати
   de: simulieren
   meaning: {en: "to feign, to simulate"}
+  examples:
+    - uk: Він не хворий, він лише *симулює*.
+      de: Er ist nicht krank, er *simuliert* nur.
   status: confirmed
   route: {via: [Polish], root: Latin}
   sources:
@@ -615,6 +640,9 @@
 - uk: танцювати
   de: tanzen
   meaning: {en: to dance}
+  examples:
+    - uk: Вони *танцюють* до ранку.
+      de: Sie *tanzen* bis zum Morgen.
   status: confirmed
   route: {via: [Polish], root: French}
   sources:
@@ -626,6 +654,9 @@
 - uk: шарувати
   de: scheuern
   meaning: {en: to scrub}
+  examples:
+    - uk: Вона *шарує* підлогу щіткою.
+      de: Sie *scheuert* den Boden mit einer Bürste.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -637,6 +668,9 @@
 - uk: імпонувати
   de: imponieren
   meaning: {en: to impress}
+  examples:
+    - uk: Мені *імпонує* її спокій.
+      de: Ihre Ruhe *imponiert* mir.
   status: confirmed
   route: {via: [Polish, Russian], root: Latin}
   sources:
@@ -647,6 +681,9 @@
 - uk: фальшивий
   de: falsch
   meaning: {en: "false, fake"}
+  examples:
+    - uk: Він заплатив *фальшивими* грошима.
+      de: Er hat mit *falschem* Geld bezahlt.
   status: confirmed
   sources:
     - id: esum
@@ -657,6 +694,11 @@
   de: das Brack
   meaning: {en: lack; defective goods, de: der Mangel; der Ausschuss}
   german_meaning: {en: rejected goods, uk: відбракований товар}
+  examples:
+    - uk: Через *брак* часу ми не приїхали.
+      de: Aus Zeitmangel sind wir nicht gekommen.
+    - de: Der Händler sortiert das *Brack* aus.
+      uk: Торговець відбирає бракований товар.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -670,6 +712,11 @@
   de: die Schnate
   meaning: {en: piece, de: das Stück}
   german_meaning: {en: cut piece; cut shoot, uk: відрізок; зрізаний пагін}
+  examples:
+    - uk: Дай мені *шмат* хліба.
+      de: Gib mir ein Stück Brot.
+    - de: Im Dialekt heißt ein abgeschnittener Trieb *Schnate*.
+      uk: У діалекті зрізаний пагін називають «шнате».
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -682,6 +729,11 @@
   de: der Scherf
   meaning: {en: treasure, de: der Schatz}
   german_meaning: {en: old small coin, uk: дрібна монета}
+  examples:
+    - uk: Діти шукають *скарб* на острові.
+      de: Die Kinder suchen auf der Insel einen Schatz.
+    - de: Der Bettler bekam nur einen *Scherf*.
+      uk: Жебрак отримав лише дрібну монету.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -694,6 +746,11 @@
   de: der Lannzug
   meaning: {en: chain, de: die Kette}
   german_meaning: {en: row of chain links, uk: ряд ланок}
+  examples:
+    - uk: Собака сидить на *ланцюгу*.
+      de: Der Hund liegt an der Kette.
+    - de: Für eine Reihe von Kettengliedern vermutet man das alte Wort *Lannzug*.
+      uk: Для ряду ланок припускають давнє слово «ланцуґ».
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -706,6 +763,11 @@
   de: nippen
   meaning: {en: to wander about looking for something, de: herumstöbern}
   german_meaning: {en: to sip, uk: пити маленькими ковтками}
+  examples:
+    - uk: Кіт *нипає* по хаті.
+      de: Der Kater stöbert im Haus herum.
+    - de: Sie *nippt* an ihrem Tee.
+      uk: Вона п'є чай маленькими ковтками.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -716,6 +778,9 @@
 - uk: шпора
   de: der Sporn
   meaning: {en: spur}
+  examples:
+    - uk: Вершник дзвенить *шпорами*.
+      de: Der Reiter klirrt mit den *Sporen*.
   status: confirmed
   sources:
     - id: esum
@@ -728,6 +793,11 @@
   de: der Stoß
   meaning: {en: "stack, pile", de: der Stapel}
   german_meaning: {en: "push, blow; stack", uk: "поштовх, удар; стос"}
+  examples:
+    - uk: На столі лежить *стос* книжок.
+      de: Auf dem Tisch liegt ein Stapel Bücher.
+    - de: Er gab mir einen *Stoß* in den Rücken.
+      uk: Він штовхнув мене в спину.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -738,6 +808,9 @@
 - uk: сурогат
   de: das Surrogat
   meaning: {en: substitute}
+  examples:
+    - uk: Під час війни пили *сурогат* кави.
+      de: Im Krieg trank man ein *Surrogat* für Kaffee.
   status: confirmed
   sources:
     - id: esum
@@ -748,6 +821,11 @@
   de: der Vorteil
   meaning: {en: "trick, prank", de: der Streich}
   german_meaning: {en: advantage, uk: перевага}
+  examples:
+    - uk: Малий знову викинув *фортель*.
+      de: Der Kleine hat uns wieder einen Streich gespielt.
+    - de: Ihre Erfahrung ist ein großer *Vorteil*.
+      uk: Її досвід — велика перевага.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -759,6 +837,11 @@
   de: kehren
   meaning: {en: "to lead, to steer", de: "leiten, lenken"}
   german_meaning: {en: to turn; to sweep, uk: повертати; мести}
+  examples:
+    - uk: Вона *керує* великою фірмою.
+      de: Sie leitet eine große Firma.
+    - de: Er *kehrt* den Hof mit dem Besen.
+      uk: Він мете подвір'я мітлою.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -770,6 +853,11 @@
   de: treffen
   meaning: {en: to get somewhere; to hit, de: geraten; treffen}
   german_meaning: {en: to meet; to hit, uk: зустріти; влучити}
+  examples:
+    - uk: Як *трапити* на вокзал?
+      de: Wie komme ich zum Bahnhof?
+    - de: Der Ball *trifft* den Baum.
+      uk: М'яч влучає в дерево.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -781,6 +869,9 @@
   de: das Opfer
   meaning: {en: sacrifice}
   standard: жертва
+  examples:
+    - uk: Вони принесли богам *офіру*.
+      de: Sie brachten den Göttern ein *Opfer*.
   status: confirmed
   route: {via: [Polish], root: Latin}
   sources:
@@ -792,6 +883,9 @@
   de: das Almosen
   meaning: {en: alms}
   standard: милостиня
+  examples:
+    - uk: Жебрак просив *ялмужну* біля церкви.
+      de: Der Bettler bat vor der Kirche um *Almosen*.
   status: confirmed
   route: {via: [Polish, Czech], root: Greek}
   sources:
@@ -803,6 +897,11 @@
   de: die Visierung
   meaning: {en: "pattern, ornament", de: das Muster}
   german_meaning: {en: sketch (old word), uk: ескіз (застаріле)}
+  examples:
+    - uk: На рушнику гарний *візерунок*.
+      de: Das Handtuch hat ein schönes Muster.
+    - de: Der Maler zeigte zuerst eine *Visierung* des Altars.
+      uk: Художник спершу показав ескіз вівтаря.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -814,6 +913,9 @@
   de: rauben
   meaning: {en: to rob}
   standard: грабувати
+  examples:
+    - uk: Розбійники *рабували* золото й худобу.
+      de: Die Räuber *raubten* Gold und Vieh.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -825,6 +927,11 @@
   de: die Hebezange
   meaning: {en: pincers, de: die Kneifzange}
   german_meaning: {en: lifting tongs, uk: підіймальні кліщі}
+  examples:
+    - uk: Витягни цвях *обценьками*.
+      de: Zieh den Nagel mit der Kneifzange heraus.
+    - de: Die *Hebezange* hebt den schweren Stein.
+      uk: Підіймальні кліщі піднімають важкий камінь.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -836,6 +943,11 @@
   de: die Zigarre
   meaning: {en: cigarette, de: die Zigarette}
   german_meaning: {en: cigar, uk: сигара}
+  examples:
+    - uk: Він викурив останню *цигарку*.
+      de: Er hat die letzte Zigarette geraucht.
+    - de: Nach dem Essen raucht er eine *Zigarre*.
+      uk: Після обіду він курить сигару.
   status: confirmed
   route: {root: Spanish}
   sources:
