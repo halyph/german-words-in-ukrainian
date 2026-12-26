@@ -1,6 +1,9 @@
 - uk: мусити
   de: müssen
   meaning: {en: "must, to have to"}
+  examples:
+    - uk: Я *мушу* йти додому.
+      de: Ich *muss* nach Hause gehen.
   status: confirmed
   sources:
     - id: esum
@@ -25,6 +28,9 @@
 - uk: рятувати
   de: retten
   meaning: {en: "to save, to rescue"}
+  examples:
+    - uk: Лікарі *рятують* людям життя.
+      de: Ärzte *retten* Menschen das Leben.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -37,6 +43,9 @@
 - uk: рятунок
   de: die Rettung
   meaning: {en: rescue}
+  examples:
+    - uk: Дощ став *рятунком* для врожаю.
+      de: Der Regen war die *Rettung* für die Ernte.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -63,6 +72,11 @@
   de: hemmen
   meaning: {en: "to restrain, to calm", de: "bändigen, beruhigen"}
   german_meaning: {en: to inhibit, uk: "гальмувати, перешкоджати"}
+  examples:
+    - uk: Він ледве *гамує* свій гнів.
+      de: Er kann seinen Zorn kaum bändigen.
+    - de: Kälte *hemmt* das Wachstum der Pflanzen.
+      uk: Холод гальмує ріст рослин.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -74,6 +88,9 @@
 - uk: шпацерувати
   de: spazieren
   meaning: {en: to stroll}
+  examples:
+    - uk: У неділю ми *шпацеруємо* парком.
+      de: Am Sonntag *spazieren* wir durch den Park.
   status: confirmed
   sources:
     - id: prokopchuk-prymak
@@ -85,6 +102,11 @@
   de: kerben
   meaning: {en: "to mint, to engrave", de: prägen}
   german_meaning: {en: to notch, uk: робити зарубки}
+  examples:
+    - uk: Тут колись *карбували* монети.
+      de: Hier wurden früher Münzen geprägt.
+    - de: Er *kerbt* ein Zeichen in das Holz.
+      uk: Він вирізає знак на дереві.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -96,6 +118,9 @@
 - uk: футрувати
   de: füttern
   meaning: {en: "to line, to board up"}
+  examples:
+    - uk: Кравчиня *футрує* пальто хутром.
+      de: Die Schneiderin *füttert* den Mantel mit Pelz.
   status: confirmed
   sources:
     - id: esum
@@ -106,6 +131,9 @@
 - uk: гравірувати
   de: gravieren
   meaning: {en: to engrave}
+  examples:
+    - uk: Майстер *гравірує* ім'я на каблучці.
+      de: Der Handwerker *graviert* den Namen in den Ring.
   status: confirmed
   route: {root: Dutch}
   sources:
@@ -172,6 +200,11 @@
   de: studieren
   meaning: {en: to study closely, de: gründlich studieren}
   german_meaning: {en: to be at university, uk: навчатися у виші}
+  examples:
+    - uk: Вона годинами *штудіює* старі мапи.
+      de: Sie *studiert* stundenlang alte Landkarten.
+    - de: Mein Bruder *studiert* in Berlin.
+      uk: Мій брат навчається в Берліні.
   status: confirmed
   sources:
     - id: lutsenko-2024
@@ -179,6 +212,9 @@
 - uk: регулювати
   de: regulieren
   meaning: {en: to regulate}
+  examples:
+    - uk: Цей клапан *регулює* тиск води.
+      de: Dieses Ventil *reguliert* den Wasserdruck.
   status: confirmed
   route: {root: Latin}
   sources:
@@ -190,6 +226,9 @@
 - uk: хвиля
   de: die Welle
   meaning: {en: "wave; moment"}
+  examples:
+    - uk: Висока *хвиля* накрила човен.
+      de: Eine hohe *Welle* überrollte das Boot.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -205,6 +244,9 @@
 - uk: рентген
   de: das Röntgen
   meaning: {en: X-ray}
+  examples:
+    - uk: Лікар направив мене на *рентген*.
+      de: Der Arzt hat mich zum *Röntgen* geschickt.
   status: confirmed
   sources:
     - id: esum
@@ -219,6 +261,9 @@
 - uk: скорбут
   de: der Skorbut
   meaning: {en: scurvy}
+  examples:
+    - uk: Моряки часто хворіли на *скорбут*.
+      de: Seeleute litten oft an *Skorbut*.
   status: confirmed
   sources:
     - id: esum
@@ -267,6 +312,11 @@
   de: das Leintuch
   meaning: {en: large sack, de: der große Sack}
   german_meaning: {en: bed sheet, uk: простирадло}
+  examples:
+    - uk: Він приніс *лантух* картоплі.
+      de: Er brachte einen großen Sack Kartoffeln.
+    - de: Auf dem Bett liegt ein sauberes *Leintuch*.
+      uk: На ліжку лежить чисте простирадло.
   status: confirmed
   sources:
     - id: esum
@@ -277,6 +327,9 @@
 - uk: рама
   de: der Rahmen
   meaning: {en: frame}
+  examples:
+    - uk: Фото висить у дерев'яній *рамі*.
+      de: Das Foto hängt in einem *Rahmen* aus Holz.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -289,6 +342,11 @@
   de: der Riss
   meaning: {en: "line, trait", de: "der Strich, der Charakterzug"}
   german_meaning: {en: "crack, tear", uk: "тріщина, розрив"}
+  examples:
+    - uk: Чесність — його найкраща *риса*.
+      de: Ehrlichkeit ist sein bester Charakterzug.
+    - de: In der Wand ist ein *Riss*.
+      uk: У стіні тріщина.
   status: confirmed
   sources:
     - id: besters-dilger-2002
@@ -365,6 +423,11 @@
   de: wert
   meaning: {en: it is worth, de: es lohnt sich}
   german_meaning: {en: worth, uk: вартий}
+  examples:
+    - uk: Цей фільм *варто* подивитися.
+      de: Es lohnt sich, diesen Film zu sehen.
+    - de: Das Bild ist tausend Euro *wert*.
+      uk: Картина варта тисячу євро.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -376,6 +439,9 @@
 - uk: вібрувати
   de: vibrieren
   meaning: {en: to vibrate}
+  examples:
+    - uk: Телефон *вібрує* в кишені.
+      de: Das Handy *vibriert* in der Tasche.
   status: confirmed
   route: {root: Latin}
   sources:
@@ -387,6 +453,9 @@
 - uk: імпульс
   de: der Impuls
   meaning: {en: impulse}
+  examples:
+    - uk: Ця зустріч дала мені новий *імпульс*.
+      de: Dieses Treffen gab mir einen neuen *Impuls*.
   status: confirmed
   route: {root: Latin}
   sources:
@@ -398,6 +467,9 @@
 - uk: інстинкт
   de: der Instinkt
   meaning: {en: instinct}
+  examples:
+    - uk: "*Інстинкт* веде птахів на південь."
+      de: Der *Instinkt* führt die Vögel nach Süden.
   status: confirmed
   route: {root: Latin}
   sources:
@@ -409,6 +481,9 @@
 - uk: серія
   de: die Serie
   meaning: {en: series}
+  examples:
+    - uk: Учені провели *серію* дослідів.
+      de: Die Forscher machten eine *Serie* von Versuchen.
   status: confirmed
   route: {root: Latin}
   sources:
@@ -442,6 +517,9 @@
 - uk: такт
   de: der Takt
   meaning: {en: "tact; beat, bar"}
+  examples:
+    - uk: Усі плескали в *такт* музиці.
+      de: Alle klatschten im *Takt* der Musik.
   status: confirmed
   route: {root: Latin}
   sources:
@@ -453,6 +531,9 @@
 - uk: ціль
   de: das Ziel
   meaning: {en: "target, aim"}
+  examples:
+    - uk: Стріла влучила в *ціль*.
+      de: Der Pfeil traf das *Ziel*.
   status: confirmed
   sources:
     - id: esum
@@ -462,6 +543,9 @@
 - uk: нуль
   de: die Null
   meaning: {en: zero}
+  examples:
+    - uk: Цей номер починається з *нуля*.
+      de: Diese Nummer beginnt mit einer *Null*.
   status: confirmed
   route: {root: Latin}
   sources:
@@ -472,6 +556,9 @@
 - uk: бойкот
   de: der Boykott
   meaning: {en: boycott}
+  examples:
+    - uk: Покупці оголосили *бойкот* магазину.
+      de: Die Kunden riefen zum *Boykott* des Geschäfts auf.
   status: confirmed
   route: {root: English}
   sources:
@@ -483,6 +570,9 @@
 - uk: путч
   de: der Putsch
   meaning: {en: coup}
+  examples:
+    - uk: Після *путчу* генерал утік за кордон.
+      de: Nach dem *Putsch* floh der General ins Ausland.
   status: confirmed
   sources:
     - id: esum
@@ -493,6 +583,11 @@
   de: treffen
   meaning: {en: "to hit; to come upon", de: "treffen (ein Ziel), geraten"}
   german_meaning: {en: "to meet; to hit", uk: "зустрічати; влучати"}
+  examples:
+    - uk: Він *трафив* просто в ціль.
+      de: Er hat genau ins Ziel getroffen.
+    - de: Ich *treffe* heute meine Freundin.
+      uk: Сьогодні я зустрічаюся з подругою.
   status: confirmed
   sources:
     - id: esum
@@ -502,6 +597,9 @@
 - uk: оригінальний
   de: originell
   meaning: {en: "original, unusual"}
+  examples:
+    - uk: У неї завжди *оригінальні* ідеї.
+      de: Sie hat immer *originelle* Ideen.
   status: confirmed
   route: {root: Latin}
   sources:
@@ -513,6 +611,9 @@
 - uk: продуктивний
   de: produktiv
   meaning: {en: productive}
+  examples:
+    - uk: Сьогодні був *продуктивний* день.
+      de: Heute war ein *produktiver* Tag.
   status: confirmed
   route: {via: [Polish, Russian], root: Latin}
   sources:
