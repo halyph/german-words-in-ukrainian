@@ -1,6 +1,6 @@
 # German words in Ukrainian
 
-Дах – das Dach. More than 1,100 Ukrainian words said to come from German, each with its meaning and sources. Doubtful ones are marked, with the reason. [The site](https://halyph.github.io/german-words-in-ukrainian/) is in English, Ukrainian and German.
+Дах – das Dach. More than 1,000 Ukrainian words said to come from German, each with its meaning and sources. Doubtful ones are marked, with the reason. [The site](https://halyph.github.io/german-words-in-ukrainian/) is in English, Ukrainian and German.
 
 ## Edit a word
 
