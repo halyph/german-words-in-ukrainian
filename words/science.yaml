@@ -65,6 +65,37 @@
       says: "запозичення з німецької мови"
     - id: wiktionary
 
+- uk: поліклініка
+  de: die Poliklinik
+  meaning: {en: outpatient clinic}
+  status: unreliable
+  reason: sources-disagree
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/поліклініка"
+      says: "запозичення з французької або німецької мови"
+
+- uk: нерв
+  de: der Nerv
+  meaning: {en: nerve}
+  status: unreliable
+  reason: sources-disagree
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/нерв"
+      says: "запозичення з німецької або французької мови"
+
+- uk: газ
+  de: das Gas
+  meaning: {en: gas}
+  status: unreliable
+  reason: sources-disagree
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/газ"
+      says: "запозичення з німецької, французької або голландської мови"
+
 - uk: ботаніка
   de: die Botanik
   meaning: {en: botany}

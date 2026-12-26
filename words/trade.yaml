@@ -166,6 +166,37 @@
     - id: encyclopedia
     - id: blog-glossary
 
+- uk: банк
+  de: die Bank
+  meaning: {en: bank}
+  status: unreliable
+  reason: sources-disagree
+  route: {root: Italian}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/банк"
+      says: "запозичення з німецької або французької мови"
+
+- uk: гарантія
+  de: die Garantie
+  meaning: {en: guarantee}
+  status: unreliable
+  reason: sources-disagree
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/гарантія"
+      says: "запозичення з німецької або французької мови"
+
+- uk: мануфактура
+  de: die Manufaktur
+  meaning: {en: manufactory}
+  status: unreliable
+  reason: sources-disagree
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/мануфактура"
+      says: "запозичення з німецької або французької мови"
+
 - uk: вага
   de: die Waage
   meaning: {en: "weight, scales"}

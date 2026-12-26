@@ -101,6 +101,68 @@
     - id: lutsenko-2024
     - id: blog-glossary
 
+- uk: група
+  de: die Gruppe
+  meaning: {en: group}
+  status: unreliable
+  reason: sources-disagree
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/група"
+      says: "запозичення з французької або німецької мови"
+    - id: besters-dilger-2002
+
+- uk: міграція
+  de: die Migration
+  meaning: {en: migration}
+  status: unreliable
+  reason: sources-disagree
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/міграція"
+      says: "запозичення з німецької або французької мови"
+
+- uk: імміграція
+  de: die Immigration
+  meaning: {en: immigration}
+  status: unreliable
+  reason: sources-disagree
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/імміграція"
+      says: "запозичення з французької чи німецької мови"
+
+- uk: скандал
+  de: der Skandal
+  meaning: {en: scandal}
+  status: unreliable
+  reason: sources-disagree
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/скандал"
+      says: "запозичення з німецької або французької мови"
+
+- uk: каста
+  de: die Kaste
+  meaning: {en: caste}
+  status: unreliable
+  reason: sources-disagree
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/каста"
+      says: "через німецьку або французьку мову … запозичено з португальської"
+
+- uk: зал
+  de: der Saal
+  meaning: {en: hall}
+  status: unreliable
+  reason: sources-disagree
+  route: {via: [Russian, Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/зал"
+      says: "запозичене з німецької або французької мови"
+
 - uk: арешт
   de: der Arrest
   meaning: {en: "arrest, detention"}

@@ -323,6 +323,38 @@
       says: "очевидно, запозичення з російської мови"
     - id: encyclopedia
 
+- uk: вагон
+  de: der Waggon
+  meaning: {en: railway carriage}
+  status: unreliable
+  reason: sources-disagree
+  route: {via: [Russian], root: English}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/вагон"
+      says: "запозичено через російську мову з німецької або французької"
+    - id: besters-dilger-2002
+
+- uk: комбінат
+  de: das Kombinat
+  meaning: {en: industrial complex}
+  status: unreliable
+  reason: sources-disagree
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/комбінат"
+      says: "запозичення з німецької або французької мови"
+
+- uk: контакт
+  de: der Kontakt
+  meaning: {en: contact}
+  status: unreliable
+  reason: sources-disagree
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/контакт"
+      says: "запозичення з німецької або французької мови"
+
 - uk: цанга
   de: die Zange
   meaning: {en: collet, de: die Spannzange}
