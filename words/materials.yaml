@@ -1,6 +1,9 @@
 - uk: шахта
   de: der Schacht
   meaning: {en: "mine, shaft"}
+  examples:
+    - uk: Мій дід працював у *шахті*.
+      de: Mein Großvater arbeitete im *Schacht*.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -15,6 +18,9 @@
 - uk: штольня
   de: der Stollen
   meaning: {en: "adit, tunnel"}
+  examples:
+    - uk: Туристи заходять у стару *штольню*.
+      de: Die Touristen gehen in einen alten *Stollen*.
   status: confirmed
   sources:
     - id: esum
@@ -27,6 +33,11 @@
   de: die Strecke
   meaning: {en: mine gallery, de: die Strecke (Bergbau)}
   german_meaning: {en: "route, distance", uk: "відстань, маршрут"}
+  examples:
+    - uk: Вагонетки їдуть вузьким *штреком*.
+      de: Die Loren fahren durch die schmale Strecke im Bergwerk.
+    - de: Die *Strecke* von Wien nach Berlin ist lang.
+      uk: Відстань від Відня до Берліна велика.
   status: confirmed
   sources:
     - id: esum
@@ -37,6 +48,9 @@
 - uk: квершлаг
   de: der Querschlag
   meaning: {en: cross-cut (mining)}
+  examples:
+    - uk: "*Квершлаг* з'єднує два пласти вугілля."
+      de: Der *Querschlag* verbindet zwei Kohleflöze.
   status: confirmed
   sources:
     - id: encyclopedia
@@ -44,6 +58,9 @@
 - uk: "штейгер, штайгер"
   de: der Steiger
   meaning: {en: mine foreman}
+  examples:
+    - uk: "*Штейгер* спустився з шахтарями під землю."
+      de: Der *Steiger* fuhr mit den Bergleuten unter Tage.
   status: confirmed
   sources:
     - id: esum
@@ -54,6 +71,9 @@
 - uk: маркшейдер
   de: der Markscheider
   meaning: {en: mine surveyor}
+  examples:
+    - uk: "*Маркшейдер* складає карту шахти."
+      de: Der *Markscheider* zeichnet die Karte des Bergwerks.
   status: confirmed
   sources:
     - id: esum
@@ -65,6 +85,11 @@
   de: die Schwelle
   meaning: {en: channel beam, de: der U-Träger}
   german_meaning: {en: "threshold, sleeper", uk: "поріг, шпала"}
+  examples:
+    - uk: Дах гаража тримається на *швелерах*.
+      de: Das Dach der Garage liegt auf U-Trägern.
+    - de: Er stolperte über die *Schwelle*.
+      uk: Він спіткнувся об поріг.
   status: confirmed
   sources:
     - id: encyclopedia
@@ -114,6 +139,9 @@
 - uk: сталь
   de: der Stahl
   meaning: {en: steel}
+  examples:
+    - uk: Цей міст зроблений зі *сталі*.
+      de: Diese Brücke ist aus *Stahl*.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -126,6 +154,9 @@
 - uk: цинк
   de: das Zink
   meaning: {en: zinc}
+  examples:
+    - uk: Відро покрите шаром *цинку*.
+      de: Der Eimer hat eine Schicht aus *Zink*.
   status: confirmed
   sources:
     - id: esum
@@ -136,6 +167,9 @@
 - uk: кварц
   de: der Quarz
   meaning: {en: quartz}
+  examples:
+    - uk: У піску багато *кварцу*.
+      de: Im Sand ist viel *Quarz*.
   status: confirmed
   sources:
     - id: esum
@@ -146,6 +180,9 @@
 - uk: кобальт
   de: das Kobalt
   meaning: {en: cobalt}
+  examples:
+    - uk: "*Кобальт* фарбує скло в синій колір."
+      de: "*Kobalt* färbt Glas blau."
   status: confirmed
   route: {root: Latin}
   sources:
@@ -185,6 +222,9 @@
 - uk: гіпс
   de: der Gips
   meaning: {en: plaster}
+  examples:
+    - uk: Нога в нього ще в *гіпсі*.
+      de: Sein Bein ist noch in *Gips*.
   status: confirmed
   route: {root: Greek}
   sources:
@@ -196,6 +236,9 @@
 - uk: мергель
   de: der Mergel
   meaning: {en: marl}
+  examples:
+    - uk: Із *мергелю* виробляють цемент.
+      de: Aus *Mergel* macht man Zement.
   status: confirmed
   route: {root: Latin}
   sources:
@@ -207,6 +250,9 @@
 - uk: глянець
   de: der Glanz
   meaning: {en: gloss}
+  examples:
+    - uk: Після полірування підлога має *глянець*.
+      de: Nach dem Polieren hat der Boden *Glanz*.
   status: confirmed
   sources:
     - id: esum
@@ -217,6 +263,9 @@
 - uk: бурштин
   de: der Bernstein
   meaning: {en: amber}
+  examples:
+    - uk: Вона знайшла на пляжі шматочок *бурштину*.
+      de: Sie hat am Strand ein Stück *Bernstein* gefunden.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -228,6 +277,9 @@
 - uk: крейда
   de: die Kreide
   meaning: {en: chalk}
+  examples:
+    - uk: Учитель пише білою *крейдою*.
+      de: Der Lehrer schreibt mit weißer *Kreide*.
   status: confirmed
   route: {via: [Polish], root: Latin}
   sources:
@@ -285,6 +337,9 @@
 - uk: аквамарин
   de: der Aquamarin
   meaning: {en: aquamarine}
+  examples:
+    - uk: У персні блищить блакитний *аквамарин*.
+      de: Im Ring glänzt ein blauer *Aquamarin*.
   status: confirmed
   route: {root: Latin}
   sources:
@@ -296,6 +351,9 @@
 - uk: вольфрам
   de: das Wolfram
   meaning: {en: tungsten}
+  examples:
+    - uk: "*Вольфрам* плавиться за дуже високої температури."
+      de: "*Wolfram* schmilzt erst bei sehr hoher Temperatur."
   status: confirmed
   sources:
     - id: esum
@@ -306,6 +364,9 @@
 - uk: гліцерин
   de: das Glyzerin
   meaning: {en: glycerine}
+  examples:
+    - uk: У цьому кремі для рук є *гліцерин*.
+      de: In dieser Handcreme ist *Glyzerin*.
   status: confirmed
   route: {root: Greek}
   sources:
@@ -318,6 +379,11 @@
   de: das Manganerz
   meaning: {en: manganese, de: das Mangan}
   german_meaning: {en: manganese ore, uk: марганцева руда}
+  examples:
+    - uk: "*Марганець* робить сталь твердішою."
+      de: Mangan macht Stahl härter.
+    - de: In dieser Grube fördert man *Manganerz*.
+      uk: У цій шахті видобувають марганцеву руду.
   status: confirmed
   route: {via: [Russian]}
   sources:
@@ -329,6 +395,9 @@
 - uk: нікель
   de: der Nickel
   meaning: {en: nickel}
+  examples:
+    - uk: У неї алергія на *нікель*.
+      de: Sie ist gegen *Nickel* allergisch.
   status: confirmed
   sources:
     - id: esum
@@ -339,6 +408,9 @@
 - uk: циркон
   de: der Zirkon
   meaning: {en: zircon}
+  examples:
+    - uk: "*Циркон* схожий на діамант."
+      de: Der *Zirkon* sieht einem Diamanten ähnlich.
   status: confirmed
   route: {root: Arabic}
   sources:
@@ -350,6 +422,9 @@
 - uk: туш
   de: die Tusche
   meaning: {en: Indian ink}
+  examples:
+    - uk: Вона малює чорною *тушшю*.
+      de: Sie zeichnet mit schwarzer *Tusche*.
   status: confirmed
   route: {root: Arabic}
   sources:
@@ -361,6 +436,9 @@
 - uk: полімер
   de: das Polymer
   meaning: {en: polymer}
+  examples:
+    - uk: Пластик складається з *полімерів*.
+      de: Plastik besteht aus *Polymeren*.
   status: confirmed
   sources:
     - id: esum
