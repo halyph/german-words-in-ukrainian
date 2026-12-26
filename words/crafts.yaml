@@ -1,6 +1,9 @@
 - uk: цегла
   de: der Ziegel
   meaning: {en: brick}
+  examples:
+    - uk: Цей будинок збудований із червоної *цегли*.
+      de: Dieses Haus ist aus roten *Ziegeln* gebaut.
   status: confirmed
   route: {root: Latin}
   sources:
@@ -14,6 +17,9 @@
 - uk: "цегельня, цеглярня"
   de: die Ziegelei
   meaning: {en: brickworks}
+  examples:
+    - uk: Мій дядько працював на *цегельні*.
+      de: Mein Onkel arbeitete in einer *Ziegelei*.
   status: confirmed
   route: {root: Latin}
   sources:
@@ -25,6 +31,9 @@
 - uk: цемент
   de: der Zement
   meaning: {en: cement}
+  examples:
+    - uk: Змішай *цемент* із піском і водою.
+      de: Misch den *Zement* mit Sand und Wasser.
   status: confirmed
   sources:
     - id: esum
@@ -35,6 +44,9 @@
 - uk: муляр
   de: der Maurer
   meaning: {en: bricklayer}
+  examples:
+    - uk: "*Муляр* кладе цеглу рівними рядами."
+      de: Der *Maurer* legt die Ziegel in geraden Reihen.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -48,6 +60,9 @@
 - uk: мур
   de: die Mauer
   meaning: {en: stone wall}
+  examples:
+    - uk: Старе місто оточене високим *муром*.
+      de: Die Altstadt ist von einer hohen *Mauer* umgeben.
   status: confirmed
   route: {via: [Polish], root: Latin}
   sources:
@@ -60,6 +75,9 @@
 - uk: маляр
   de: der Maler
   meaning: {en: house painter}
+  examples:
+    - uk: Завтра прийде *маляр* і пофарбує стіни.
+      de: Morgen kommt der *Maler* und streicht die Wände.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -73,6 +91,9 @@
 - uk: малювати
   de: malen
   meaning: {en: "to draw, to paint"}
+  examples:
+    - uk: Моя донька *малює* коня.
+      de: Meine Tochter *malt* ein Pferd.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -85,6 +106,9 @@
 - uk: фарба
   de: die Farbe
   meaning: {en: "paint, colour"}
+  examples:
+    - uk: Ця *фарба* швидко сохне.
+      de: Diese *Farbe* trocknet schnell.
   status: confirmed
   sources:
     - id: esum
@@ -98,6 +122,9 @@
 - uk: барва
   de: die Farbe
   meaning: {en: colour}
+  examples:
+    - uk: Восени ліс грає всіма *барвами*.
+      de: Im Herbst leuchtet der Wald in allen *Farben*.
   status: confirmed
   route: {via: [Polish, Slovak]}
   sources:
@@ -110,6 +137,9 @@
 - uk: слюсар
   de: der Schlosser
   meaning: {en: "metalworker, fitter"}
+  examples:
+    - uk: "*Слюсар* замінив замок у дверях."
+      de: Der *Schlosser* hat das Türschloss ausgetauscht.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -124,6 +154,9 @@
 - uk: майстер
   de: der Meister
   meaning: {en: "master, craftsman"}
+  examples:
+    - uk: Учень уважно слухає *майстра*.
+      de: Der Lehrling hört dem *Meister* gut zu.
   status: confirmed
   route: {root: Latin}
   sources:
@@ -139,6 +172,11 @@
   de: die Werkstatt
   meaning: {en: "machine tool, workbench", de: "die Werkzeugmaschine, die Werkbank"}
   german_meaning: {en: workshop, uk: майстерня}
+  examples:
+    - uk: Цей *верстат* ріже метал.
+      de: Diese Werkzeugmaschine schneidet Metall.
+    - de: Das Auto steht in der *Werkstatt*.
+      uk: Автомобіль стоїть у майстерні.
   status: confirmed
   sources:
     - id: esum
@@ -153,6 +191,9 @@
 - uk: дріт
   de: der Draht
   meaning: {en: wire}
+  examples:
+    - uk: Паркан зроблений із *дроту*.
+      de: Der Zaun ist aus *Draht*.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -167,6 +208,9 @@
 - uk: бляха
   de: das Blech
   meaning: {en: sheet metal}
+  examples:
+    - uk: Дах накрили *бляхою*.
+      de: Das Dach wurde mit *Blech* gedeckt.
   status: confirmed
   sources:
     - id: esum
@@ -178,6 +222,9 @@
 - uk: бляшаний
   de: blechern
   meaning: {en: made of sheet metal}
+  examples:
+    - uk: Дощ гучно стукає у *бляшане* відро.
+      de: Der Regen trommelt laut auf den *blechernen* Eimer.
   status: confirmed
   sources:
     - id: esum
@@ -188,6 +235,9 @@
 - uk: шруб
   de: die Schraube
   meaning: {en: screw}
+  examples:
+    - uk: Затягни цей *шруб* міцніше.
+      de: Zieh diese *Schraube* fester an.
   status: confirmed
   route: {root: Arabic}
   sources:
@@ -200,6 +250,11 @@
   de: das Gewinde
   meaning: {en: "screw, propeller", de: "die Schraube, der Propeller"}
   german_meaning: {en: thread of a screw, uk: різьба}
+  examples:
+    - uk: У лівому крилі бракує одного *гвинта*.
+      de: Im linken Flügel fehlt eine Schraube.
+    - de: Das *Gewinde* der Schraube ist kaputt.
+      uk: Різьба на шурупі зіпсована.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -213,6 +268,11 @@
   de: die Scheibe
   meaning: {en: "washer, puck", de: "die Unterlegscheibe, der Puck"}
   german_meaning: {en: "disc, slice, pane", uk: "диск, скибка, шибка"}
+  examples:
+    - uk: Поклади *шайбу* під гайку.
+      de: Leg eine Unterlegscheibe unter die Mutter.
+    - de: Er schneidet die Gurke in dünne *Scheiben*.
+      uk: Він ріже огірок тонкими скибками.
   status: confirmed
   sources:
     - id: esum
@@ -225,6 +285,11 @@
   de: die Schiene
   meaning: {en: "tyre; splint", de: "der Reifen, die Schiene (Medizin)"}
   german_meaning: {en: rail, uk: рейка}
+  examples:
+    - uk: Ліва передня *шина* спустила.
+      de: Der linke Vorderreifen ist platt.
+    - de: Der Zug fährt auf *Schienen*.
+      uk: Поїзд їде рейками.
   status: confirmed
   sources:
     - id: esum
@@ -236,6 +301,9 @@
 - uk: гак
   de: der Haken
   meaning: {en: hook}
+  examples:
+    - uk: Повісь куртку на *гак*.
+      de: Häng die Jacke an den *Haken*.
   status: confirmed
   route: {via: [Russian]}
   sources:
@@ -250,6 +318,9 @@
 - uk: шліфувати
   de: schleifen
   meaning: {en: "to grind, to polish"}
+  examples:
+    - uk: Ювелір *шліфує* коштовний камінь.
+      de: Der Juwelier *schleift* den Edelstein.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -262,6 +333,9 @@
 - uk: рихтувати
   de: richten
   meaning: {en: "to straighten, to prepare"}
+  examples:
+    - uk: Він *рихтує* погнутий цвях молотком.
+      de: Er *richtet* den krummen Nagel mit dem Hammer.
   status: confirmed
   sources:
     - id: esum
@@ -273,6 +347,9 @@
 - uk: рашпіль
   de: die Raspel
   meaning: {en: rasp}
+  examples:
+    - uk: Столяр обробляє дерево *рашпілем*.
+      de: Der Tischler bearbeitet das Holz mit der *Raspel*.
   status: confirmed
   sources:
     - id: esum
@@ -284,6 +361,9 @@
 - uk: рубанок
   de: die Raubank
   meaning: {en: hand plane}
+  examples:
+    - uk: Він вирівняв дошку *рубанком*.
+      de: Er hat das Brett mit der *Raubank* geglättet.
   status: confirmed
   sources:
     - id: esum
@@ -295,6 +375,9 @@
 - uk: фуганок
   de: die Fugebank
   meaning: {en: jointer plane}
+  examples:
+    - uk: "*Фуганок* довший за звичайний рубанок."
+      de: Die *Fugebank* ist länger als ein normaler Hobel.
   status: confirmed
   sources:
     - id: esum
@@ -305,6 +388,9 @@
 - uk: лобзик
   de: die Laubsäge
   meaning: {en: "fretsaw, jigsaw"}
+  examples:
+    - uk: Діти випилюють зірки *лобзиком*.
+      de: Die Kinder sägen mit der *Laubsäge* Sterne aus.
   status: confirmed
   sources:
     - id: esum
@@ -315,6 +401,9 @@
 - uk: струбцина
   de: die Schraubzwinge
   meaning: {en: clamp}
+  examples:
+    - uk: Стисни склеєні дошки *струбциною*.
+      de: Drück die geleimten Bretter mit einer *Schraubzwinge* zusammen.
   status: confirmed
   route: {via: [Russian]}
   sources:
@@ -359,6 +448,11 @@
   de: die Zange
   meaning: {en: collet, de: die Spannzange}
   german_meaning: {en: pliers, uk: "щипці, кліщі"}
+  examples:
+    - uk: "*Цанга* міцно тримає свердло."
+      de: Die Spannzange hält den Bohrer fest.
+    - de: Er biegt den Draht mit der *Zange*.
+      uk: Він гне дріт щипцями.
   status: confirmed
   sources:
     - id: encyclopedia
@@ -366,6 +460,9 @@
 - uk: шабер
   de: der Schaber
   meaning: {en: scraper}
+  examples:
+    - uk: Майстер знімає стару фарбу *шабером*.
+      de: Der Handwerker kratzt die alte Farbe mit dem *Schaber* ab.
   status: confirmed
   sources:
     - id: esum
@@ -376,6 +473,9 @@
 - uk: шпатель
   de: der Spatel
   meaning: {en: "spatula, filling knife"}
+  examples:
+    - uk: Розрівняй шпаклівку *шпателем*.
+      de: Streich die Spachtelmasse mit dem *Spatel* glatt.
   status: confirmed
   route: {root: Italian}
   sources:
@@ -387,6 +487,9 @@
 - uk: штихель
   de: der Stichel
   meaning: {en: engraver's burin}
+  examples:
+    - uk: Гравер ріже метал тонким *штихелем*.
+      de: Der Graveur schneidet das Metall mit einem feinen *Stichel*.
   status: confirmed
   sources:
     - id: esum
@@ -397,6 +500,9 @@
 - uk: шліц
   de: der Schlitz
   meaning: {en: "slot; vent in clothes"}
+  examples:
+    - uk: Спідниця має ззаду *шліц*.
+      de: Der Rock hat hinten einen *Schlitz*.
   status: confirmed
   sources:
     - id: lutsenko-2024
@@ -405,6 +511,9 @@
 - uk: шпиндель
   de: die Spindel
   meaning: {en: spindle}
+  examples:
+    - uk: "*Шпиндель* обертається дуже швидко."
+      de: Die *Spindel* dreht sich sehr schnell.
   status: confirmed
   sources:
     - id: esum
@@ -416,6 +525,9 @@
 - uk: цапфа
   de: der Zapfen
   meaning: {en: "trunnion, pivot"}
+  examples:
+    - uk: Міст обертається на сталевій *цапфі*.
+      de: Die Brücke dreht sich auf einem *Zapfen* aus Stahl.
   status: confirmed
   sources:
     - id: lutsenko-2024
