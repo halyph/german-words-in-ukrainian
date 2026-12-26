@@ -1,6 +1,9 @@
 - uk: арфа
   de: die Harfe
   meaning: {en: harp}
+  examples:
+    - uk: Вона грає на *арфі* в оркестрі.
+      de: Sie spielt *Harfe* im Orchester.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -13,6 +16,9 @@
 - uk: лютня
   de: die Laute
   meaning: {en: lute}
+  examples:
+    - uk: Співак грав на *лютні*.
+      de: Der Sänger spielte auf der *Laute*.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -35,6 +41,9 @@
 - uk: цитра
   de: die Zither
   meaning: {en: zither}
+  examples:
+    - uk: У тірольській музиці часто звучить *цитра*.
+      de: In der Tiroler Musik hört man oft die *Zither*.
   status: confirmed
   route: {root: Greek}
   sources:
@@ -47,6 +56,9 @@
 - uk: валторна
   de: das Waldhorn
   meaning: {en: French horn}
+  examples:
+    - uk: Мій брат учиться грати на *валторні*.
+      de: Mein Bruder lernt *Waldhorn*.
   status: confirmed
   route: {via: [Polish, Russian]}
   sources:
@@ -69,6 +81,9 @@
 - uk: балетмейстер
   de: der Ballettmeister
   meaning: {en: choreographer}
+  examples:
+    - uk: "*Балетмейстер* показує танцівникам нові рухи."
+      de: Der *Ballettmeister* zeigt den Tänzern neue Schritte.
   status: confirmed
   sources:
     - id: lutsenko-2024
@@ -76,6 +91,9 @@
 - uk: шлягер
   de: der Schlager
   meaning: {en: hit song}
+  examples:
+    - uk: Цей *шлягер* знала вся країна.
+      de: Diesen *Schlager* kannte das ganze Land.
   status: confirmed
   sources:
     - id: encyclopedia
@@ -166,6 +184,9 @@
 - uk: мольберт
   de: das Malbrett
   meaning: {en: easel}
+  examples:
+    - uk: Художниця поставила *мольберт* біля вікна.
+      de: Die Malerin stellte die Staffelei ans Fenster.
   status: confirmed
   sources:
     - id: esum
@@ -180,6 +201,9 @@
 - uk: феєрверк
   de: das Feuerwerk
   meaning: {en: fireworks}
+  examples:
+    - uk: Опівночі почався *феєрверк*.
+      de: Um Mitternacht begann das *Feuerwerk*.
   status: confirmed
   sources:
     - id: esum
@@ -191,6 +215,9 @@
 - uk: туз
   de: das Daus
   meaning: {en: ace}
+  examples:
+    - uk: У мене на руках два *тузи*.
+      de: Ich habe zwei Asse auf der Hand.
   status: confirmed
   route: {via: [Polish], root: French}
   sources:
@@ -206,6 +233,9 @@
 - uk: цейтнот
   de: die Zeitnot
   meaning: {en: time trouble (chess)}
+  examples:
+    - uk: Шахістка помилилася через *цейтнот*.
+      de: Die Schachspielerin machte in *Zeitnot* einen Fehler.
   status: confirmed
   sources:
     - id: esum
@@ -218,6 +248,11 @@
   de: das Endspiel
   meaning: {en: endgame (chess), de: das Endspiel (Schach)}
   german_meaning: {en: also the final of a tournament, uk: фінал}
+  examples:
+    - uk: В *ендшпілі* в нього лишилися король і пішак.
+      de: Am Ende der Schachpartie hatte er noch König und Bauer.
+    - de: Im *Endspiel* gewann unsere Mannschaft.
+      uk: У фіналі перемогла наша команда.
   status: confirmed
   sources:
     - id: encyclopedia
@@ -226,6 +261,9 @@
 - uk: гросмейстер
   de: der Großmeister
   meaning: {en: grandmaster}
+  examples:
+    - uk: У п'ятнадцять років вона стала *гросмейстером*.
+      de: Mit fünfzehn Jahren wurde sie *Großmeisterin*.
   status: confirmed
   route: {via: [Russian]}
   sources:
@@ -237,6 +275,9 @@
 - uk: кегельбан
   de: die Kegelbahn
   meaning: {en: bowling alley}
+  examples:
+    - uk: У підвалі ресторану є *кегельбан*.
+      de: Im Keller des Restaurants gibt es eine *Kegelbahn*.
   status: confirmed
   sources:
     - id: encyclopedia
@@ -278,6 +319,9 @@
 - uk: епос
   de: das Epos
   meaning: {en: epic}
+  examples:
+    - uk: Цей *епос* розповідає про давніх героїв.
+      de: Dieses *Epos* erzählt von alten Helden.
   status: confirmed
   route: {root: Latin}
   sources:
@@ -289,6 +333,9 @@
 - uk: культура
   de: die Kultur
   meaning: {en: culture}
+  examples:
+    - uk: Мене цікавить *культура* Японії.
+      de: Mich interessiert die *Kultur* Japans.
   status: confirmed
   route: {root: Latin}
   sources:
@@ -300,6 +347,9 @@
 - uk: лейтмотив
   de: das Leitmotiv
   meaning: {en: leitmotif}
+  examples:
+    - uk: Самотність — *лейтмотив* цього роману.
+      de: Einsamkeit ist das *Leitmotiv* dieses Romans.
   status: confirmed
   sources:
     - id: esum
@@ -310,6 +360,9 @@
 - uk: обертон
   de: der Oberton
   meaning: {en: overtone}
+  examples:
+    - uk: Скрипаль чує кожен *обертон*.
+      de: Der Geiger hört jeden *Oberton*.
   status: confirmed
   sources:
     - id: esum
@@ -321,6 +374,11 @@
   de: die Pause
   meaning: {en: pause, de: "die Pause (Musik), das Schweigen"}
   german_meaning: {en: "break, pause", uk: перерва}
+  examples:
+    - uk: Актор зробив довгу *паузу*.
+      de: Der Schauspieler schwieg eine Weile.
+    - de: In der *Pause* essen die Schüler ihr Brot.
+      uk: На перерві учні їдять свої бутерброди.
   status: confirmed
   route: {root: Greek}
   sources:
@@ -332,6 +390,9 @@
 - uk: портрет
   de: das Porträt
   meaning: {en: portrait}
+  examples:
+    - uk: На стіні висить *портрет* моєї бабусі.
+      de: An der Wand hängt ein *Porträt* meiner Oma.
   status: confirmed
   route: {root: Latin}
   sources:
@@ -343,6 +404,9 @@
 - uk: секстет
   de: das Sextett
   meaning: {en: sextet}
+  examples:
+    - uk: "*Секстет* грав без диригента."
+      de: Das *Sextett* spielte ohne Dirigenten.
   status: confirmed
   route: {root: Italian}
   sources:
@@ -354,6 +418,9 @@
 - uk: септет
   de: das Septett
   meaning: {en: septet}
+  examples:
+    - uk: У *септеті* грають семеро музикантів.
+      de: In einem *Septett* spielen sieben Musiker.
   status: confirmed
   sources:
     - id: esum
@@ -364,6 +431,9 @@
 - uk: туба
   de: die Tuba
   meaning: {en: tuba}
+  examples:
+    - uk: "*Туба* звучить дуже низько."
+      de: Die *Tuba* klingt sehr tief.
   status: confirmed
   route: {root: Latin}
   sources:
@@ -375,6 +445,9 @@
 - uk: турнір
   de: das Turnier
   meaning: {en: tournament}
+  examples:
+    - uk: Наш клуб виграв шаховий *турнір*.
+      de: Unser Verein hat das *Turnier* im Schach gewonnen.
   status: confirmed
   route: {root: Latin}
   sources:
@@ -386,6 +459,9 @@
 - uk: монумент
   de: das Monument
   meaning: {en: monument}
+  examples:
+    - uk: На площі стоїть *монумент* із граніту.
+      de: Auf dem Platz steht ein *Monument* aus Granit.
   status: confirmed
   sources:
     - id: esum
@@ -396,6 +472,9 @@
 - uk: музика
   de: die Musik
   meaning: {en: music}
+  examples:
+    - uk: Яку *музику* ти слухаєш?
+      de: Welche *Musik* hörst du?
   status: confirmed
   route: {root: Greek}
   sources:
@@ -407,6 +486,9 @@
 - uk: раритет
   de: die Rarität
   meaning: {en: rarity}
+  examples:
+    - uk: Ця поштова марка — справжній *раритет*.
+      de: Diese Briefmarke ist eine echte *Rarität*.
   status: confirmed
   route: {root: Latin}
   sources:
