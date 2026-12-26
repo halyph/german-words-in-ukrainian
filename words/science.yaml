@@ -153,18 +153,6 @@
       says: "через посередництво російської мови запозичено з нововерхньонімецької або голландської"
     - id: besters-dilger-2002
 
-- uk: корпія
-  de: die Scharpie
-  meaning: {en: lint for wounds}
-  status: unreliable
-  reason: sources-disagree
-  route: {via: [Russian]}
-  sources:
-    - id: esum
-      url: "https://goroh.pp.ua/Етимологія/корпія"
-      says: "очевидно, через російське посередництво запозичено з німецької або голландської мови"
-  note: "ЕСУМ names the old German form Carpie."
-
 - uk: латук
   de: der Lattich
   meaning: {en: lettuce}

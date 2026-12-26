@@ -264,17 +264,6 @@
       url: "https://goroh.pp.ua/Етимологія/брандер"
       says: "запозичення з голландської чи німецької мови"
 
-- uk: брезент
-  de: die Persenning
-  meaning: {en: tarpaulin, de: die Plane}
-  german_meaning: {en: cover for a boat, uk: брезентовий чохол для човна}
-  status: unreliable
-  reason: sources-disagree
-  sources:
-    - id: esum
-      url: "https://goroh.pp.ua/Етимологія/брезент"
-      says: "запозичення з голландської або німецької мови"
-
 - uk: дамба
   de: der Damm
   meaning: {en: "dam, embankment"}
