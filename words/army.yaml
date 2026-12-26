@@ -1,6 +1,9 @@
 - uk: штаб
   de: der Stab
   meaning: {en: "headquarters, staff"}
+  examples:
+    - uk: Генерал поїхав до *штабу*.
+      de: Der General fuhr zum *Stab*.
   status: confirmed
   sources:
     - id: esum
@@ -13,6 +16,11 @@
   de: der Sturm
   meaning: {en: assault, de: der Sturmangriff}
   german_meaning: {en: storm, uk: буря}
+  examples:
+    - uk: Фортеця впала після третього *штурму*.
+      de: Die Festung fiel nach dem dritten Sturmangriff.
+    - de: Der *Sturm* hat viele Bäume umgeworfen.
+      uk: Буря повалила багато дерев.
   status: confirmed
   sources:
     - id: esum
@@ -36,6 +44,9 @@
 - uk: офіцер
   de: der Offizier
   meaning: {en: officer}
+  examples:
+    - uk: "*Офіцер* віддав наказ солдатам."
+      de: Der *Offizier* gab den Soldaten einen Befehl.
   status: confirmed
   route: {via: [Polish, Russian], root: Latin}
   sources:
@@ -48,6 +59,11 @@
   de: der Söldner
   meaning: {en: "soldier (western Ukraine, historical)", de: der Soldat}
   german_meaning: {en: mercenary, uk: найманець}
+  examples:
+    - uk: На старому фото прадід у формі *жовніра*.
+      de: Auf dem alten Foto trägt mein Urgroßvater die Uniform eines Soldaten.
+    - de: Der *Söldner* kämpfte nur für Geld.
+      uk: Найманець воював лише за гроші.
   status: confirmed
   route: {via: [Polish], root: Latin}
   sources:
@@ -68,6 +84,11 @@
   de: die Warte
   meaning: {en: "guard, watch", de: die Wache}
   german_meaning: {en: observation point, uk: спостережна вежа}
+  examples:
+    - uk: Біля воріт стоїть *варта*.
+      de: Am Tor steht eine Wache.
+    - de: Von der *Warte* sieht man das ganze Tal.
+      uk: Зі спостережної вежі видно всю долину.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -81,6 +102,11 @@
   de: warten
   meaning: {en: to guard, de: bewachen}
   german_meaning: {en: to wait, uk: чекати}
+  examples:
+    - uk: Два солдати *вартують* міст.
+      de: Zwei Soldaten bewachen die Brücke.
+    - de: Wir *warten* seit einer Stunde auf den Bus.
+      uk: Ми вже годину чекаємо на автобус.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -93,6 +119,9 @@
 - uk: вахта
   de: die Wache
   meaning: {en: "watch, shift"}
+  examples:
+    - uk: Матрос заступив на нічну *вахту*.
+      de: Der Matrose hat die *Wache* in der Nacht übernommen.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -104,6 +133,9 @@
 - uk: форпост
   de: der Vorposten
   meaning: {en: outpost}
+  examples:
+    - uk: Римляни збудували тут *форпост*.
+      de: Die Römer bauten hier einen *Vorposten*.
   status: confirmed
   sources:
     - id: esum
@@ -114,6 +146,9 @@
 - uk: бруствер
   de: die Brustwehr
   meaning: {en: parapet}
+  examples:
+    - uk: Солдати сховалися за *бруствером*.
+      de: Die Soldaten versteckten sich hinter der *Brustwehr*.
   status: confirmed
   sources:
     - id: encyclopedia
@@ -121,6 +156,9 @@
 - uk: патронташ
   de: die Patronentasche
   meaning: {en: cartridge belt}
+  examples:
+    - uk: У *патронташі* мисливця лишилося два набої.
+      de: In der *Patronentasche* des Jägers waren noch zwei Patronen.
   status: confirmed
   sources:
     - id: esum
@@ -208,6 +246,9 @@
 - uk: фельдфебель
   de: der Feldwebel
   meaning: {en: sergeant major}
+  examples:
+    - uk: "*Фельдфебель* голосно рахував солдатів."
+      de: Der *Feldwebel* zählte laut die Soldaten.
   status: confirmed
   sources:
     - id: esum
@@ -218,6 +259,9 @@
 - uk: єфрейтор
   de: der Gefreite
   meaning: {en: lance corporal}
+  examples:
+    - uk: "*Єфрейтор* відповідав за п'ятьох солдатів."
+      de: Der *Gefreite* war für fünf Soldaten verantwortlich.
   status: confirmed
   sources:
     - id: esum
@@ -233,6 +277,11 @@
   de: der Junker
   meaning: {en: officer cadet (historical), de: der Offiziersschüler}
   german_meaning: {en: young nobleman, uk: молодий дворянин}
+  examples:
+    - uk: "*Юнкер* мріяв стати офіцером."
+      de: Der Offiziersschüler träumte davon, Offizier zu werden.
+    - de: Der *Junker* erbte das Gut seines Vaters.
+      uk: Молодий дворянин успадкував маєток батька.
   status: confirmed
   route: {via: [Russian]}
   sources:
@@ -245,6 +294,11 @@
   de: der Jäger
   meaning: {en: "gamekeeper; light infantryman", de: der Wildhüter}
   german_meaning: {en: any hunter, uk: мисливець}
+  examples:
+    - uk: "*Єгер* годує оленів узимку."
+      de: Der Wildhüter füttert die Hirsche im Winter.
+    - de: Der *Jäger* hat einen Hasen geschossen.
+      uk: Мисливець підстрелив зайця.
   status: confirmed
   sources:
     - id: esum
@@ -255,6 +309,9 @@
 - uk: гвер, ґвер
   de: das Gewehr
   meaning: {en: "rifle (regional, historical)"}
+  examples:
+    - uk: Жовнір почистив свій *ґвер*.
+      de: Der Soldat putzte sein *Gewehr*.
   status: confirmed
   sources:
     - id: encyclopedia
@@ -264,6 +321,9 @@
 - uk: бліцкриг
   de: der Blitzkrieg
   meaning: {en: blitzkrieg}
+  examples:
+    - uk: Генерали планували *бліцкриг*, але війна тривала роками.
+      de: Die Generäle planten einen *Blitzkrieg*, aber der Krieg dauerte Jahre.
   status: confirmed
   sources:
     - id: encyclopedia
@@ -274,6 +334,11 @@
   de: der Blitz
   meaning: {en: "camera flash; quick round", de: "das Blitzlicht, die Blitzrunde"}
   german_meaning: {en: lightning, uk: блискавка}
+  examples:
+    - uk: Наприкінці гри ведучий оголосив *бліц*.
+      de: Am Ende des Spiels kündigte der Moderator eine Blitzrunde an.
+    - de: Ein *Blitz* hat den Baum getroffen.
+      uk: У дерево влучила блискавка.
   status: confirmed
   sources:
     - id: lutsenko-2024
@@ -293,6 +358,11 @@
   de: werben
   meaning: {en: to recruit, de: anwerben}
   german_meaning: {en: to advertise, uk: рекламувати}
+  examples:
+    - uk: Армія *вербує* нових солдатів.
+      de: Die Armee wirbt neue Soldaten an.
+    - de: Die Firma *wirbt* für ihr neues Handy.
+      uk: Фірма рекламує свій новий телефон.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -305,6 +375,9 @@
 - uk: спис
   de: der Spieß
   meaning: {en: spear}
+  examples:
+    - uk: Воїн кинув *спис* у ворога.
+      de: Der Krieger warf seinen *Spieß* auf den Feind.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -319,6 +392,11 @@
   de: das Blockhaus
   meaning: {en: blockhouse, de: das Blockhaus (Militär)}
   german_meaning: {en: log cabin, uk: "зруб, дерев'яний будинок"}
+  examples:
+    - uk: Солдати захищали міст із *блокгауза*.
+      de: Die Soldaten verteidigten die Brücke von einem *Blockhaus* aus.
+    - de: Unser Ferienhaus ist ein *Blockhaus* im Wald.
+      uk: Наша дача — дерев'яний будинок у лісі.
   status: confirmed
   sources:
     - id: lutsenko-2024
@@ -326,6 +404,9 @@
 - uk: цейхгауз
   de: das Zeughaus
   meaning: {en: "arsenal, military store"}
+  examples:
+    - uk: Зброю зберігали в *цейхгаузі*.
+      de: Die Waffen lagerten im *Zeughaus*.
   status: confirmed
   sources:
     - id: esum
@@ -336,6 +417,9 @@
 - uk: шанець
   de: die Schanze
   meaning: {en: entrenchment}
+  examples:
+    - uk: Козаки викопали *шанець* навколо табору.
+      de: Die Kosaken gruben eine *Schanze* um das Lager.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -406,6 +490,9 @@
 - uk: плюндрувати
   de: plündern
   meaning: {en: "to plunder, to ravage"}
+  examples:
+    - uk: Вороги *плюндрували* села.
+      de: Die Feinde *plünderten* die Dörfer.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -419,6 +506,11 @@
   de: der Feldscher
   meaning: {en: paramedic, de: "der Arzthelfer, der Sanitäter"}
   german_meaning: {en: historical army surgeon, uk: військовий цирульник (іст.)}
+  examples:
+    - uk: "*Фельдшер* зробив хворому укол."
+      de: Der Sanitäter gab dem Kranken eine Spritze.
+    - de: Der *Feldscher* zog den Soldaten auch Zähne.
+      uk: Військовий цирульник виривав солдатам і зуби.
   status: confirmed
   sources:
     - id: esum
@@ -430,6 +522,9 @@
 - uk: мундштук
   de: das Mundstück
   meaning: {en: "cigarette holder, mouthpiece"}
+  examples:
+    - uk: Перед грою музикант чистить *мундштук* труби.
+      de: Vor dem Spiel reinigt der Musiker das *Mundstück* der Trompete.
   status: confirmed
   sources:
     - id: esum
@@ -441,6 +536,11 @@
   de: der Vorreiter
   meaning: {en: postilion, de: der Vorreiter (auf dem Gespann)}
   german_meaning: {en: "pioneer, forerunner", uk: першопроходець}
+  examples:
+    - uk: "*Форейтор* сидів на передньому коні карети."
+      de: Auf dem vorderen Pferd der Kutsche saß ein Reiter.
+    - de: Er war ein *Vorreiter* der modernen Medizin.
+      uk: Він був першопрохідцем сучасної медицини.
   status: confirmed
   sources:
     - id: esum
@@ -451,6 +551,9 @@
 - uk: маршрут
   de: die Marschroute
   meaning: {en: route}
+  examples:
+    - uk: Перед походом ми вивчили *маршрут*.
+      de: Vor der Wanderung haben wir die *Marschroute* studiert.
   status: confirmed
   route: {root: Latin}
   sources:
@@ -463,6 +566,11 @@
   de: kaputt
   meaning: {en: "the end, done for", de: "das Ende, Schluss"}
   german_meaning: {en: broken, uk: "зламаний, розбитий"}
+  examples:
+    - uk: Моєму телефону *капут*.
+      de: Mit meinem Handy ist es aus.
+    - de: Die Waschmaschine ist schon wieder *kaputt*.
+      uk: Пральна машина знову зламана.
   status: confirmed
   route: {root: French}
   sources:
@@ -477,6 +585,11 @@
   de: der Hauptmann
   meaning: {en: hetman, de: der Hetman}
   german_meaning: {en: captain, uk: капітан}
+  examples:
+    - uk: Козаки обрали нового *гетьмана*.
+      de: Die Kosaken wählten einen neuen Hetman.
+    - de: Der *Hauptmann* führt seine Soldaten durch den Wald.
+      uk: Капітан веде своїх солдатів через ліс.
   status: confirmed
   route: {via: [Polish]}
   sources:
