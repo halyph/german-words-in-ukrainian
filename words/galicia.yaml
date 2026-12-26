@@ -14,6 +14,9 @@
   de: der Mantel
   meaning: {en: coat}
   standard: пальто
+  examples:
+    - uk: Він повісив *мантель* на вішак.
+      de: Er hängte den *Mantel* an den Haken.
   status: confirmed
   sources:
     - id: antoniuk-chernysh-2026
@@ -24,6 +27,9 @@
   de: die Halsbinde
   meaning: {en: necktie}
   standard: краватка
+  examples:
+    - uk: До театру дідо вбирав *гальсбіндель*.
+      de: Fürs Theater band Opa eine Krawatte um.
   status: confirmed
   sources:
     - id: antoniuk-chernysh-2026
@@ -33,6 +39,9 @@
   de: der Schlafrock
   meaning: {en: dressing gown}
   standard: халат
+  examples:
+    - uk: У неділю вранці він п'є каву в *шляфроку*.
+      de: Sonntagmorgens trinkt er Kaffee im *Schlafrock*.
   status: confirmed
   route: {via: [Polish, Russian]}
   sources:
@@ -46,6 +55,9 @@
   de: das Leibchen
   meaning: {en: waistcoat}
   standard: жилет
+  examples:
+    - uk: До вишиванки гуцули носять *лейбик*.
+      de: Zum bestickten Hemd tragen die Huzulen eine Weste.
   status: confirmed
   sources:
     - id: esum
@@ -58,6 +70,9 @@
   de: der Koffer
   meaning: {en: "trunk, suitcase"}
   standard: "валіза, скриня"
+  examples:
+    - uk: Бабця спакувала *куфер* у дорогу.
+      de: Oma packte den *Koffer* für die Reise.
   status: confirmed
   route: {via: [Polish], root: Greek}
   sources:
@@ -72,6 +87,9 @@
   de: die Schaufel
   meaning: {en: "shovel, scoop"}
   standard: "лопата, совок"
+  examples:
+    - uk: Візьми *шуфлю* й відкидай сніг.
+      de: Nimm die *Schaufel* und räum den Schnee weg.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -87,6 +105,9 @@
   de: die Schublade
   meaning: {en: drawer}
   standard: шухляда
+  examples:
+    - uk: Ключі лежать у *шуфляді*.
+      de: Die Schlüssel liegen in der *Schublade*.
   status: confirmed
   sources:
     - id: esum
@@ -100,6 +121,9 @@
   de: die Bratröhre
   meaning: {en: oven}
   standard: духовка
+  examples:
+    - uk: У *братрурі* печеться пляцок.
+      de: In der *Bratröhre* backt ein Kuchen.
   status: confirmed
   sources:
     - id: esum
@@ -135,6 +159,9 @@
   de: das Rohr
   meaning: {en: pipe}
   standard: труба
+  examples:
+    - uk: У кухні тече *рура*.
+      de: In der Küche ist ein *Rohr* undicht.
   status: confirmed
   sources:
     - id: esum
@@ -148,6 +175,9 @@
   de: die Rinne
   meaning: {en: gutter}
   standard: "ринва, жолоб"
+  examples:
+    - uk: Після зливи вода біжить *ринвою*.
+      de: Nach dem Gewitter läuft das Wasser durch die *Rinne*.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -177,6 +207,9 @@
   de: die Kredenz
   meaning: {en: sideboard}
   standard: буфет
+  examples:
+    - uk: Святковий посуд стоїть у *креденсі*.
+      de: Das Festgeschirr steht in der *Kredenz*.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -200,6 +233,9 @@
   de: die Strecke
   meaning: {en: railway line}
   standard: залізнична колія
+  examples:
+    - uk: Не ходіть по *штреці*, зараз буде потяг!
+      de: Lauft nicht auf der *Strecke*, gleich kommt ein Zug!
   status: confirmed
   sources:
     - id: esum
@@ -215,6 +251,11 @@
   meaning: {en: horse cart, de: der Pferdewagen}
   standard: віз
   german_meaning: {en: load, uk: "вантаж, хура"}
+  examples:
+    - uk: Сусід привіз сіно *фірою*.
+      de: Der Nachbar brachte das Heu mit dem Pferdewagen.
+    - de: Der Bauer holte eine *Fuhre* Holz aus dem Wald.
+      uk: Селянин привіз із лісу хуру дров.
   status: confirmed
   sources:
     - id: esum
@@ -226,6 +267,9 @@
   de: der Fuhrmann
   meaning: {en: coachman}
   standard: візник
+  examples:
+    - uk: "*Фірман* зупинив коней біля корчми."
+      de: Der *Fuhrmann* hielt die Pferde vor dem Wirtshaus an.
   status: confirmed
   sources:
     - id: esum
@@ -239,6 +283,9 @@
   de: der Beugel
   meaning: {en: bagel}
   standard: бублик
+  examples:
+    - uk: Купи мені свіжий *байґель* із маком.
+      de: Kauf mir einen frischen *Beugel* mit Mohn.
   status: confirmed
   sources:
     - id: lviv-dictionary
@@ -248,6 +295,9 @@
   de: die Brezel
   meaning: {en: pretzel}
   standard: крендель
+  examples:
+    - uk: До пива подали солоні *прецлі*.
+      de: Zum Bier gab es salzige *Brezeln*.
   status: confirmed
   sources:
     - id: antoniuk-chernysh-2026
@@ -257,6 +307,9 @@
   de: der Zwieback
   meaning: {en: "rusk; fruit cake"}
   standard: "сухар; кекс"
+  examples:
+    - uk: Дитина їсть *цвібак* із молоком.
+      de: Das Kind isst *Zwieback* mit Milch.
   status: confirmed
   sources:
     - id: esum
@@ -270,6 +323,9 @@
   de: der Grieß
   meaning: {en: semolina}
   standard: манна крупа
+  examples:
+    - uk: Мама варить малому *ґрис* на молоці.
+      de: Mama kocht dem Kleinen *Grieß* in Milch.
   status: confirmed
   sources:
     - id: esum
@@ -281,6 +337,9 @@
   de: der Quargel
   meaning: {en: sour-milk cheese}
   standard: кисломолочний сир
+  examples:
+    - uk: "*Кварґель* смачний, але дуже пахне."
+      de: "*Quargel* schmeckt gut, riecht aber stark."
   status: confirmed
   sources:
     - id: antoniuk-chernysh-2026
@@ -307,6 +366,9 @@
   de: das Halbe
   meaning: {en: half-litre mug of beer}
   standard: півлітровий кухоль
+  examples:
+    - uk: Перепрошую, ще одну *гальбу* пива!
+      de: Entschuldigung, noch ein *Halbes*, bitte!
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -322,6 +384,9 @@
   de: das Seidel
   meaning: {en: beer mug}
   standard: пивний кухоль
+  examples:
+    - uk: Він замовив *зайдель* темного пива.
+      de: Er bestellte ein *Seidel* dunkles Bier.
   status: confirmed
   sources:
     - id: antoniuk-chernysh-2026
@@ -340,6 +405,9 @@
   de: das Trinkgeld
   meaning: {en: tip}
   standard: чайові
+  examples:
+    - uk: Ми лишили кельнерові *тринґельд*.
+      de: Wir haben dem Kellner *Trinkgeld* gegeben.
   status: confirmed
   sources:
     - id: antoniuk-chernysh-2026
@@ -391,6 +459,9 @@
   de: die Pfeife
   meaning: {en: pipe (tobacco)}
   standard: люлька
+  examples:
+    - uk: Дідо сидить на лавці й курить *файку*.
+      de: Opa sitzt auf der Bank und raucht *Pfeife*.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -417,6 +488,9 @@
   de: der Friseur
   meaning: {en: hairdresser}
   standard: перукар
+  examples:
+    - uk: Перед весіллям вона пішла до *фризієра*.
+      de: Vor der Hochzeit ging sie zum *Friseur*.
   status: confirmed
   sources:
     - id: antoniuk-chernysh-2026
@@ -425,6 +499,9 @@
   de: der Schwager
   meaning: {en: brother-in-law}
   standard: "швагро, чоловік сестри"
+  examples:
+    - uk: Мій *шваґер* допоміг мені з ремонтом.
+      de: Mein *Schwager* hat mir beim Renovieren geholfen.
   status: confirmed
   sources:
     - id: esum
@@ -448,6 +525,11 @@
   meaning: {en: "dandy; suitor", de: "der Geck, der Verehrer"}
   standard: "франт, залицяльник"
   german_meaning: {en: now a prostitute's client, uk: клієнт повії}
+  examples:
+    - uk: Він убрався, як справжній *фраєр*.
+      de: Er hat sich herausgeputzt wie ein echter Geck.
+    - de: Die Polizei befragte einen *Freier*.
+      uk: Поліція допитала клієнта повії.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -462,6 +544,9 @@
   de: der Hundsfott
   meaning: {en: rascal}
   standard: "шибеник, пройдисвіт"
+  examples:
+    - uk: Той *гунцвут* знову вкрав яблука!
+      de: Dieser *Hundsfott* hat schon wieder Äpfel gestohlen!
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -484,6 +569,9 @@
   de: der Spitzel
   meaning: {en: informer}
   standard: "донощик, шпик"
+  examples:
+    - uk: Обережно, він *шпіцлик* і все донесе.
+      de: Vorsicht, er ist ein *Spitzel* und verrät alles.
   status: confirmed
   sources:
     - id: hvozdyak-2016
@@ -492,6 +580,9 @@
   de: der Lump
   meaning: {en: good-for-nothing}
   standard: "нероба, негідник"
+  examples:
+    - uk: Цей *лумп* цілий день нічого не робить.
+      de: Dieser *Lump* tut den ganzen Tag nichts.
   status: confirmed
   sources:
     - id: hvozdyak-2016
