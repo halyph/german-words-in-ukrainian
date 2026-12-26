@@ -417,6 +417,28 @@
       says: "запозичення з німецької мови"
     - id: wiktionary
 
+- uk: курбелити
+  de: kurbeln
+  meaning: {en: to whirl (of snow), de: wirbeln}
+  german_meaning: {en: to crank, uk: крутити корбу}
+  status: unreliable
+  reason: sources-disagree
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/курбелити"
+      says: "не зовсім ясне; можливо, семантично видозмінене запозичення з німецької мови"
+
+- uk: шнупорити
+  de: schnuppern
+  meaning: {en: "to rummage, to snoop", de: herumstöbern}
+  german_meaning: {en: to sniff, uk: нюхати}
+  status: unreliable
+  reason: sources-disagree
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/шнупорити"
+      says: "можливо, запозичення з німецької мови"
+
 - uk: такт
   de: der Takt
   meaning: {en: "tact; beat, bar"}
