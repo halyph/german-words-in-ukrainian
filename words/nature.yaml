@@ -1,6 +1,9 @@
 - uk: ландшафт
   de: die Landschaft
   meaning: {en: landscape}
+  examples:
+    - uk: Гори й озера творять чудовий *ландшафт*.
+      de: Berge und Seen bilden eine herrliche *Landschaft*.
   status: confirmed
   sources:
     - id: esum
@@ -15,6 +18,11 @@
   de: der Kurort
   meaning: {en: resort, de: "der Kurort, der Urlaubsort"}
   german_meaning: {en: spa town only, uk: лікувальний курорт}
+  examples:
+    - uk: Улітку на цьому морському *курорті* багато людей.
+      de: Im Sommer sind in diesem Urlaubsort am Meer viele Leute.
+    - de: Dieser *Kurort* ist für sein Heilwasser bekannt.
+      uk: Цей лікувальний курорт відомий цілющою водою.
   status: confirmed
   route: {via: [Russian], root: Latin}
   sources:
@@ -28,6 +36,9 @@
 - uk: айсберг
   de: der Eisberg
   meaning: {en: iceberg}
+  examples:
+    - uk: Корабель зіткнувся з *айсбергом*.
+      de: Das Schiff stieß mit einem *Eisberg* zusammen.
   status: confirmed
   sources:
     - id: esum
@@ -39,6 +50,9 @@
 - uk: бухта
   de: die Bucht
   meaning: {en: bay}
+  examples:
+    - uk: Човни сховалися від вітру в *бухті*.
+      de: Die Boote suchten in der *Bucht* Schutz vor dem Wind.
   status: confirmed
   sources:
     - id: esum
@@ -49,6 +63,9 @@
 - uk: пудель
   de: der Pudel
   meaning: {en: poodle}
+  examples:
+    - uk: Її *пудель* любить купатися.
+      de: Ihr *Pudel* badet gern.
   status: confirmed
   sources:
     - id: esum
@@ -60,6 +77,9 @@
 - uk: шпіц
   de: der Spitz
   meaning: {en: spitz (dog)}
+  examples:
+    - uk: Маленький *шпіц* гавкає на листоношу.
+      de: Der kleine *Spitz* bellt den Briefträger an.
   status: confirmed
   sources:
     - id: esum
@@ -70,6 +90,9 @@
 - uk: такса
   de: der Dachshund
   meaning: {en: dachshund}
+  examples:
+    - uk: У *такси* короткі лапи.
+      de: Der *Dachshund* hat kurze Beine.
   status: confirmed
   sources:
     - id: esum
@@ -84,6 +107,9 @@
 - uk: айстра
   de: die Aster
   meaning: {en: aster}
+  examples:
+    - uk: Восени в саду цвітуть *айстри*.
+      de: Im Herbst blühen im Garten *Astern*.
   status: confirmed
   route: {root: Greek}
   sources:
@@ -115,6 +141,9 @@
 - uk: шлагбаум
   de: der Schlagbaum
   meaning: {en: "barrier (road, railway)"}
+  examples:
+    - uk: "*Шлагбаум* опустився, скоро буде поїзд."
+      de: Die Schranke ist unten, gleich kommt der Zug.
   status: confirmed
   sources:
     - id: esum
@@ -131,6 +160,9 @@
 - uk: автобан
   de: die Autobahn
   meaning: {en: motorway}
+  examples:
+    - uk: На *автобані* сьогодні затор.
+      de: Auf der *Autobahn* ist heute Stau.
   status: confirmed
   sources:
     - id: lutsenko-2024
@@ -138,6 +170,9 @@
 - uk: мопед
   de: das Moped
   meaning: {en: moped}
+  examples:
+    - uk: Він їздить на роботу *мопедом*.
+      de: Er fährt mit dem *Moped* zur Arbeit.
   status: confirmed
   sources:
     - id: esum
@@ -149,6 +184,11 @@
   de: die Fuhre
   meaning: {en: "wagon, lorry", de: "der Lastwagen, das Fuhrwerk"}
   german_meaning: {en: load, uk: "вантаж, хура"}
+  examples:
+    - uk: "*Фура* везе овочі до супермаркету."
+      de: Der Lastwagen bringt Gemüse zum Supermarkt.
+    - de: Der Gärtner bestellte eine *Fuhre* Sand.
+      uk: Садівник замовив хуру піску.
   status: confirmed
   sources:
     - id: esum
@@ -159,6 +199,9 @@
 - uk: фурман
   de: der Fuhrmann
   meaning: {en: wagoner}
+  examples:
+    - uk: "*Фурман* напуває коней біля криниці."
+      de: Der *Fuhrmann* tränkt die Pferde am Brunnen.
   status: confirmed
   sources:
     - id: esum
@@ -170,6 +213,11 @@
   de: wandern
   meaning: {en: "to travel, to roam", de: "reisen, umherziehen"}
   german_meaning: {en: to hike, uk: ходити в походи}
+  examples:
+    - uk: Після навчання вона *мандрувала* світом.
+      de: Nach dem Studium reiste sie durch die Welt.
+    - de: Wir *wandern* gern im Schwarzwald.
+      uk: Ми любимо ходити в походи у Шварцвальді.
   status: confirmed
   sources:
     - id: esum
@@ -181,6 +229,11 @@
   de: der Schlag
   meaning: {en: "road, way", de: der Weg}
   german_meaning: {en: blow, uk: удар}
+  examples:
+    - uk: Цей *шлях* веде до моря.
+      de: Dieser Weg führt zum Meer.
+    - de: Der Boxer bekam einen harten *Schlag*.
+      uk: Боксер отримав сильний удар.
   status: confirmed
   sources:
     - id: esum
@@ -309,6 +362,11 @@
   de: das Lehen
   meaning: {en: field, de: das Feld}
   german_meaning: {en: fief (feudal estate), uk: лен (феодальний наділ)}
+  examples:
+    - uk: За селом жовтіє *лан* пшениці.
+      de: Hinter dem Dorf leuchtet ein gelbes Weizenfeld.
+    - de: Das *Lehen* ging vom Vater auf den Sohn über.
+      uk: Лен перейшов від батька до сина.
   status: confirmed
   sources:
     - id: esum
@@ -319,6 +377,9 @@
 - uk: мінога
   de: das Neunauge
   meaning: {en: lamprey}
+  examples:
+    - uk: "*Мінога* схожа на вугра."
+      de: Das *Neunauge* sieht einem Aal ähnlich.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -375,6 +436,9 @@
 - uk: вальдшнеп
   de: die Waldschnepfe
   meaning: {en: woodcock}
+  examples:
+    - uk: "*Вальдшнеп* живе у вологому лісі."
+      de: Die *Waldschnepfe* lebt im feuchten Wald.
   status: confirmed
   sources:
     - id: esum
@@ -385,6 +449,9 @@
 - uk: гієна
   de: die Hyäne
   meaning: {en: hyena}
+  examples:
+    - uk: "*Гієни* полюють уночі."
+      de: "*Hyänen* jagen in der Nacht."
   status: confirmed
   route: {root: Greek}
   sources:
@@ -396,6 +463,9 @@
 - uk: пасажир
   de: der Passagier
   meaning: {en: passenger}
+  examples:
+    - uk: Усі *пасажири* вийшли на кінцевій.
+      de: Alle *Passagiere* stiegen an der Endstation aus.
   status: confirmed
   route: {root: Italian}
   sources:
@@ -408,6 +478,11 @@
   de: die Reise
   meaning: {en: "scheduled trip, flight", de: "die Fahrt, der Flug"}
   german_meaning: {en: journey, uk: подорож}
+  examples:
+    - uk: Наш *рейс* до Відня скасували.
+      de: Unser Flug nach Wien wurde gestrichen.
+    - de: Die *Reise* durch Italien dauerte drei Wochen.
+      uk: Подорож Італією тривала три тижні.
   status: confirmed
   sources:
     - id: esum
@@ -419,6 +494,11 @@
   de: die Trasse
   meaning: {en: "route, highway", de: "die Fernstraße, die Trasse"}
   german_meaning: {en: marked-out route, uk: прокладений маршрут}
+  examples:
+    - uk: На *трасі* сталася аварія.
+      de: Auf der Fernstraße gab es einen Unfall.
+    - de: Die Ingenieure planen die *Trasse* der neuen Bahn.
+      uk: Інженери планують маршрут нової залізниці.
   status: confirmed
   route: {root: Latin}
   sources:
@@ -430,6 +510,9 @@
 - uk: фен
   de: der Föhn
   meaning: {en: foehn (warm wind)}
+  examples:
+    - uk: "*Фен* — це теплий вітер з Альп."
+      de: Der *Föhn* ist ein warmer Wind aus den Alpen.
   status: confirmed
   route: {root: Latin}
   sources:
@@ -441,6 +524,9 @@
 - uk: ягдташ
   de: die Jagdtasche
   meaning: {en: game bag}
+  examples:
+    - uk: Мисливець поклав качку в *ягдташ*.
+      de: Der Jäger steckte die Ente in die *Jagdtasche*.
   status: confirmed
   sources:
     - id: esum
@@ -462,6 +548,9 @@
 - uk: миля
   de: die Meile
   meaning: {en: mile}
+  examples:
+    - uk: До порту лишилося десять *миль*.
+      de: Bis zum Hafen sind es noch zehn *Meilen*.
   status: confirmed
   sources:
     - id: esum
@@ -471,6 +560,9 @@
 - uk: морг
   de: der Morgen
   meaning: {en: old measure of land}
+  examples:
+    - uk: Селянин мав п'ять *моргів* землі.
+      de: Der Bauer besaß fünf *Morgen* Land.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -481,6 +573,9 @@
 - uk: фіалка
   de: das Veilchen
   meaning: {en: violet}
+  examples:
+    - uk: У лісі пахнуть перші *фіалки*.
+      de: Im Wald duften die ersten *Veilchen*.
   status: confirmed
   route: {via: [Polish], root: Latin}
   sources:
@@ -492,6 +587,11 @@
   de: der Bärwinkel
   meaning: {en: periwinkle, de: das Immergrün}
   german_meaning: {en: periwinkle (old word), uk: барвінок (застаріле)}
+  examples:
+    - uk: Під деревами росте *барвінок*.
+      de: Unter den Bäumen wächst Immergrün.
+    - de: Im alten Kräuterbuch steht der *Bärwinkel*.
+      uk: У старій книзі про трави є барвінок.
   status: confirmed
   route: {via: [Polish, Czech], root: Latin}
   sources:
@@ -503,6 +603,9 @@
 - uk: каплун
   de: der Kapaun
   meaning: {en: capon}
+  examples:
+    - uk: На свято засмажили *каплуна*.
+      de: Zum Fest wurde ein *Kapaun* gebraten.
   status: confirmed
   route: {via: [Polish, Czech], root: Latin}
   sources:
@@ -515,6 +618,11 @@
   de: der Behemoth
   meaning: {en: hippopotamus, de: das Nilpferd}
   german_meaning: {en: behemoth (a beast in the Bible), uk: чудовисько з Біблії}
+  examples:
+    - uk: "*Бегемот* цілий день лежить у воді."
+      de: Das Nilpferd liegt den ganzen Tag im Wasser.
+    - de: In der Bibel ist der *Behemoth* ein riesiges Tier.
+      uk: У Біблії бегемот — це величезне чудовисько.
   status: confirmed
   sources:
     - id: esum
@@ -524,6 +632,9 @@
 - uk: мушля
   de: die Muschel
   meaning: {en: shell}
+  examples:
+    - uk: Діти збирають на березі *мушлі*.
+      de: Die Kinder sammeln am Strand *Muscheln*.
   status: confirmed
   route: {via: [Polish], root: Latin}
   sources:
@@ -535,6 +646,9 @@
 - uk: гейзер
   de: der Geysir
   meaning: {en: geyser}
+  examples:
+    - uk: "*Гейзер* викидає гарячу воду щогодини."
+      de: Der *Geysir* spuckt jede Stunde heißes Wasser.
   status: confirmed
   route: {via: [Russian]}
   sources:
