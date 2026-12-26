@@ -158,7 +158,7 @@
   de: das Latun
   meaning: {en: brass}
   status: unreliable
-  reason: sources-disagree
+  reason: german-or-other
   route: {root: Greek}
   sources:
     - id: esum

@@ -200,6 +200,111 @@
       says: "псл. *buky, род. в. *bukъve, що потім змінилось у *bukъ за аналогією до інших назв дерев типу klenъ, ѵęzъ, grabъ, dǫbъ"
     - id: encyclopedia
 
+- uk: мопс
+  de: der Mops
+  meaning: {en: pug}
+  status: unreliable
+  reason: german-or-other
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/мопс"
+      says: "запозичення з німецької або голландської мови"
+
+- uk: баласт
+  de: der Ballast
+  meaning: {en: ballast}
+  status: unreliable
+  reason: german-or-other
+  route: {via: [Russian]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/баласт"
+      says: "через російське посередництво запозичено з голландської або нижньонімецької мови"
+
+- uk: "гальюн, галюн"
+  de: das Galion
+  meaning: {en: "ship's toilet", de: die Schiffstoilette}
+  german_meaning: {en: front part of a ship, uk: передня частина корабля}
+  status: unreliable
+  reason: german-or-other
+  route: {via: [Russian]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/галюн"
+      says: "запозичено з голландської або німецької мови через посередництво російської"
+
+- uk: кіль
+  de: der Kiel
+  meaning: {en: keel}
+  status: unreliable
+  reason: german-or-other
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/кіль"
+      says: "запозичення з голландської або німецької мови"
+
+- uk: люк
+  de: die Luke
+  meaning: {en: hatch}
+  status: unreliable
+  reason: sources-disagree
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/люк"
+      says: "через посередництво російської мови запозичено з голландської (у формі [ люка ] – через посередництво польської і німецької)"
+  note: "ЕСУМ: люк is from Dutch, only the regional form люка came through German."
+
+- uk: рея
+  de: die Rahe
+  meaning: {en: yard (on a mast)}
+  status: unreliable
+  reason: german-or-other
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/рея"
+      says: "запозичено в давньоруську мову з германських, в українську – через російську з голландської або через російську і польську з німецької"
+
+- uk: бриг
+  de: die Brigg
+  meaning: {en: brig (ship)}
+  status: unreliable
+  reason: german-or-other
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/бриг"
+      says: "запозичення з англійської або німецької мови"
+
+- uk: брандер
+  de: der Brander
+  meaning: {en: fire ship}
+  status: unreliable
+  reason: german-or-other
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/брандер"
+      says: "запозичення з голландської чи німецької мови"
+
+- uk: дамба
+  de: der Damm
+  meaning: {en: "dam, embankment"}
+  status: unreliable
+  reason: german-or-other
+  route: {via: [Russian]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/дамба"
+      says: "очевидно, через російську мову запозичено з голландської або нижньонімецької"
+
+- uk: "ванти, вант"
+  de: die Want
+  meaning: {en: shrouds (ropes that hold a mast)}
+  status: unreliable
+  reason: german-or-other
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/вант"
+      says: "запозичено з голландської або німецької мови"
+
 - uk: лан
   de: das Lehen
   meaning: {en: field, de: das Feld}

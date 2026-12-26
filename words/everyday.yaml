@@ -293,6 +293,17 @@
   sources:
     - id: besters-dilger-2002
 
+- uk: інтерес
+  de: das Interesse
+  meaning: {en: interest}
+  status: unreliable
+  reason: german-or-other
+  route: {via: [Polish], root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/інтерес"
+      says: "запозичене через посередництво польської чи німецької мови … з латинської"
+
 - uk: стосувати(ся)
   de: stoßen
   meaning: {en: to concern, de: betreffen}

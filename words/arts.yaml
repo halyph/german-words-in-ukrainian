@@ -252,6 +252,29 @@
       says: "запозичення з польської мови"
     - id: blog-glossary
 
+- uk: гармонь
+  de: die Harmonika
+  meaning: {en: accordion, de: die Ziehharmonika}
+  german_meaning: {en: accordion; mouth organ, uk: гармонь; губна гармоніка}
+  status: unreliable
+  reason: german-or-other
+  route: {via: [Russian]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/гармонь"
+      says: "запозичена, можливо, через російську з німецької або англійської мови"
+
+- uk: кантор
+  de: der Kantor
+  meaning: {en: church singer}
+  status: unreliable
+  reason: german-or-other
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/кантор"
+      says: "очевидно, через польську чи німецьку мову … запозичене з латинської"
+
 - uk: епос
   de: das Epos
   meaning: {en: epic}
