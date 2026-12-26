@@ -1,6 +1,9 @@
 - uk: картопля
   de: die Kartoffel
   meaning: {en: potato}
+  examples:
+    - uk: На обід у нас риба з *картоплею*.
+      de: Zum Mittagessen gibt es bei uns Fisch mit *Kartoffeln*.
   status: confirmed
   route: {via: [Polish, Russian], root: Italian}
   sources:
@@ -12,6 +15,9 @@
 - uk: цукор
   de: der Zucker
   meaning: {en: sugar}
+  examples:
+    - uk: Скільки *цукру* ти кладеш у чай?
+      de: Wie viel *Zucker* nimmst du in den Tee?
   status: confirmed
   route: {via: [Polish], root: Italian}
   sources:
@@ -24,6 +30,9 @@
 - uk: цибуля
   de: die Zwiebel
   meaning: {en: onion}
+  examples:
+    - uk: Від *цибулі* в мене сльозяться очі.
+      de: Von *Zwiebeln* tränen mir die Augen.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -36,6 +45,9 @@
 - uk: кмин
   de: der Kümmel
   meaning: {en: caraway}
+  examples:
+    - uk: Я люблю хліб із *кмином*.
+      de: Ich mag Brot mit *Kümmel*.
   status: confirmed
   route: {via: [Polish], root: Latin}
   sources:
@@ -47,6 +59,9 @@
 - uk: шинка
   de: der Schinken
   meaning: {en: ham}
+  examples:
+    - uk: Купи, будь ласка, двісті грамів *шинки*.
+      de: Kauf bitte zweihundert Gramm *Schinken*.
   status: confirmed
   sources:
     - id: esum
@@ -57,6 +72,9 @@
 - uk: смалець
   de: das Schmalz
   meaning: {en: lard}
+  examples:
+    - uk: Дідусь маже хліб *смальцем*.
+      de: Opa streicht *Schmalz* aufs Brot.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -68,6 +86,9 @@
 - uk: шніцель
   de: das Schnitzel
   meaning: {en: schnitzel}
+  examples:
+    - uk: Цей *шніцель* більший за тарілку.
+      de: Dieses *Schnitzel* ist größer als der Teller.
   status: confirmed
   sources:
     - id: esum
@@ -79,6 +100,9 @@
 - uk: вафля
   de: die Waffel
   meaning: {en: "waffle, wafer"}
+  examples:
+    - uk: Діти їдять *вафлі* з вишнями.
+      de: Die Kinder essen *Waffeln* mit Kirschen.
   status: confirmed
   sources:
     - id: esum
@@ -90,6 +114,9 @@
 - uk: штрудель, струдель
   de: der Strudel
   meaning: {en: strudel}
+  examples:
+    - uk: Бабуся пече *штрудель* з яблуками й родзинками.
+      de: Oma backt *Strudel* mit Äpfeln und Rosinen.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -102,6 +129,9 @@
 - uk: марципан, марцепан
   de: das Marzipan
   meaning: {en: marzipan}
+  examples:
+    - uk: У цій цукерці є *марципан*.
+      de: In dieser Praline ist *Marzipan*.
   status: confirmed
   route: {root: Latin}
   sources:
@@ -131,6 +161,9 @@
 - uk: кнедлі
   de: der Knödel
   meaning: {en: dumplings}
+  examples:
+    - uk: До гуляшу подали *кнедлі*.
+      de: Zum Gulasch wurden *Knödel* serviert.
   status: confirmed
   sources:
     - id: blog-glossary
@@ -139,6 +172,9 @@
 - uk: кольрабі
   de: der Kohlrabi
   meaning: {en: kohlrabi}
+  examples:
+    - uk: Я додаю в салат моркву й *кольрабі*.
+      de: Ich gebe Karotten und *Kohlrabi* in den Salat.
   status: confirmed
   route: {via: [Russian]}
   sources:
@@ -150,6 +186,9 @@
 - uk: шпинат
   de: der Spinat
   meaning: {en: spinach}
+  examples:
+    - uk: Мій син не хоче їсти *шпинат*.
+      de: Mein Sohn will keinen *Spinat* essen.
   status: confirmed
   route: {root: Latin}
   sources:
@@ -173,6 +212,9 @@
 - uk: трюфель
   de: die Trüffel
   meaning: {en: truffle}
+  examples:
+    - uk: Собака шукає в лісі *трюфелі*.
+      de: Der Hund sucht im Wald *Trüffeln*.
   status: confirmed
   route: {root: Latin}
   sources:
@@ -184,6 +226,9 @@
 - uk: шпрот
   de: die Sprotte
   meaning: {en: sprat}
+  examples:
+    - uk: Ми купили банку *шпротів*.
+      de: Wir haben eine Dose *Sprotten* gekauft.
   status: confirmed
   sources:
     - id: esum
@@ -194,6 +239,9 @@
 - uk: форель
   de: die Forelle
   meaning: {en: trout}
+  examples:
+    - uk: У цій річці водиться *форель*.
+      de: In diesem Fluss gibt es *Forellen*.
   status: confirmed
   sources:
     - id: esum
@@ -224,6 +272,9 @@
 - uk: смак
   de: der Geschmack
   meaning: {en: taste}
+  examples:
+    - uk: Цей суп має дивний *смак*.
+      de: Diese Suppe hat einen seltsamen *Geschmack*.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -238,6 +289,9 @@
 - uk: смакувати
   de: schmecken
   meaning: {en: "to taste good, to savour"}
+  examples:
+    - uk: Тобі *смакує* борщ?
+      de: "*Schmeckt* dir der Borschtsch?"
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -249,6 +303,9 @@
 - uk: смачний
   de: schmackhaft
   meaning: {en: tasty}
+  examples:
+    - uk: Вона готує прості, але *смачні* страви.
+      de: Sie kocht einfache, aber *schmackhafte* Gerichte.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -272,6 +329,9 @@
 - uk: родзинка
   de: die Rosine
   meaning: {en: raisin}
+  examples:
+    - uk: Я не люблю булочок з *родзинками*.
+      de: Ich mag keine Brötchen mit *Rosinen*.
   status: confirmed
   route: {via: [Polish], root: Latin}
   sources:
@@ -302,6 +362,9 @@
 - uk: броварня
   de: die Brauerei
   meaning: {en: brewery}
+  examples:
+    - uk: Ця *броварня* варить пиво вже двісті років.
+      de: Diese *Brauerei* braut seit zweihundert Jahren Bier.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -313,6 +376,9 @@
 - uk: шинок
   de: die Schenke
   meaning: {en: tavern}
+  examples:
+    - uk: Колись у кожному селі був *шинок*.
+      de: Früher gab es in jedem Dorf eine *Schenke*.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -325,6 +391,9 @@
 - uk: шинкар
   de: der Schenk
   meaning: {en: tavern keeper}
+  examples:
+    - uk: "*Шинкар* налив гостям вина."
+      de: Der Wirt schenkte den Gästen Wein ein.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -336,6 +405,9 @@
 - uk: піст
   de: das Fasten
   meaning: {en: fast}
+  examples:
+    - uk: Під час *посту* вона не їсть м'яса.
+      de: Während des *Fastens* isst sie kein Fleisch.
   status: confirmed
   sources:
     - id: esum
@@ -357,7 +429,12 @@
 - uk: скиба
   de: die Scheibe
   meaning: {en: slice, de: "die Scheibe (Brot), die Schnitte"}
-  german_meaning: {en: "disc, slice, pane", uk: "диск, шайба, скибка"}
+  german_meaning: {en: "disc, slice, pane", uk: "диск, шайба, скибка, шибка"}
+  examples:
+    - uk: Відріж мені *скибу* хліба.
+      de: Schneid mir eine *Scheibe* Brot ab.
+    - de: Der Ball hat die *Scheibe* zerbrochen.
+      uk: М'яч розбив шибку.
   status: confirmed
   sources:
     - id: esum
@@ -389,6 +466,9 @@
 - uk: вермут
   de: der Wermut
   meaning: {en: vermouth}
+  examples:
+    - uk: Вона п'є *вермут* з льодом.
+      de: Sie trinkt *Wermut* mit Eis.
   status: confirmed
   sources:
     - id: esum
@@ -399,6 +479,9 @@
 - uk: лакриця
   de: die Lakritze
   meaning: {en: liquorice}
+  examples:
+    - uk: Ці чорні цукерки зроблені з *лакриці*.
+      de: Diese schwarzen Bonbons sind aus *Lakritze*.
   status: confirmed
   route: {root: Greek}
   sources:
@@ -410,6 +493,9 @@
 - uk: торт
   de: die Torte
   meaning: {en: "cake, gateau"}
+  examples:
+    - uk: На день народження мама спекла *торт*.
+      de: Zum Geburtstag hat Mama eine *Torte* gebacken.
   status: confirmed
   route: {root: Latin}
   sources:
@@ -422,6 +508,11 @@
   de: traktieren
   meaning: {en: inn, de: die Schenke}
   german_meaning: {en: "to treat to food; to pester", uk: "пригощати; діймати"}
+  examples:
+    - uk: Мандрівники переночували в старому *трактирі*.
+      de: Die Reisenden übernachteten in einem alten Gasthaus.
+    - de: Er *traktiert* mich ständig mit Fragen.
+      uk: Він постійно діймає мене запитаннями.
   status: confirmed
   route: {root: Latin}
   sources:
@@ -433,6 +524,9 @@
 - uk: трунок
   de: der Trunk
   meaning: {en: "drink, liquor"}
+  examples:
+    - uk: Господар запропонував гостям міцний *трунок*.
+      de: Der Hausherr bot den Gästen einen starken *Trunk* an.
   status: confirmed
   sources:
     - id: esum
@@ -442,6 +536,9 @@
 - uk: фенхель
   de: der Fenchel
   meaning: {en: fennel}
+  examples:
+    - uk: "*Фенхель* пахне анісом."
+      de: "*Fenchel* riecht nach Anis."
   status: confirmed
   route: {root: Latin}
   sources:
@@ -469,6 +566,9 @@
 - uk: розбрат
   de: der Rostbraten
   meaning: {en: roast beef dish}
+  examples:
+    - uk: На обід був *розбрат* із цибулею.
+      de: Zum Mittagessen gab es *Rostbraten* mit Zwiebeln.
   status: confirmed
   sources:
     - id: esum
