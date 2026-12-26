@@ -371,6 +371,9 @@
 - uk: шпат
   de: der Spat
   meaning: {en: spar (mineral)}
+  examples:
+    - uk: Цей *шпат* прозорий, як скло.
+      de: Dieser *Spat* ist durchsichtig wie Glas.
   status: confirmed
   sources:
     - id: esum
@@ -380,6 +383,9 @@
 - uk: шлак
   de: die Schlacke
   meaning: {en: slag}
+  examples:
+    - uk: Біля заводу лежить гора *шлаку*.
+      de: Neben dem Werk liegt ein Berg *Schlacke*.
   status: confirmed
   sources:
     - id: esum
@@ -390,6 +396,11 @@
   de: die Schicht
   meaning: {en: charge of a furnace, de: die Beschickung}
   german_meaning: {en: layer; shift, uk: шар; зміна}
+  examples:
+    - uk: У піч завантажили *шихту* з руди й коксу.
+      de: Der Hochofen bekam eine Beschickung aus Erz und Koks.
+    - de: Auf den Möbeln liegt eine *Schicht* Staub.
+      uk: На меблях лежить шар пилу.
   status: confirmed
   sources:
     - id: esum
@@ -400,6 +411,9 @@
 - uk: легувати
   de: legieren
   meaning: {en: to alloy}
+  examples:
+    - uk: Сталь *легують* хромом.
+      de: Stahl *legiert* man mit Chrom.
   status: confirmed
   route: {root: Latin}
   sources:
@@ -410,6 +424,9 @@
 - uk: фольга
   de: die Folie
   meaning: {en: foil}
+  examples:
+    - uk: Загорни рибу у *фольгу*.
+      de: Wickel den Fisch in *Folie*.
   status: confirmed
   route: {via: [Polish], root: Latin}
   sources:
@@ -421,6 +438,9 @@
   de: der Zinnober
   meaning: {en: cinnabar}
   standard: кіновар
+  examples:
+    - uk: Художник змішує *цинобру* з білилом.
+      de: Der Maler mischt *Zinnober* mit Weiß.
   status: confirmed
   sources:
     - id: esum
@@ -430,6 +450,9 @@
 - uk: рубін
   de: der Rubin
   meaning: {en: ruby}
+  examples:
+    - uk: У короні сяє великий *рубін*.
+      de: In der Krone leuchtet ein großer *Rubin*.
   status: confirmed
   route: {root: Latin}
   sources:
@@ -441,6 +464,9 @@
 - uk: крап
   de: der Krapp
   meaning: {en: madder (dye)}
+  examples:
+    - uk: "*Крапом* фарбували вовну в червоний колір."
+      de: Mit *Krapp* färbte man Wolle rot.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -452,6 +478,9 @@
 - uk: галда
   de: die Halde
   meaning: {en: "spoil heap, waste heap"}
+  examples:
+    - uk: Біля старої шахти височіє *галда*.
+      de: Neben dem alten Bergwerk erhebt sich eine *Halde*.
   status: confirmed
   sources:
     - id: esum
@@ -462,6 +491,9 @@
   de: der Schmelz
   meaning: {en: "enamel, glaze"}
   standard: емаль
+  examples:
+    - uk: На старій вазі потріскався *шмельц*.
+      de: Auf der alten Vase hat der *Schmelz* Risse.
   status: confirmed
   sources:
     - id: esum
@@ -472,6 +504,11 @@
   de: das Gestübbe
   meaning: {en: coal dust, de: der Kohlenstaub}
   german_meaning: {en: "mix of coal dust and loam, for smelting", uk: суміш вугільного пилу з глиною}
+  examples:
+    - uk: Руки шахтаря чорні від *штибу*.
+      de: Die Hände des Bergmanns sind schwarz vom Kohlenstaub.
+    - de: Der Schmelzer füllte *Gestübbe* in den Ofen.
+      uk: Плавильник засипав у піч суміш вугільного пилу з глиною.
   status: confirmed
   sources:
     - id: esum
@@ -481,6 +518,9 @@
 - uk: станіоль
   de: das Stanniol
   meaning: {en: tin foil}
+  examples:
+    - uk: Шоколадка загорнута у *станіоль*.
+      de: Die Schokolade ist in *Stanniol* gewickelt.
   status: confirmed
   sources:
     - id: esum
@@ -491,6 +531,11 @@
   de: der Irch
   meaning: {en: "fine leather, suede", de: das Wildleder}
   german_meaning: {en: white-tanned goat leather (old word), uk: вибілена козяча шкіра}
+  examples:
+    - uk: Ці рукавички пошиті з м'якої *ірхи*.
+      de: Diese Handschuhe sind aus weichem Wildleder.
+    - de: Aus *Irch* nähte man im Mittelalter Hosen.
+      uk: Із вибіленої козячої шкіри в середньовіччі шили штани.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -501,6 +546,9 @@
 - uk: асфальт
   de: der Asphalt
   meaning: {en: asphalt}
+  examples:
+    - uk: У спеку *асфальт* стає м'яким.
+      de: Bei Hitze wird der *Asphalt* weich.
   status: confirmed
   route: {via: [Russian, Polish], root: Greek}
   sources:
@@ -511,6 +559,9 @@
 - uk: алебастр
   de: der Alabaster
   meaning: {en: alabaster}
+  examples:
+    - uk: Ця ваза з білого *алебастру*.
+      de: Diese Vase ist aus weißem *Alabaster*.
   status: confirmed
   route: {via: [Russian], root: Greek}
   sources:
@@ -523,6 +574,11 @@
   meaning: {en: vitriol, de: das Vitriol}
   standard: купорос
   german_meaning: {en: "vitriol (old word), literally copper water", uk: "купорос (застаріле), буквально мідна вода"}
+  examples:
+    - uk: Колись *купервасом* фарбували полотно.
+      de: Früher färbte man Leinen mit Vitriol.
+    - de: Der Färber kaufte ein Fass *Kupferwasser*.
+      uk: Фарбувальник купив бочку купоросу.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -534,6 +590,11 @@
   de: der Salniter
   meaning: {en: saltpetre, de: der Salpeter}
   german_meaning: {en: saltpetre (old word), uk: селітра (застаріле)}
+  examples:
+    - uk: Із *селітри* робили порох.
+      de: Aus Salpeter machte man Schießpulver.
+    - de: Salpeter nannte man früher auch *Salniter*.
+      uk: Селітру колись називали ще «сальнітер».
   status: confirmed
   route: {root: Latin}
   sources:
@@ -544,6 +605,9 @@
 - uk: кокс
   de: der Koks
   meaning: {en: coke}
+  examples:
+    - uk: Домну опалюють *коксом*.
+      de: Den Hochofen heizt man mit *Koks*.
   status: confirmed
   route: {via: [Russian], root: English}
   sources:
@@ -554,6 +618,9 @@
 - uk: бремсберг
   de: der Bremsberg
   meaning: {en: inclined haulage way in a mine}
+  examples:
+    - uk: Вугілля спускали вниз *бремсбергом*.
+      de: Die Kohle ließ man über den *Bremsberg* hinunter.
   status: confirmed
   sources:
     - id: esum
@@ -563,6 +630,9 @@
 - uk: шелак
   de: der Schellack
   meaning: {en: shellac}
+  examples:
+    - uk: Скрипку покрили *шелаком*.
+      de: Die Geige wurde mit *Schellack* überzogen.
   status: confirmed
   route: {root: Dutch}
   sources:
@@ -574,6 +644,11 @@
   de: die Stufe
   meaning: {en: ore sample, de: das Handstück}
   german_meaning: {en: step; ore sample (in mining), uk: сходинка; штуф (у гірництві)}
+  examples:
+    - uk: У музеї лежить *штуф* золотої руди.
+      de: Im Museum liegt ein Handstück mit Golderz.
+    - de: Vorsicht, die letzte *Stufe* ist höher!
+      uk: Обережно, остання сходинка вища!
   status: confirmed
   sources:
     - id: esum
@@ -583,6 +658,9 @@
 - uk: парафін
   de: das Paraffin
   meaning: {en: paraffin}
+  examples:
+    - uk: Ця свічка з *парафіну*.
+      de: Diese Kerze ist aus *Paraffin*.
   status: confirmed
   sources:
     - id: esum
@@ -592,6 +670,9 @@
 - uk: каніфоль
   de: das Kolophonium
   meaning: {en: rosin}
+  examples:
+    - uk: Скрипалька натирає смичок *каніфоллю*.
+      de: Die Geigerin reibt den Bogen mit *Kolophonium* ein.
   status: confirmed
   route: {via: [Russian], root: Greek}
   sources:
@@ -603,6 +684,9 @@
   de: das Bleiweiß
   meaning: {en: white lead}
   standard: свинцеве білило
+  examples:
+    - uk: Колись білу фарбу робили з *блейвасу*.
+      de: Früher machte man weiße Farbe aus *Bleiweiß*.
   status: confirmed
   route: {via: [Polish]}
   sources:
