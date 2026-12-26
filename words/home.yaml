@@ -39,6 +39,9 @@
 - uk: балка
   de: der Balken
   meaning: {en: beam}
+  examples:
+    - uk: Дах лежить на товстих *балках*.
+      de: Das Dach liegt auf dicken *Balken*.
   status: confirmed
   sources:
     - id: esum
@@ -86,6 +89,9 @@
 - uk: кахля
   de: die Kachel
   meaning: {en: tile}
+  examples:
+    - uk: У ванній відпала одна *кахля*.
+      de: Im Bad ist eine *Kachel* abgefallen.
   status: confirmed
   sources:
     - id: esum
@@ -97,6 +103,9 @@
 - uk: карниз
   de: das Karnies
   meaning: {en: "cornice, curtain rail"}
+  examples:
+    - uk: Голуби сидять на *карнизі* будинку.
+      de: Die Tauben sitzen auf dem Gesims des Hauses.
   status: confirmed
   route: {root: Greek}
   sources:
@@ -109,6 +118,9 @@
 - uk: кухня
   de: die Küche
   meaning: {en: kitchen}
+  examples:
+    - uk: Ми снідаємо на *кухні*.
+      de: Wir frühstücken in der *Küche*.
   status: confirmed
   route: {via: [Polish, Czech], root: Latin}
   sources:
@@ -137,6 +149,9 @@
 - uk: камін
   de: der Kamin
   meaning: {en: fireplace}
+  examples:
+    - uk: Узимку ми сидимо біля *каміна*.
+      de: Im Winter sitzen wir am *Kamin*.
   status: confirmed
   sources:
     - id: esum
@@ -147,6 +162,9 @@
 - uk: ванна
   de: die Wanne
   meaning: {en: bathtub}
+  examples:
+    - uk: Дитина хлюпається у *ванні*.
+      de: Das Kind planscht in der *Wanne*.
   status: confirmed
   route: {via: [Polish], root: Latin}
   sources:
@@ -180,6 +198,11 @@
   de: das Schaff
   meaning: {en: wardrobe, de: der Schrank}
   german_meaning: {en: "tub, or a regional word for a cupboard", uk: діжка}
+  examples:
+    - uk: Твоя сорочка висить у *шафі*.
+      de: Dein Hemd hängt im Schrank.
+    - de: Im *Schaff* ist Wasser für die Tiere.
+      uk: У діжці вода для худоби.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -191,6 +214,9 @@
 - uk: шухляда
   de: die Schublade
   meaning: {en: drawer}
+  examples:
+    - uk: Виделки лежать у верхній *шухляді*.
+      de: Die Gabeln liegen in der oberen *Schublade*.
   status: confirmed
   sources:
     - id: esum
@@ -204,6 +230,9 @@
 - uk: гардина
   de: die Gardine
   meaning: {en: curtain}
+  examples:
+    - uk: Вона повісила на вікно білі *гардини*.
+      de: Sie hat weiße *Gardinen* ans Fenster gehängt.
   status: confirmed
   route: {root: Latin}
   sources:
@@ -216,6 +245,11 @@
   de: das Spalier
   meaning: {en: wallpaper, de: die Tapete}
   german_meaning: {en: trellis, uk: шпалера (для рослин)}
+  examples:
+    - uk: У спальні в нас нові *шпалери* з квітами.
+      de: Im Schlafzimmer haben wir neue Tapeten mit Blumen.
+    - de: Am *Spalier* wachsen Rosen.
+      uk: На шпалері ростуть троянди.
   status: confirmed
   route: {via: [Polish], root: Italian}
   sources:
@@ -230,6 +264,11 @@
   de: die Klammer
   meaning: {en: door latch, de: die Türklinke}
   german_meaning: {en: "clamp, bracket", uk: "затискач, дужка"}
+  examples:
+    - uk: Він натиснув на *клямку*, але двері були замкнені.
+      de: Er drückte auf die Türklinke, aber die Tür war abgeschlossen.
+    - de: Eine *Klammer* hält die Blätter zusammen.
+      uk: Затискач тримає аркуші разом.
   status: confirmed
   sources:
     - id: esum
@@ -241,6 +280,11 @@
   de: der Leuchter
   meaning: {en: "lantern, torch", de: "die Laterne, die Taschenlampe"}
   german_meaning: {en: candlestick, uk: свічник}
+  examples:
+    - uk: Візьми *ліхтар*, надворі темно.
+      de: Nimm die Taschenlampe mit, draußen ist es dunkel.
+    - de: Auf dem Tisch steht ein *Leuchter* mit drei Kerzen.
+      uk: На столі стоїть свічник із трьома свічками.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -254,6 +298,9 @@
 - uk: будка
   de: die Bude
   meaning: {en: "booth, kennel"}
+  examples:
+    - uk: У цій *будці* продають морозиво.
+      de: An dieser *Bude* gibt es Eis.
   status: confirmed
   sources:
     - id: esum
@@ -265,6 +312,9 @@
 - uk: буда
   de: die Bude
   meaning: {en: "shed, kennel"}
+  examples:
+    - uk: Сторож жив у старій дерев'яній *буді*.
+      de: Der Wächter wohnte in einer alten *Bude* aus Holz.
   status: confirmed
   sources:
     - id: esum
@@ -275,6 +325,9 @@
 - uk: шибка
   de: die Scheibe
   meaning: {en: window pane}
+  examples:
+    - uk: Дощ стукає у *шибку*.
+      de: Der Regen klopft an die *Scheibe*.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -286,6 +339,9 @@
 - uk: друшляк
   de: der Durchschlag
   meaning: {en: colander}
+  examples:
+    - uk: Відкинь макарони на *друшляк*.
+      de: Gieß die Nudeln in den *Durchschlag*.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -300,6 +356,9 @@
 - uk: келих
   de: der Kelch
   meaning: {en: "goblet, wine glass"}
+  examples:
+    - uk: Король пив вино із золотого *келиха*.
+      de: Der König trank Wein aus einem goldenen *Kelch*.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -313,6 +372,9 @@
 - uk: тарілка
   de: der Teller
   meaning: {en: plate}
+  examples:
+    - uk: Постав, будь ласка, *тарілки* на стіл.
+      de: Stell bitte die *Teller* auf den Tisch.
   status: confirmed
   route: {via: [Polish], root: Italian}
   sources:
@@ -335,6 +397,9 @@
 - uk: пляшка
   de: die Flasche
   meaning: {en: bottle}
+  examples:
+    - uk: Я беру з собою *пляшку* води.
+      de: Ich nehme eine *Flasche* Wasser mit.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -349,6 +414,9 @@
 - uk: балія
   de: die Balje
   meaning: {en: washtub}
+  examples:
+    - uk: Бабуся прала білизну в *балії*.
+      de: Oma wusch die Wäsche in der *Balje*.
   status: confirmed
   route: {via: [Polish], root: Latin}
   sources:
@@ -393,6 +461,11 @@
   de: die Zwecke
   meaning: {en: nail, de: der Nagel}
   german_meaning: {en: tack, uk: "кнопка, цвяшок"}
+  examples:
+    - uk: Він забив *цвях* у стіну.
+      de: Er hat einen Nagel in die Wand geschlagen.
+    - de: Er befestigt das Foto mit einer *Zwecke*.
+      uk: Він прикріплює фото кнопкою.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -419,6 +492,9 @@
 - uk: ганчірка
   de: die Handscheuer
   meaning: {en: rag}
+  examples:
+    - uk: Витри стіл вологою *ганчіркою*.
+      de: Wisch den Tisch mit einem feuchten Lappen ab.
   status: confirmed
   route: {via: [Polish], root: French}
   sources:
@@ -434,6 +510,9 @@
 - uk: дека
   de: die Decke
   meaning: {en: "blanket; soundboard"}
+  examples:
+    - uk: Загорнися в теплу *деку*.
+      de: Wickel dich in eine warme *Decke*.
   status: confirmed
   route: {via: [Polish, Czech, Slovak]}
   sources:
@@ -446,6 +525,9 @@
 - uk: лампа
   de: die Lampe
   meaning: {en: lamp}
+  examples:
+    - uk: На столі горить *лампа*.
+      de: Auf dem Tisch brennt eine *Lampe*.
   status: confirmed
   route: {via: [Polish, Russian], root: Arabic}
   sources:
@@ -516,6 +598,9 @@
 - uk: вата
   de: die Watte
   meaning: {en: cotton wool}
+  examples:
+    - uk: Ця подушка набита *ватою*.
+      de: Dieses Kissen ist mit *Watte* gefüllt.
   status: confirmed
   route: {root: Arabic}
   sources:
@@ -528,6 +613,11 @@
   de: der Schirm
   meaning: {en: folding screen, de: der Wandschirm}
   german_meaning: {en: "umbrella; screen", uk: "парасоля; екран"}
+  examples:
+    - uk: Пацієнт переодягається за *ширмою*.
+      de: Der Patient zieht sich hinter dem Wandschirm um.
+    - de: Es regnet, nimm einen *Schirm* mit.
+      uk: Іде дощ, візьми парасолю.
   status: confirmed
   sources:
     - id: esum
@@ -539,6 +629,11 @@
   de: der Spagat
   meaning: {en: "string, twine", de: der Bindfaden}
   german_meaning: {en: "string (Austrian); the splits", uk: "мотузка; шпагат (гімнастика)"}
+  examples:
+    - uk: Він перев'язав посилку *шпагатом*.
+      de: Er hat das Paket mit Bindfaden verschnürt.
+    - de: Die Turnerin macht einen *Spagat*.
+      uk: Гімнастка сідає на шпагат.
   status: confirmed
   route: {root: Italian}
   sources:
@@ -550,6 +645,9 @@
 - uk: футляр
   de: das Futteral
   meaning: {en: case (for glasses)}
+  examples:
+    - uk: Окуляри лежать у *футлярі*.
+      de: Die Brille liegt im *Futteral*.
   status: confirmed
   sources:
     - id: esum
@@ -561,6 +659,11 @@
   de: das Pennal
   meaning: {en: pencil case, de: die Federmappe}
   german_meaning: {en: pencil case (old word), uk: пенал (заст.)}
+  examples:
+    - uk: У *пеналі* лежать ручки й олівці.
+      de: In der Federmappe sind Kugelschreiber und Bleistifte.
+    - de: Früher trugen Schüler ihre Federn im *Pennal*.
+      uk: Колись учні носили пера в пеналі.
   status: confirmed
   route: {root: Latin}
   sources:
@@ -572,6 +675,9 @@
 - uk: панва
   de: die Pfanne
   meaning: {en: frying pan (dialect)}
+  examples:
+    - uk: Мама смажить яйця на *панві*.
+      de: Mama brät Eier in der *Pfanne*.
   status: confirmed
   route: {via: [Polish], root: Greek}
   sources:
@@ -582,6 +688,9 @@
 - uk: факел
   de: die Fackel
   meaning: {en: torch}
+  examples:
+    - uk: Ми йшли темним лісом із *факелами*.
+      de: Wir gingen mit *Fackeln* durch den dunklen Wald.
   status: confirmed
   sources:
     - id: esum
@@ -592,6 +701,9 @@
 - uk: мотлох
   de: der Bettel
   meaning: {en: junk}
+  examples:
+    - uk: Викинь увесь цей *мотлох*!
+      de: Wirf den ganzen *Bettel* weg!
   status: confirmed
   sources:
     - id: esum
@@ -606,6 +718,11 @@
   de: der Knoten
   meaning: {en: wick, de: der Docht}
   german_meaning: {en: knot, uk: вузол}
+  examples:
+    - uk: "*Ґніт* свічки надто короткий."
+      de: Der Docht der Kerze ist zu kurz.
+    - de: Ich kann den *Knoten* nicht lösen.
+      uk: Я не можу розв'язати вузол.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -616,6 +733,9 @@
 - uk: корок
   de: der Korken
   meaning: {en: cork}
+  examples:
+    - uk: "*Корок* застряг у пляшці."
+      de: Der *Korken* steckt in der Flasche fest.
   status: confirmed
   route: {root: Spanish}
   sources:
