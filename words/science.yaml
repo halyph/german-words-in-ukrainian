@@ -302,6 +302,9 @@
 - uk: конспект
   de: der Konspekt
   meaning: {en: "written summary, notes"}
+  examples:
+    - uk: Перед іспитом я читаю свій *конспект*.
+      de: Vor der Prüfung lese ich meinen *Konspekt*.
   status: confirmed
   sources:
     - id: esum
@@ -313,6 +316,11 @@
   de: das Geschlinge
   meaning: {en: stomach, de: der Magen}
   german_meaning: {en: "offal (heart, lungs, liver)", uk: "тельбухи, лівер"}
+  examples:
+    - uk: Від стресу в мене болить *шлунок*.
+      de: Bei Stress tut mir der Magen weh.
+    - de: Der Metzger wirft das *Geschlinge* nicht weg.
+      uk: М'ясник не викидає тельбухів.
   status: confirmed
   sources:
     - id: esum
@@ -323,6 +331,11 @@
   de: die Schramme
   meaning: {en: scar, de: die Narbe}
   german_meaning: {en: "scratch, graze", uk: подряпина}
+  examples:
+    - uk: Після операції лишився *шрам*.
+      de: Von der Operation blieb eine Narbe.
+    - de: Beim Sturz bekam er nur eine kleine *Schramme*.
+      uk: Під час падіння він отримав лише маленьку подряпину.
   status: confirmed
   sources:
     - id: esum
@@ -332,6 +345,9 @@
 - uk: бинт
   de: die Binde
   meaning: {en: bandage}
+  examples:
+    - uk: Замотай палець *бинтом*.
+      de: Wickel eine *Binde* um den Finger.
   status: confirmed
   route: {via: [Russian]}
   sources:
@@ -342,6 +358,9 @@
 - uk: гашиш
   de: das Haschisch
   meaning: {en: hashish}
+  examples:
+    - uk: Поліція знайшла у валізі *гашиш*.
+      de: Die Polizei fand *Haschisch* im Koffer.
   status: confirmed
   route: {via: [French], root: Arabic}
   sources:
@@ -353,6 +372,11 @@
   de: der Kolben
   meaning: {en: flask, de: der Glaskolben}
   german_meaning: {en: flask; piston, uk: колба; поршень}
+  examples:
+    - uk: Хімік нагріває рідину в *колбі*.
+      de: Der Chemiker erhitzt die Flüssigkeit im Glaskolben.
+    - de: Der *Kolben* bewegt sich im Zylinder.
+      uk: Поршень рухається в циліндрі.
   status: confirmed
   route: {via: [Russian, Polish]}
   sources:
@@ -364,6 +388,9 @@
 - uk: концентрат
   de: das Konzentrat
   meaning: {en: concentrate}
+  examples:
+    - uk: Цей сік роблять із *концентрату*.
+      de: Diesen Saft macht man aus *Konzentrat*.
   status: confirmed
   route: {via: [Russian], root: Latin}
   sources:
@@ -374,6 +401,9 @@
 - uk: урологія
   de: die Urologie
   meaning: {en: urology}
+  examples:
+    - uk: Його перевели у відділення *урології*.
+      de: Er wurde auf die Station für *Urologie* verlegt.
   status: confirmed
   route: {root: Greek}
   sources:
@@ -384,6 +414,9 @@
 - uk: імунний
   de: immun
   meaning: {en: immune}
+  examples:
+    - uk: Після хвороби вона *імунна* до вірусу.
+      de: Nach der Krankheit ist sie *immun* gegen das Virus.
   status: confirmed
   route: {root: Latin}
   sources:
@@ -394,6 +427,9 @@
 - uk: фільтр
   de: der Filter
   meaning: {en: filter}
+  examples:
+    - uk: Вода проходить крізь *фільтр*.
+      de: Das Wasser läuft durch einen *Filter*.
   status: confirmed
   route: {via: [French], root: Latin}
   sources:
@@ -405,6 +441,11 @@
   de: der Fluss
   meaning: {en: "gumboil, swollen cheek", de: die dicke Backe}
   german_meaning: {en: "river, flow", uk: "річка, потік"}
+  examples:
+    - uk: У нього *флюс*, тому щока опухла.
+      de: Er hat eine dicke Backe, weil sein Zahn entzündet ist.
+    - de: Am *Fluss* sitzen viele Angler.
+      uk: Біля річки сидить багато рибалок.
   status: confirmed
   sources:
     - id: esum
@@ -414,6 +455,9 @@
 - uk: пластир
   de: das Pflaster
   meaning: {en: sticking plaster}
+  examples:
+    - uk: Заклей рану *пластирем*.
+      de: Kleb ein *Pflaster* auf die Wunde.
   status: confirmed
   route: {root: Greek}
   sources:
@@ -425,6 +469,9 @@
 - uk: ментол
   de: das Menthol
   meaning: {en: menthol}
+  examples:
+    - uk: Ці льодяники з *ментолом*.
+      de: Diese Bonbons sind mit *Menthol*.
   status: confirmed
   route: {root: Latin}
   sources:
@@ -435,6 +482,9 @@
 - uk: аспірин
   de: das Aspirin
   meaning: {en: aspirin}
+  examples:
+    - uk: Від головного болю він випив *аспірин*.
+      de: Gegen die Kopfschmerzen nahm er *Aspirin*.
   status: confirmed
   sources:
     - id: esum
@@ -445,6 +495,9 @@
   de: das Wismut
   meaning: {en: bismuth}
   standard: бісмут
+  examples:
+    - uk: "*Вісмут* — важкий сріблястий метал."
+      de: "*Wismut* ist ein schweres, silbriges Metall."
   status: confirmed
   sources:
     - id: esum
@@ -455,6 +508,9 @@
 - uk: статистика
   de: die Statistik
   meaning: {en: statistics}
+  examples:
+    - uk: За *статистикою*, жінки живуть довше.
+      de: Laut *Statistik* leben Frauen länger.
   status: confirmed
   sources:
     - id: esum
@@ -464,6 +520,9 @@
 - uk: трапеція
   de: das Trapez
   meaning: {en: trapezium (shape); trapeze}
+  examples:
+    - uk: Учні обчислюють площу *трапеції*.
+      de: Die Schüler berechnen die Fläche eines *Trapezes*.
   status: confirmed
   route: {via: [Russian], root: Greek}
   sources:
@@ -476,6 +535,11 @@
   meaning: {en: syphilis, de: die Syphilis}
   standard: сифіліс
   german_meaning: {en: the French, uk: французи}
+  examples:
+    - uk: Колись від *пранців* не було ліків.
+      de: Früher gab es kein Mittel gegen die Syphilis.
+    - de: Die *Franzosen* essen gern Käse.
+      uk: Французи люблять сир.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -487,6 +551,9 @@
 - uk: генератор
   de: der Generator
   meaning: {en: generator}
+  examples:
+    - uk: Коли зникло світло, ми ввімкнули *генератор*.
+      de: Als der Strom ausfiel, schalteten wir den *Generator* ein.
   status: confirmed
   route: {root: Latin}
   sources:
@@ -498,6 +565,9 @@
   de: das Klistier
   meaning: {en: enema, de: der Einlauf}
   standard: клізма
+  examples:
+    - uk: Колись лікар від усього призначав *клістир*.
+      de: Früher verschrieb der Arzt gegen alles ein *Klistier*.
   status: confirmed
   route: {root: Greek}
   sources:
@@ -509,6 +579,9 @@
 - uk: момент
   de: der Moment
   meaning: {en: moment}
+  examples:
+    - uk: Зачекай *момент*, я зараз прийду.
+      de: Warte einen *Moment*, ich komme gleich.
   status: confirmed
   route: {root: Latin}
   sources:
@@ -520,6 +593,9 @@
 - uk: фокус
   de: der Fokus
   meaning: {en: focus}
+  examples:
+    - uk: Обличчя на фото не у *фокусі*.
+      de: Das Gesicht auf dem Foto ist nicht im *Fokus*.
   status: confirmed
   route: {root: Latin}
   sources:
