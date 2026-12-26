@@ -158,6 +158,17 @@
       says: "запозичено через російську мову з німецької"
     - id: popular-articles
 
+- uk: гуляш
+  de: das Gulasch
+  meaning: {en: goulash}
+  status: unreliable
+  reason: german-or-other
+  route: {root: Hungarian}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/гуляш"
+      says: "запозичено, очевидно, через посередництво німецької або французької мови … з угорської"
+
 - uk: кнедлі
   de: der Knödel
   meaning: {en: dumplings}

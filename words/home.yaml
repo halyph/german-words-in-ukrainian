@@ -155,6 +155,27 @@
       says: "запозичено з німецької мови, можливо, через польську"
     - id: besters-dilger-2002
 
+- uk: ваза
+  de: die Vase
+  meaning: {en: vase}
+  status: unreliable
+  reason: german-or-other
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/ваза"
+      says: "запозичено через російську або польську мову з французької або німецької"
+
+- uk: бак
+  de: die Back
+  meaning: {en: "container, tank", de: der Behälter}
+  german_meaning: {en: "bowl for ship's crew; ship's forecastle", uk: миска для матросів; бак корабля}
+  status: unreliable
+  reason: german-or-other
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/бак"
+      says: "запозичення з французької, німецької або голландської мови"
+
 - uk: шафа
   de: das Schaff
   meaning: {en: wardrobe, de: der Schrank}
