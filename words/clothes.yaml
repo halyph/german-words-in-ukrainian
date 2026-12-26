@@ -141,6 +141,17 @@
       says: "запозичення з німецької мови"
     - id: lutsenko-2024
 
+- uk: обшлаг
+  de: der Aufschlag
+  meaning: {en: cuff}
+  status: unreliable
+  reason: german-or-other
+  route: {via: [Russian]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/обшлаг"
+      says: "через російське посередництво запозичено з німецької або голландської мови"
+
 - uk: перука
   de: die Perücke
   meaning: {en: wig}

@@ -640,6 +640,60 @@
       says: "запозичення з німецької мови"
     - id: encyclopedia
 
+- uk: блок
+  de: der Block
+  meaning: {en: block; pulley, de: der Block; die Rolle}
+  german_meaning: {en: block, uk: "блок, брила"}
+  status: unreliable
+  reason: german-or-other
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/блок"
+      says: "запозичення з німецької або голландської мови"
+
+- uk: панель
+  de: das Paneel
+  meaning: {en: panel}
+  status: unreliable
+  reason: german-or-other
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/панель"
+      says: "запозичення з німецької або голландської мови"
+
+- uk: клінкер
+  de: der Klinker
+  meaning: {en: clinker brick}
+  status: unreliable
+  reason: german-or-other
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/клінкер"
+      says: "запозичення з німецької або (через російську) з голландської мови"
+
+- uk: кабель
+  de: das Kabel
+  meaning: {en: cable}
+  status: unreliable
+  reason: german-or-other
+  route: {root: French}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/кабель"
+      says: "запозичене з французької мови через посередництво німецької чи голландської"
+
+- uk: стапель
+  de: der Stapel
+  meaning: {en: slipway, de: die Helling}
+  german_meaning: {en: "stack, pile; slipway", uk: штабель; стапель}
+  status: unreliable
+  reason: german-or-other
+  route: {via: [Russian]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/стапель"
+      says: "через посередництво російської мови запозичено з голландської або нижньонімецької"
+
 - uk: штемпель
   de: der Stempel
   meaning: {en: "stamp, postmark"}
