@@ -833,6 +833,9 @@
   de: kiebitzen
   meaning: {en: "to look on, to give unasked advice"}
   standard: "спостерігати за грою, підказувати"
+  examples:
+    - uk: Не *кібіцуй*, ми граємо самі!
+      de: Hör auf zu *kiebitzen*, wir spielen allein!
   status: confirmed
   sources:
     - id: antoniuk-chernysh-2026
@@ -860,6 +863,11 @@
   meaning: {en: to wander, de: "wandern, umherziehen"}
   standard: мандрувати
   german_meaning: {en: to hike, uk: ходити в походи}
+  examples:
+    - uk: Музиканти *вандрують* від села до села.
+      de: Die Musikanten ziehen von Dorf zu Dorf.
+    - de: Am Wochenende *wandern* wir in den Alpen.
+      uk: На вихідних ми ходимо в похід в Альпах.
   status: confirmed
   sources:
     - id: esum
@@ -871,6 +879,9 @@
   de: heizen
   meaning: {en: to heat}
   standard: "топити, опалювати"
+  examples:
+    - uk: Узимку тут *гайцують* дровами.
+      de: Im Winter *heizt* man hier mit Holz.
   status: confirmed
   sources:
     - id: everest
@@ -881,6 +892,9 @@
   de: reiben
   meaning: {en: "to rub, to scrub"}
   standard: терти
+  examples:
+    - uk: Мама *райбує* білизну на пральній дошці.
+      de: Mama *reibt* die Wäsche auf dem Waschbrett.
   status: confirmed
   sources:
     - id: everest
@@ -906,6 +920,9 @@
   de: gratulieren
   meaning: {en: to congratulate}
   standard: вітати
+  examples:
+    - uk: "*Ґратулюю* тобі з нагоди матури!"
+      de: Ich *gratuliere* dir zur Matura!
   status: confirmed
   sources:
     - id: hvozdyak-2016
@@ -914,6 +931,9 @@
   de: sicher
   meaning: {en: "surely, safe"}
   standard: "певно, надійно"
+  examples:
+    - uk: Він *зіхер* прийде завтра.
+      de: Er kommt *sicher* morgen.
   status: confirmed
   sources:
     - id: antoniuk-chernysh-2026
@@ -923,6 +943,9 @@
   de: fest
   meaning: {en: "very; solid"}
   standard: "дуже; міцний"
+  examples:
+    - uk: Тримайся *фест*!
+      de: Halt dich *fest*!
   status: confirmed
   sources:
     - id: esum
@@ -938,6 +961,9 @@
   de: fertig
   meaning: {en: "finished, that's it"}
   standard: "готово, кінець"
+  examples:
+    - uk: Ще п'ять хвилин, і обід *фертик*.
+      de: Noch fünf Minuten, dann ist das Mittagessen *fertig*.
   status: confirmed
   sources:
     - id: hvozdyak-2016
@@ -947,6 +973,9 @@
   de: ganz
   meaning: {en: entirely}
   standard: цілком
+  examples:
+    - uk: Це *ґанц* інша справа.
+      de: Das ist eine *ganz* andere Sache.
   status: confirmed
   sources:
     - id: hvozdyak-2016
@@ -976,6 +1005,9 @@
   de: durch
   meaning: {en: right through}
   standard: наскрізь
+  examples:
+    - uk: Дощ промочив мене *дурх*.
+      de: Der Regen hat mich durch und *durch* nass gemacht.
   status: confirmed
   sources:
     - id: antoniuk-chernysh-2026
@@ -993,6 +1025,9 @@
   de: der Fächer
   meaning: {en: fan}
   standard: віяло
+  examples:
+    - uk: У спеку пані махала *вахлярем*.
+      de: Bei der Hitze wedelte die Dame mit dem *Fächer*.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -1005,6 +1040,9 @@
   de: die Möwe
   meaning: {en: seagull}
   standard: чайка
+  examples:
+    - uk: Над морем літають *меви*.
+      de: Über dem Meer fliegen *Möwen*.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -1018,6 +1056,11 @@
   meaning: {en: "fate, lot", de: das Schicksal; das Los}
   standard: доля
   german_meaning: {en: lot; lottery ticket, uk: жереб; лотерейний квиток}
+  examples:
+    - uk: Такий уже мій *льос*.
+      de: Das ist nun mal mein Schicksal.
+    - de: Ich habe ein *Los* gekauft und nichts gewonnen.
+      uk: Я купив лотерейний квиток і нічого не виграв.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -1031,6 +1074,11 @@
   meaning: {en: "plot of land, square", de: das Grundstück; der Platz}
   standard: "майдан, ділянка"
   german_meaning: {en: "square, place; seat", uk: "площа, місце"}
+  examples:
+    - uk: Вони купили *пляц* і будують хату.
+      de: Sie haben ein Grundstück gekauft und bauen ein Haus.
+    - de: In der ersten Reihe ist noch ein *Platz* frei.
+      uk: У першому ряду є ще одне вільне місце.
   status: confirmed
   route: {via: [Russian, Polish]}
   sources:
@@ -1044,6 +1092,11 @@
   meaning: {en: "walk, stroll", de: der Spaziergang}
   standard: прогулянка
   german_meaning: {en: to stroll, uk: гуляти}
+  examples:
+    - uk: По обіді ходімо на *шпацір*!
+      de: Machen wir nach dem Essen einen Spaziergang!
+    - de: Die Touristen *spazieren* durch die Altstadt.
+      uk: Туристи гуляють старим містом.
   status: confirmed
   route: {via: [Polish], root: Latin}
   sources:
@@ -1057,6 +1110,11 @@
   meaning: {en: "worry, sorrow", de: der Kummer}
   standard: журба
   german_meaning: {en: to devour, uk: жерти}
+  examples:
+    - uk: Не журися, то не *фрасунок*.
+      de: Mach dir nichts draus, das ist kein Kummer.
+    - de: Die Schweine *fressen* alles.
+      uk: Свині жеруть усе.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -1070,6 +1128,11 @@
   meaning: {en: trigger, de: der Abzug}
   standard: спусковий гачок
   german_meaning: {en: little tongue, uk: язичок}
+  examples:
+    - uk: Стрілець натиснув на *цинґель*.
+      de: Der Schütze drückte auf den Abzug.
+    - de: Das *Züngel* der Waage zittert.
+      uk: Язичок терезів тремтить.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -1084,6 +1147,11 @@
   meaning: {en: seedling, de: der Setzling}
   standard: розсада
   german_meaning: {en: plant, uk: рослина}
+  examples:
+    - uk: У травні бабця садить *флянци* капусти.
+      de: Im Mai setzt Oma die Kohlsetzlinge.
+    - de: Diese *Pflanze* braucht viel Licht.
+      uk: Цій рослині потрібно багато світла.
   status: confirmed
   route: {via: [Polish], root: Latin}
   sources:
@@ -1096,6 +1164,11 @@
   meaning: {en: brown colour, de: das Braun}
   standard: коричневий колір
   german_meaning: {en: dark cloth (Middle High German), uk: темна тканина}
+  examples:
+    - uk: До цієї спідниці пасує темний *брунат*.
+      de: Zu diesem Rock passt ein dunkles Braun.
+    - de: Dunkles Tuch nannte man im Mittelalter *brunat*.
+      uk: Темну тканину в середньовіччі називали «брунат».
   status: confirmed
   route: {root: French}
   sources:
@@ -1108,6 +1181,9 @@
   de: das Trinkgeld
   meaning: {en: tip; bribe}
   standard: чайові
+  examples:
+    - uk: Візник отримав добрий *тринкаль*.
+      de: Der Kutscher bekam ein gutes *Trinkgeld*.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -1121,6 +1197,11 @@
   meaning: {en: "small pies with cabbage, plums or fish", de: die Pirogge}
   standard: пиріжки
   german_meaning: {en: doughnut, uk: пончик}
+  examples:
+    - uk: До борщу мама зробила *креплики* з капустою.
+      de: Zum Borschtsch hat Mama Piroggen mit Kohl gemacht.
+    - de: Im Fasching essen alle *Kräppel*.
+      uk: На карнавал усі їдять пончики.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -1134,6 +1215,11 @@
   meaning: {en: piece, de: das Stück}
   standard: шматок
   german_meaning: {en: "lot, share (in drawing lots)", uk: "жереб, частка"}
+  examples:
+    - uk: Візьми ще *кавалок* пляцка.
+      de: Nimm noch ein Stück Kuchen.
+    - de: Einen Anteil beim Losen nannte man früher *Kabel*.
+      uk: Частку при жеребкуванні колись називали «кабель».
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -1147,6 +1233,11 @@
   meaning: {en: "clock, watch", de: die Uhr}
   standard: годинник
   german_meaning: {en: clock (old word), uk: годинник (застаріле)}
+  examples:
+    - uk: На вежі б'є старий *дзиґар*.
+      de: Auf dem Turm schlägt eine alte Uhr.
+    - de: In Sachsen hieß die Uhr früher *Seiger*.
+      uk: У Саксонії годинник колись називали «зайґер».
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -1158,6 +1249,9 @@
   de: die Welle
   meaning: {en: wave}
   standard: хвиля
+  examples:
+    - uk: На озері піднялася велика *фаля*.
+      de: Auf dem See kam eine große *Welle* auf.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -1170,6 +1264,11 @@
   meaning: {en: shoe polish, de: die Schuhcreme}
   standard: вакса
   german_meaning: {en: blackness, uk: чорнота}
+  examples:
+    - uk: Він намастив чоботи *шварцом*.
+      de: Er schmierte die Stiefel mit Schuhcreme ein.
+    - de: Die *Schwärze* der Nacht machte ihm Angst.
+      uk: Чорнота ночі лякала його.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -1181,6 +1280,9 @@
   de: der Gendarm
   meaning: {en: gendarme}
   standard: жандарм
+  examples:
+    - uk: Колись у селі був один *шандар*.
+      de: Früher gab es im Dorf nur einen *Gendarmen*.
   status: confirmed
   route: {via: [Polish], root: French}
   sources:
@@ -1193,6 +1295,11 @@
   meaning: {en: stroke (illness), de: der Schlaganfall}
   standard: інсульт
   german_meaning: {en: blow, uk: удар}
+  examples:
+    - uk: А *шляк* би його трафив!
+      de: Den soll der *Schlag* treffen!
+    - de: Der *Schlag* traf ihn am Kopf.
+      uk: Удар влучив йому в голову.
   status: confirmed
   sources:
     - id: esum
@@ -1205,6 +1312,11 @@
   meaning: {en: quarrelsome woman, de: die Zänkerin}
   standard: сварлива жінка
   german_meaning: {en: quarrel, uk: сварка}
+  examples:
+    - uk: Та *гадра* свариться з усіма сусідами.
+      de: Diese Zänkerin streitet mit allen Nachbarn.
+    - de: Der *Hader* zwischen den Brüdern dauerte Jahre.
+      uk: Сварка між братами тривала роками.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -1216,6 +1328,9 @@
   de: die Leiter
   meaning: {en: ladder}
   standard: драбина
+  examples:
+    - uk: Стрий виліз на дах по *літрі*.
+      de: Der Onkel stieg auf der *Leiter* aufs Dach.
   status: confirmed
   sources:
     - id: esum
