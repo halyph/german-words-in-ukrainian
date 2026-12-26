@@ -418,6 +418,9 @@
 - uk: танець
   de: der Tanz
   meaning: {en: dance}
+  examples:
+    - uk: Перший *танець* належить нареченим.
+      de: Der erste *Tanz* gehört dem Brautpaar.
   status: confirmed
   route: {via: [Polish], root: French}
   sources:
@@ -428,6 +431,9 @@
 - uk: капельмейстер
   de: der Kapellmeister
   meaning: {en: "bandmaster, conductor"}
+  examples:
+    - uk: "*Капельмейстер* підняв паличку, й оркестр заграв."
+      de: Der *Kapellmeister* hob den Stab, und das Orchester spielte.
   status: confirmed
   sources:
     - id: esum
@@ -437,6 +443,9 @@
 - uk: кегля
   de: der Kegel
   meaning: {en: "skittle, bowling pin"}
+  examples:
+    - uk: Вона збила всі дев'ять *кеглів*.
+      de: Sie hat alle neun *Kegel* umgeworfen.
   status: confirmed
   sources:
     - id: esum
@@ -447,6 +456,11 @@
   de: der Alt
   meaning: {en: alto (voice); viola, de: der Alt; die Bratsche}
   german_meaning: {en: alto (only the voice), uk: альт (лише голос)}
+  examples:
+    - uk: Він грає на *альті* в струнному квартеті.
+      de: Er spielt Bratsche in einem Streichquartett.
+    - de: Sie singt *Alt* im Kirchenchor.
+      uk: Вона співає альтом у церковному хорі.
   status: confirmed
   route: {via: [Polish], root: Italian}
   sources:
@@ -458,6 +472,11 @@
   de: das Horn
   meaning: {en: bugle, de: das Signalhorn}
   german_meaning: {en: horn, uk: ріг}
+  examples:
+    - uk: Уранці табір розбудив *горн*.
+      de: Am Morgen weckte das Signalhorn das Lager.
+    - de: Die Kuh hat nur ein *Horn*.
+      uk: У корови лише один ріг.
   status: confirmed
   route: {via: [Russian]}
   sources:
@@ -470,6 +489,11 @@
   de: die Trommel
   meaning: {en: jaw harp, de: die Maultrommel}
   german_meaning: {en: drum, uk: барабан}
+  examples:
+    - uk: Гуцул грає на *дримбі*.
+      de: Der Huzule spielt Maultrommel.
+    - de: Das Kind schlägt auf die *Trommel*.
+      uk: Дитина б'є в барабан.
   status: confirmed
   sources:
     - id: esum
@@ -481,6 +505,11 @@
   de: der Kammerton
   meaning: {en: tuning fork, de: die Stimmgabel}
   german_meaning: {en: concert pitch, uk: еталонний тон}
+  examples:
+    - uk: Хормейстерка вдарила по *камертону*.
+      de: Die Chorleiterin schlug die Stimmgabel an.
+    - de: Das Orchester stimmt nach dem *Kammerton*.
+      uk: Оркестр налаштовується за еталонним тоном.
   status: confirmed
   sources:
     - id: esum
@@ -491,6 +520,11 @@
   de: das Klavier
   meaning: {en: keyboard instrument; piano score, de: das Tasteninstrument; der Klavierauszug}
   german_meaning: {en: piano, uk: "піаніно, фортепіано"}
+  examples:
+    - uk: Співачка вчить оперу за *клавіром*.
+      de: Die Sängerin lernt die Oper mit dem Klavierauszug.
+    - de: In unserem Wohnzimmer steht ein *Klavier*.
+      uk: У нашій вітальні стоїть піаніно.
   status: confirmed
   route: {root: Latin}
   sources:
@@ -501,6 +535,9 @@
 - uk: квінтет
   de: das Quintett
   meaning: {en: quintet}
+  examples:
+    - uk: "*Квінтет* зіграв дві п'єси."
+      de: Das *Quintett* spielte zwei Stücke.
   status: confirmed
   route: {root: Italian}
   sources:
@@ -511,6 +548,9 @@
 - uk: статист
   de: der Statist
   meaning: {en: extra (in a film or play)}
+  examples:
+    - uk: У фільмі він був лише *статистом*.
+      de: Im Film war er nur ein *Statist*.
   status: confirmed
   route: {root: Latin}
   sources:
@@ -521,6 +561,9 @@
 - uk: кіно
   de: das Kino
   meaning: {en: cinema}
+  examples:
+    - uk: Увечері ми йдемо в *кіно*.
+      de: Heute Abend gehen wir ins *Kino*.
   status: confirmed
   route: {via: [Russian], root: Greek}
   sources:
@@ -532,6 +575,11 @@
   de: der Kinematograph
   meaning: {en: film-making, de: die Filmkunst}
   german_meaning: {en: early film projector, uk: ранній кінопроєктор}
+  examples:
+    - uk: Вона вивчає історію *кінематографа*.
+      de: Sie studiert die Geschichte der Filmkunst.
+    - de: Der *Kinematograph* zeigte die ersten Filme.
+      uk: Ранній кінопроєктор показував перші фільми.
   status: confirmed
   route: {via: [Russian, Polish], root: French}
   sources:
@@ -543,6 +591,11 @@
   de: die Gastrolle
   meaning: {en: "guest performances, tour", de: das Gastspiel}
   german_meaning: {en: guest role, uk: роль запрошеного актора}
+  examples:
+    - uk: Театр поїхав на *гастролі* до Польщі.
+      de: Das Theater fuhr zu einem Gastspiel nach Polen.
+    - de: Die Sängerin übernahm eine *Gastrolle* in der Oper.
+      uk: Співачка виконала роль в опері як запрошена артистка.
   status: confirmed
   route: {via: [Russian]}
   sources:
@@ -554,6 +607,11 @@
   de: der Scholderer
   meaning: {en: card sharp, de: der Falschspieler}
   german_meaning: {en: keeper of a gambling place, uk: власник грального закладу}
+  examples:
+    - uk: "*Шулер* сховав карту в рукаві."
+      de: Der Falschspieler versteckte eine Karte im Ärmel.
+    - de: Den Besitzer eines Spielhauses nannte man früher *Scholderer*.
+      uk: Власника грального закладу колись називали «шольдерер».
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -567,6 +625,11 @@
   de: serten
   meaning: {en: joke, de: der Scherz}
   german_meaning: {en: "to deceive, to torment", uk: "обдурювати, мучити"}
+  examples:
+    - uk: Усі сміялися з його *жарту*.
+      de: Alle lachten über seinen Scherz.
+    - de: Für »betrügen« sagte man im Mittelalter auch *serten*.
+      uk: Замість «обдурювати» в середньовіччі казали ще «сертен».
   status: confirmed
   route: {via: [Polish, Czech]}
   sources:
@@ -578,6 +641,9 @@
 - uk: піротехніка
   de: die Pyrotechnik
   meaning: {en: pyrotechnics}
+  examples:
+    - uk: На стадіоні заборонена *піротехніка*.
+      de: Im Stadion ist *Pyrotechnik* verboten.
   status: confirmed
   route: {root: Greek}
   sources:
@@ -588,6 +654,9 @@
 - uk: гантель
   de: die Hantel
   meaning: {en: dumbbell}
+  examples:
+    - uk: Щоранку він піднімає *гантелі*.
+      de: Jeden Morgen stemmt er *Hanteln*.
   status: confirmed
   route: {via: [Russian]}
   sources:
@@ -598,6 +667,9 @@
 - uk: марш
   de: der Marsch
   meaning: {en: march}
+  examples:
+    - uk: Оркестр заграв веселий *марш*.
+      de: Das Orchester spielte einen fröhlichen *Marsch*.
   status: confirmed
   route: {root: French}
   sources:
@@ -608,6 +680,9 @@
 - uk: постамент
   de: das Postament
   meaning: {en: pedestal}
+  examples:
+    - uk: Статуя стоїть на високому *постаменті*.
+      de: Die Statue steht auf einem hohen *Postament*.
   status: confirmed
   route: {root: Latin}
   sources:
@@ -618,6 +693,9 @@
 - uk: вальс
   de: der Walzer
   meaning: {en: waltz}
+  examples:
+    - uk: На весіллі вони танцювали *вальс*.
+      de: Auf der Hochzeit tanzten sie einen *Walzer*.
   status: confirmed
   route: {via: [Russian, French]}
   sources:
@@ -629,6 +707,9 @@
 - uk: рима
   de: der Reim
   meaning: {en: rhyme}
+  examples:
+    - uk: До цього слова важко знайти *риму*.
+      de: Auf dieses Wort findet man schwer einen *Reim*.
   status: confirmed
   route: {root: French}
   sources:
@@ -640,6 +721,11 @@
   de: die Kunst
   meaning: {en: picture; trick (old word), de: das Bild; das Kunststück}
   german_meaning: {en: art, uk: мистецтво}
+  examples:
+    - uk: Фокусник показав свій найкращий *куншт*.
+      de: Der Zauberer zeigte sein bestes Kunststück.
+    - de: Moderne *Kunst* verstehe ich nicht immer.
+      uk: Сучасне мистецтво я не завжди розумію.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -651,6 +737,9 @@
 - uk: кніксен
   de: der Knicks
   meaning: {en: curtsy}
+  examples:
+    - uk: Дівчинка зробила *кніксен* перед королевою.
+      de: Das Mädchen machte einen *Knicks* vor der Königin.
   status: confirmed
   sources:
     - id: esum
@@ -661,6 +750,11 @@
   de: der Fuchs
   meaning: {en: lucky shot (in billiards), de: der Glückstreffer}
   german_meaning: {en: fox, uk: лис}
+  examples:
+    - uk: Це був не вмілий удар, а просто *фукс*.
+      de: Das war kein guter Stoß, sondern nur ein Glückstreffer.
+    - de: Der *Fuchs* schleicht um den Hühnerstall.
+      uk: Лис скрадається біля курника.
   status: confirmed
   sources:
     - id: esum
@@ -672,6 +766,9 @@
 - uk: трефа
   de: das Treff
   meaning: {en: club (in cards), de: das Kreuz}
+  examples:
+    - uk: Він пішов із *трефи*.
+      de: Er spielte ein *Treff* aus.
   status: confirmed
   route: {root: French}
   sources:
