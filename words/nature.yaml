@@ -96,7 +96,7 @@
   de: die Barkasse
   meaning: {en: "launch, large rowing boat"}
   status: unreliable
-  reason: sources-disagree
+  reason: german-or-other
   sources:
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/баркас"
@@ -106,7 +106,7 @@
   de: der Tapir
   meaning: {en: tapir}
   status: unreliable
-  reason: sources-disagree
+  reason: german-or-other
   sources:
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/тапір"

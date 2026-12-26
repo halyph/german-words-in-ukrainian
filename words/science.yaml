@@ -69,7 +69,7 @@
   de: die Poliklinik
   meaning: {en: outpatient clinic}
   status: unreliable
-  reason: sources-disagree
+  reason: german-or-other
   sources:
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/поліклініка"
@@ -79,7 +79,7 @@
   de: der Nerv
   meaning: {en: nerve}
   status: unreliable
-  reason: sources-disagree
+  reason: german-or-other
   route: {root: Latin}
   sources:
     - id: esum
@@ -90,7 +90,7 @@
   de: das Gas
   meaning: {en: gas}
   status: unreliable
-  reason: sources-disagree
+  reason: german-or-other
   sources:
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/газ"

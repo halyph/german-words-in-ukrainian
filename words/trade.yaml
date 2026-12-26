@@ -170,7 +170,7 @@
   de: die Bank
   meaning: {en: bank}
   status: unreliable
-  reason: sources-disagree
+  reason: german-or-other
   route: {root: Italian}
   sources:
     - id: esum
@@ -181,7 +181,7 @@
   de: die Garantie
   meaning: {en: guarantee}
   status: unreliable
-  reason: sources-disagree
+  reason: german-or-other
   sources:
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/гарантія"
@@ -191,7 +191,7 @@
   de: die Manufaktur
   meaning: {en: manufactory}
   status: unreliable
-  reason: sources-disagree
+  reason: german-or-other
   sources:
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/мануфактура"

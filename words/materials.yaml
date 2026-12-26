@@ -73,7 +73,7 @@
   de: der Granit
   meaning: {en: granite}
   status: unreliable
-  reason: sources-disagree
+  reason: german-or-other
   route: {root: Italian}
   sources:
     - id: esum
@@ -84,7 +84,7 @@
   de: das Jod
   meaning: {en: iodine}
   status: unreliable
-  reason: sources-disagree
+  reason: german-or-other
   sources:
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/йод"
@@ -94,7 +94,7 @@
   de: das Mineral
   meaning: {en: mineral}
   status: unreliable
-  reason: sources-disagree
+  reason: german-or-other
   sources:
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/мінерал"
@@ -104,7 +104,7 @@
   de: der Lack
   meaning: {en: "varnish, lacquer"}
   status: unreliable
-  reason: sources-disagree
+  reason: german-or-other
   route: {via: [Russian], root: Italian}
   sources:
     - id: esum
@@ -174,7 +174,7 @@
   de: der Graphit
   meaning: {en: graphite}
   status: unreliable
-  reason: sources-disagree
+  reason: german-or-other
   route: {root: Greek}
   sources:
     - id: esum

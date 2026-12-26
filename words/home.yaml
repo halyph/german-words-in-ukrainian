@@ -159,7 +159,7 @@
   de: die Vase
   meaning: {en: vase}
   status: unreliable
-  reason: sources-disagree
+  reason: german-or-other
   sources:
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/ваза"
@@ -170,7 +170,7 @@
   meaning: {en: "container, tank", de: der Behälter}
   german_meaning: {en: "bowl for ship's crew; ship's forecastle", uk: миска для матросів; бак корабля}
   status: unreliable
-  reason: sources-disagree
+  reason: german-or-other
   sources:
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/бак"

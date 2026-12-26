@@ -327,7 +327,7 @@
   de: der Waggon
   meaning: {en: railway carriage}
   status: unreliable
-  reason: sources-disagree
+  reason: german-or-other
   route: {via: [Russian], root: English}
   sources:
     - id: esum
@@ -339,7 +339,7 @@
   de: das Kombinat
   meaning: {en: industrial complex}
   status: unreliable
-  reason: sources-disagree
+  reason: german-or-other
   sources:
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/комбінат"
@@ -349,7 +349,7 @@
   de: der Kontakt
   meaning: {en: contact}
   status: unreliable
-  reason: sources-disagree
+  reason: german-or-other
   sources:
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/контакт"

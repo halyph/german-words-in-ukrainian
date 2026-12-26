@@ -66,7 +66,7 @@
   de: der Athlet
   meaning: {en: athlete}
   status: unreliable
-  reason: sources-disagree
+  reason: german-or-other
   route: {via: [Russian], root: Greek}
   sources:
     - id: esum
@@ -78,7 +78,7 @@
   meaning: {en: disabled person, de: der Mensch mit Behinderung}
   german_meaning: {en: disabled soldier or worker (dated), uk: непрацездатний; поранений ветеран}
   status: unreliable
-  reason: sources-disagree
+  reason: german-or-other
   route: {root: Latin}
   sources:
     - id: esum
@@ -90,7 +90,7 @@
   de: das Ideal
   meaning: {en: ideal}
   status: unreliable
-  reason: sources-disagree
+  reason: german-or-other
   sources:
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/ідеал"

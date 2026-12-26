@@ -75,7 +75,7 @@
   de: der Almanach
   meaning: {en: almanac}
   status: unreliable
-  reason: sources-disagree
+  reason: german-or-other
   sources:
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/альманах"
@@ -85,7 +85,7 @@
   de: der Aphorismus
   meaning: {en: aphorism}
   status: unreliable
-  reason: sources-disagree
+  reason: german-or-other
   sources:
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/афоризм"
@@ -95,7 +95,7 @@
   de: der Kasuist
   meaning: {en: casuist}
   status: unreliable
-  reason: sources-disagree
+  reason: german-or-other
   sources:
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/казуїст"
@@ -105,7 +105,7 @@
   de: die Kategorie
   meaning: {en: category}
   status: unreliable
-  reason: sources-disagree
+  reason: german-or-other
   sources:
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/категорія"
@@ -116,7 +116,7 @@
   meaning: {en: waste paper, de: das Altpapier}
   german_meaning: {en: spoiled printed sheets, uk: зіпсовані друковані аркуші}
   status: unreliable
-  reason: sources-disagree
+  reason: german-or-other
   sources:
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/макулатура"
@@ -126,7 +126,7 @@
   de: das Museum
   meaning: {en: museum}
   status: unreliable
-  reason: sources-disagree
+  reason: german-or-other
   sources:
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/музей"
@@ -136,7 +136,7 @@
   de: das Plagiat
   meaning: {en: plagiarism}
   status: unreliable
-  reason: sources-disagree
+  reason: german-or-other
   sources:
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/плагіат"
@@ -146,7 +146,7 @@
   de: die Illustration
   meaning: {en: illustration}
   status: unreliable
-  reason: sources-disagree
+  reason: german-or-other
   sources:
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/ілюстрація"
@@ -156,7 +156,7 @@
   de: das Protokoll
   meaning: {en: "record, minutes"}
   status: unreliable
-  reason: sources-disagree
+  reason: german-or-other
   sources:
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/протокол"
@@ -166,7 +166,7 @@
   de: die Kursive
   meaning: {en: italic type}
   status: unreliable
-  reason: sources-disagree
+  reason: german-or-other
   route: {root: Latin}
   sources:
     - id: esum
@@ -178,7 +178,7 @@
   meaning: {en: "point, mark (in a score)", de: "der Punkt, die Note"}
   german_meaning: {en: ball, uk: "м'яч; бал (танці)"}
   status: unreliable
-  reason: sources-disagree
+  reason: german-or-other
   sources:
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/бал"

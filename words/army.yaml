@@ -134,7 +134,7 @@
   de: die Brigade
   meaning: {en: "brigade, team"}
   status: unreliable
-  reason: sources-disagree
+  reason: german-or-other
   route: {via: [Russian, Polish]}
   sources:
     - id: esum
@@ -145,7 +145,7 @@
   de: die Garnison
   meaning: {en: garrison}
   status: unreliable
-  reason: sources-disagree
+  reason: german-or-other
   sources:
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/гарнізон"
@@ -155,7 +155,7 @@
   de: die Batterie
   meaning: {en: battery}
   status: unreliable
-  reason: sources-disagree
+  reason: german-or-other
   sources:
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/батарея"
@@ -165,7 +165,7 @@
   de: die Bombe
   meaning: {en: bomb}
   status: unreliable
-  reason: sources-disagree
+  reason: german-or-other
   sources:
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/бомба"
@@ -175,7 +175,7 @@
   de: das Lazarett
   meaning: {en: military hospital}
   status: unreliable
-  reason: sources-disagree
+  reason: german-or-other
   route: {root: Italian}
   sources:
     - id: esum
@@ -187,7 +187,7 @@
   meaning: {en: command; team, de: der Befehl; die Mannschaft}
   german_meaning: {en: command; special unit, uk: команда; спецпідрозділ}
   status: unreliable
-  reason: sources-disagree
+  reason: german-or-other
   route: {via: [Russian], root: Italian}
   sources:
     - id: esum
@@ -198,7 +198,7 @@
   de: der Kommandant
   meaning: {en: commandant}
   status: unreliable
-  reason: sources-disagree
+  reason: german-or-other
   route: {via: [Russian], root: French}
   sources:
     - id: esum

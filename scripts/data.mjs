@@ -4,7 +4,7 @@ import { LineCounter, parseDocument, visit } from "yaml";
 import { forms, plain } from "../site/search.js";
 
 export const LANGUAGES = ["en", "uk", "de"];
-export const REASONS = ["other-origin", "related-word", "older-loan", "sources-disagree", "weak-source"];
+export const REASONS = ["other-origin", "related-word", "older-loan", "german-or-other", "sources-disagree", "weak-source"];
 export const ORIGINS = ["Polish", "Russian", "Czech", "Slovak", "Hungarian", "French", "Italian", "Latin", "Greek", "Arabic", "English", "Dutch", "Spanish", "Turkic", "Gothic", "Persian", "Slavic"];
 export const SOURCE_TYPES = ["dictionary", "study", "article", "blog"];
 /** The fields of a word, in the order they are written. */

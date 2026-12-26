@@ -85,7 +85,7 @@
   de: der Bass
   meaning: {en: bass}
   status: unreliable
-  reason: sources-disagree
+  reason: german-or-other
   route: {via: [Polish]}
   sources:
     - id: esum
@@ -97,7 +97,7 @@
   meaning: {en: playwright, de: der Dramatiker}
   german_meaning: {en: literary adviser of a theatre, uk: літературний редактор театру}
   status: unreliable
-  reason: sources-disagree
+  reason: german-or-other
   sources:
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/драматург"
@@ -107,7 +107,7 @@
   de: der Galopp
   meaning: {en: gallop}
   status: unreliable
-  reason: sources-disagree
+  reason: german-or-other
   sources:
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/галоп"
@@ -117,7 +117,7 @@
   de: das Intervall
   meaning: {en: interval}
   status: unreliable
-  reason: sources-disagree
+  reason: german-or-other
   sources:
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/інтервал"
@@ -127,7 +127,7 @@
   de: der Dilettant
   meaning: {en: "dilettante, amateur"}
   status: unreliable
-  reason: sources-disagree
+  reason: german-or-other
   sources:
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/дилетант"
@@ -137,7 +137,7 @@
   de: die Palette
   meaning: {en: palette}
   status: unreliable
-  reason: sources-disagree
+  reason: german-or-other
   sources:
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/палітра"
@@ -147,7 +147,7 @@
   de: die Maske
   meaning: {en: mask}
   status: unreliable
-  reason: sources-disagree
+  reason: german-or-other
   sources:
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/маска"
@@ -157,7 +157,7 @@
   de: der Obelisk
   meaning: {en: obelisk}
   status: unreliable
-  reason: sources-disagree
+  reason: german-or-other
   sources:
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/обеліск"

@@ -105,7 +105,7 @@
   de: die Gruppe
   meaning: {en: group}
   status: unreliable
-  reason: sources-disagree
+  reason: german-or-other
   sources:
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/група"
@@ -116,7 +116,7 @@
   de: die Migration
   meaning: {en: migration}
   status: unreliable
-  reason: sources-disagree
+  reason: german-or-other
   sources:
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/міграція"
@@ -126,7 +126,7 @@
   de: die Immigration
   meaning: {en: immigration}
   status: unreliable
-  reason: sources-disagree
+  reason: german-or-other
   sources:
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/імміграція"
@@ -136,7 +136,7 @@
   de: der Skandal
   meaning: {en: scandal}
   status: unreliable
-  reason: sources-disagree
+  reason: german-or-other
   sources:
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/скандал"
@@ -146,7 +146,7 @@
   de: die Kaste
   meaning: {en: caste}
   status: unreliable
-  reason: sources-disagree
+  reason: german-or-other
   sources:
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/каста"
@@ -156,7 +156,7 @@
   de: der Saal
   meaning: {en: hall}
   status: unreliable
-  reason: sources-disagree
+  reason: german-or-other
   route: {via: [Russian, Polish]}
   sources:
     - id: esum

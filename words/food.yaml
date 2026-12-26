@@ -132,7 +132,7 @@
   de: das Gulasch
   meaning: {en: goulash}
   status: unreliable
-  reason: sources-disagree
+  reason: german-or-other
   route: {root: Hungarian}
   sources:
     - id: esum

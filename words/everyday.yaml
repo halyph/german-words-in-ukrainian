@@ -118,7 +118,7 @@
   de: kategorisch
   meaning: {en: categorical}
   status: unreliable
-  reason: sources-disagree
+  reason: german-or-other
   sources:
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/категоричний"
@@ -128,7 +128,7 @@
   de: neutral
   meaning: {en: neutral}
   status: unreliable
-  reason: sources-disagree
+  reason: german-or-other
   route: {root: Latin}
   sources:
     - id: esum
@@ -139,7 +139,7 @@
   de: spontan
   meaning: {en: spontaneous}
   status: unreliable
-  reason: sources-disagree
+  reason: german-or-other
   route: {root: Latin}
   sources:
     - id: esum
@@ -150,7 +150,7 @@
   de: grandios
   meaning: {en: "grand, magnificent"}
   status: unreliable
-  reason: sources-disagree
+  reason: german-or-other
   route: {root: Italian}
   sources:
     - id: esum
@@ -161,7 +161,7 @@
   de: konkret
   meaning: {en: "concrete, specific"}
   status: unreliable
-  reason: sources-disagree
+  reason: german-or-other
   route: {root: Latin}
   sources:
     - id: esum
