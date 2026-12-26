@@ -488,6 +488,9 @@
 - uk: адмірал
   de: der Admiral
   meaning: {en: admiral}
+  examples:
+    - uk: "*Адмірал* командує десятьма кораблями."
+      de: Der *Admiral* befehligt zehn Schiffe.
   status: confirmed
   route: {root: Arabic}
   sources:
@@ -499,6 +502,9 @@
 - uk: генерал
   de: der General
   meaning: {en: general}
+  examples:
+    - uk: "*Генерал* вітає солдатів."
+      de: Der *General* begrüßt die Soldaten.
   status: confirmed
   route: {root: Latin}
   sources:
@@ -510,6 +516,9 @@
 - uk: блокада
   de: die Blockade
   meaning: {en: blockade}
+  examples:
+    - uk: Через *блокаду* в місті не було їжі.
+      de: Wegen der *Blockade* gab es in der Stadt kein Essen.
   status: confirmed
   route: {root: French}
   sources:
@@ -522,6 +531,11 @@
   de: der Wächter
   meaning: {en: doorkeeper, de: der Pförtner}
   german_meaning: {en: "guard, watchman", uk: вартовий}
+  examples:
+    - uk: "*Вахтер* віддав мені ключ від кімнати."
+      de: Der Pförtner gab mir den Zimmerschlüssel.
+    - de: Der *Wächter* geht nachts um das Museum.
+      uk: Вартовий уночі обходить музей.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -532,6 +546,9 @@
 - uk: залп
   de: die Salve
   meaning: {en: "volley, salvo"}
+  examples:
+    - uk: На честь короля дали *залп* із гармат.
+      de: Zu Ehren des Königs gab es eine *Salve* aus den Kanonen.
   status: confirmed
   route: {via: [Russian], root: Latin}
   sources:
@@ -544,6 +561,11 @@
   de: das Lager
   meaning: {en: "bearing; camp (historical)", de: das Lager}
   german_meaning: {en: "camp; warehouse; bearing", uk: "табір; склад"}
+  examples:
+    - uk: У колесі зламався *лагер*.
+      de: Im Rad ist das *Lager* kaputtgegangen.
+    - de: Die Kinder fahren im Sommer in ein *Lager*.
+      uk: Улітку діти їдуть у табір.
   status: confirmed
   route: {via: [Russian]}
   sources:
@@ -555,6 +577,9 @@
 - uk: лозунг
   de: die Losung
   meaning: {en: slogan}
+  examples:
+    - uk: На плакаті був *лозунг* червоними літерами.
+      de: Auf dem Plakat stand eine *Losung* in roten Buchstaben.
   status: confirmed
   route: {via: [Russian]}
   sources:
@@ -566,6 +591,9 @@
 - uk: міна
   de: die Mine
   meaning: {en: mine (explosive)}
+  examples:
+    - uk: Сапер знешкодив *міну*.
+      de: Der Soldat hat die *Mine* entschärft.
   status: confirmed
   route: {root: French}
   sources:
@@ -578,6 +606,11 @@
   de: die Patrone
   meaning: {en: "cartridge; light socket", de: "die Patrone, die Lampenfassung"}
   german_meaning: {en: cartridge, uk: "набій, картридж"}
+  examples:
+    - uk: Вкрути лампочку в *патрон*.
+      de: Dreh die Glühbirne in die Lampenfassung.
+    - de: Der Drucker braucht eine neue *Patrone*.
+      uk: Принтеру потрібен новий картридж.
   status: confirmed
   route: {root: Latin}
   sources:
@@ -589,6 +622,9 @@
 - uk: провіант
   de: der Proviant
   meaning: {en: provisions}
+  examples:
+    - uk: Ми взяли в гори *провіант* на три дні.
+      de: Wir nahmen *Proviant* für drei Tage in die Berge mit.
   status: confirmed
   route: {root: Latin}
   sources:
@@ -613,6 +649,9 @@
 - uk: ранг
   de: der Rang
   meaning: {en: rank}
+  examples:
+    - uk: Він дипломат високого *рангу*.
+      de: Er ist ein Diplomat von hohem *Rang*.
   status: confirmed
   route: {root: French}
   sources:
@@ -624,6 +663,9 @@
 - uk: фельдмаршал
   de: der Feldmarschall
   meaning: {en: field marshal}
+  examples:
+    - uk: Король призначив його *фельдмаршалом*.
+      de: Der König ernannte ihn zum *Feldmarschall*.
   status: confirmed
   sources:
     - id: esum
@@ -634,6 +676,9 @@
 - uk: маршал
   de: der Marschall
   meaning: {en: marshal}
+  examples:
+    - uk: "*Маршал* їхав на білому коні."
+      de: Der *Marschall* ritt auf einem weißen Pferd.
   status: confirmed
   sources:
     - id: esum
@@ -644,6 +689,11 @@
   de: der Reiter
   meaning: {en: heavy cavalryman (historical), de: der Reiter (Söldner)}
   german_meaning: {en: "rider, horseman", uk: вершник}
+  examples:
+    - uk: "*Рейтари* були важкою кіннотою."
+      de: Diese Söldner waren schwere Kavallerie.
+    - de: Der *Reiter* fiel vom Pferd.
+      uk: Вершник упав з коня.
   status: confirmed
   route: {via: [Polish, Russian]}
   sources:
@@ -654,6 +704,9 @@
 - uk: штурмувати
   de: stürmen
   meaning: {en: "to storm, to assault"}
+  examples:
+    - uk: Військо *штурмувало* замок на світанку.
+      de: Das Heer *stürmte* die Burg im Morgengrauen.
   status: confirmed
   sources:
     - id: esum
@@ -663,6 +716,9 @@
 - uk: унтерофіцер
   de: der Unteroffizier
   meaning: {en: non-commissioned officer}
+  examples:
+    - uk: "*Унтерофіцер* навчав новобранців."
+      de: Der *Unteroffizier* bildete die Rekruten aus.
   status: confirmed
   route: {via: [Russian]}
   sources:
@@ -673,6 +729,9 @@
 - uk: лафет
   de: die Lafette
   meaning: {en: gun carriage}
+  examples:
+    - uk: Гармата стоїть на дерев'яному *лафеті*.
+      de: Die Kanone steht auf einer *Lafette* aus Holz.
   status: confirmed
   route: {via: [Russian], root: Latin}
   sources:
@@ -684,6 +743,11 @@
   de: der Stich
   meaning: {en: bayonet, de: das Bajonett}
   german_meaning: {en: "stab, sting, stitch", uk: "укол, стібок"}
+  examples:
+    - uk: Солдат прикріпив *штик* до рушниці.
+      de: Der Soldat steckte das Bajonett auf das Gewehr.
+    - de: Der *Stich* der Wespe tut weh.
+      uk: Укус оси болить.
   status: confirmed
   route: {via: [Polish, Russian]}
   sources:
@@ -694,6 +758,9 @@
 - uk: штуцер
   de: der Stutzen
   meaning: {en: "pipe fitting, nozzle; old short rifle"}
+  examples:
+    - uk: Мисливець зарядив старий *штуцер*.
+      de: Der Jäger lud den alten *Stutzen*.
   status: confirmed
   sources:
     - id: esum
@@ -705,6 +772,9 @@
 - uk: гаубиця
   de: die Haubitze
   meaning: {en: howitzer}
+  examples:
+    - uk: У музеї стоїть стара *гаубиця*.
+      de: Im Museum steht eine alte *Haubitze*.
   status: confirmed
   route: {via: [Polish], root: Czech}
   sources:
@@ -716,6 +786,11 @@
   de: die Rangierung
   meaning: {en: line-up by height, de: die Aufstellung nach Größe}
   german_meaning: {en: arrangement; shunting, uk: розташування; маневрування}
+  examples:
+    - uk: Учні вишикувалися за *ранжиром*.
+      de: Die Schüler stellten sich der Größe nach auf.
+    - de: Die *Rangierung* der Waggons dauert eine Stunde.
+      uk: Маневрування вагонів триває годину.
   status: confirmed
   sources:
     - id: esum
@@ -726,6 +801,11 @@
   de: das Muster
   meaning: {en: military drill, de: der Drill}
   german_meaning: {en: "pattern, sample; military review (old)", uk: "зразок, візерунок; військовий огляд (застаріле)"}
+  examples:
+    - uk: Новобранців щодня чекала *муштра*.
+      de: Auf die Rekruten wartete jeden Tag der Drill.
+    - de: Das Kleid hat ein *Muster* aus Punkten.
+      uk: На сукні візерунок із крапок.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -737,6 +817,9 @@
 - uk: ранець
   de: der Ranzen
   meaning: {en: "knapsack, satchel"}
+  examples:
+    - uk: Школяр поклав книжки в *ранець*.
+      de: Der Schüler packte die Bücher in den *Ranzen*.
   status: confirmed
   sources:
     - id: esum
@@ -748,6 +831,11 @@
   de: der Panzer
   meaning: {en: "armour, shell", de: "die Rüstung, der Panzer"}
   german_meaning: {en: armour; tank, uk: панцир; танк}
+  examples:
+    - uk: Черепаха сховалася в *панцир*.
+      de: Die Schildkröte zog sich in ihren *Panzer* zurück.
+    - de: Vor dem Museum steht ein alter *Panzer*.
+      uk: Перед музеєм стоїть старий танк.
   status: confirmed
   route: {via: [Polish, Czech]}
   sources:
@@ -759,6 +847,9 @@
 - uk: рекрут
   de: der Rekrut
   meaning: {en: recruit}
+  examples:
+    - uk: "*Рекрути* отримали нову форму."
+      de: Die *Rekruten* bekamen neue Uniformen.
   status: confirmed
   route: {via: [Polish, Russian], root: French}
   sources:
@@ -769,6 +860,9 @@
 - uk: капрал
   de: der Korporal
   meaning: {en: corporal}
+  examples:
+    - uk: "*Капрал* розбудив солдатів о п'ятій."
+      de: Der *Korporal* weckte die Soldaten um fünf.
   status: confirmed
   route: {via: [Polish, Russian], root: Italian}
   sources:
@@ -780,6 +874,9 @@
 - uk: лейтенант
   de: der Leutnant
   meaning: {en: lieutenant}
+  examples:
+    - uk: Молодий *лейтенант* щойно закінчив академію.
+      de: Der junge *Leutnant* hat gerade die Akademie beendet.
   status: confirmed
   route: {via: [Russian], root: French}
   sources:
@@ -791,6 +888,11 @@
   de: der Feldjäger
   meaning: {en: government or army courier, de: der Militärkurier}
   german_meaning: {en: military policeman, uk: військовий поліцейський}
+  examples:
+    - uk: "*Фельд'єгер* привіз таємний лист."
+      de: Der Militärkurier brachte einen geheimen Brief.
+    - de: Der *Feldjäger* kontrolliert den Ausweis des Soldaten.
+      uk: Військовий поліцейський перевіряє документи солдата.
   status: confirmed
   sources:
     - id: esum
