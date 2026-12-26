@@ -299,3 +299,295 @@
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/шельма"
       says: "запозичене з німецької мови через посередництво польської"
+
+- uk: камрат
+  de: der Kamerad
+  meaning: {en: comrade}
+  standard: товариш
+  status: confirmed
+  route: {root: French}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/камрат"
+      says: "запозичене через посередництво німецької мови … з французької"
+    - id: besters-dilger-2002
+
+- uk: шваб
+  de: der Schwabe
+  meaning: {en: Swabian; German settler}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/шваб"
+      says: "запозичення з німецької мови"
+    - id: besters-dilger-2002
+  note: "Also a disrespectful word for any German."
+
+- uk: кушнір
+  de: der Kürschner
+  meaning: {en: furrier}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/кушнір"
+      says: "через польське посередництво запозичене з середньоверхньонімецької мови"
+    - id: besters-dilger-2002
+
+- uk: лимар
+  de: der Riemer
+  meaning: {en: harness maker}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/лимар"
+      says: "запозичено з німецької мови, можливо, через посередництво польської"
+
+- uk: шафар
+  de: der Schaffner
+  meaning: {en: "steward, housekeeper", de: der Verwalter}
+  german_meaning: {en: conductor (on a train), uk: кондуктор}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/шафар"
+      says: "запозичене (через польське посередництво) з давньоверхньонімецької мови"
+  note: "Old word. The German word once meant a steward too."
+
+- uk: банда
+  de: die Bande
+  meaning: {en: gang}
+  status: confirmed
+  route: {root: Italian}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/банда"
+      says: "запозичення з німецької мови"
+    - id: besters-dilger-2002
+
+- uk: грабар
+  de: der Gräber
+  meaning: {en: "digger, navvy", de: der Erdarbeiter}
+  german_meaning: {en: digger, uk: копач}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/грабар"
+      says: "запозичення з польської мови; п. grabarz походить від свн. grabaere"
+
+- uk: штивний
+  de: steif
+  meaning: {en: stiff}
+  standard: "негнучкий, цупкий"
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/штивний"
+      says: "запозичення з німецької мови (можливе польське посередництво)"
+
+- uk: респект
+  de: der Respekt
+  meaning: {en: respect}
+  status: confirmed
+  route: {root: French}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/респект"
+      says: "запозичене з французької мови, очевидно, через німецьку"
+
+- uk: скепсис
+  de: die Skepsis
+  meaning: {en: scepticism}
+  status: confirmed
+  route: {root: Greek}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/скепсис"
+      says: "запозичено з грецької мови, очевидно, через посередництво німецької"
+
+- uk: семіт
+  de: der Semit
+  meaning: {en: Semite}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/семіт"
+      says: "запозичення з німецької мови"
+
+- uk: шмуклер
+  de: der Schmuckler
+  meaning: {en: maker of braids and trimmings, de: der Posamentierer}
+  german_meaning: {en: maker of trimmings (old word), uk: майстер оздоблень (застаріле)}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/шмуклер"
+      says: "запозичення з німецької мови"
+  note: "Old word."
+
+- uk: люмпен
+  de: das Lumpenproletariat
+  meaning: {en: person living outside society, de: der Lumpenproletarier}
+  german_meaning: {en: the lowest class of society, uk: найнижчий прошарок суспільства}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/люмпен"
+      says: "запозиченого з німецької мови"
+  note: "Derogatory."
+
+- uk: лютеранин
+  de: der Lutheraner
+  meaning: {en: Lutheran}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/лютеранин"
+      says: "видозмінене запозичення з німецької мови"
+
+- uk: кельт
+  de: der Kelte
+  meaning: {en: Celt}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/кельт"
+      says: "запозичення з німецької мови"
+
+- uk: шляхта
+  de: slahte
+  meaning: {en: "nobility, gentry", de: der Adel}
+  german_meaning: {en: "family line, kind (Middle High German)", uk: "рід, плем'я"}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/шляхта"
+      says: "запозичення з польської мови; п. szlachta походить від свн. slahte"
+  note: "Related to today's das Geschlecht."
+
+- uk: швед
+  de: der Schwede
+  meaning: {en: Swede}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/швед"
+      says: "запозичення з німецької мови"
+
+- uk: гицель
+  de: der Hitzel
+  meaning: {en: dog catcher; rascal, de: der Hundefänger}
+  german_meaning: {en: dog catcher (dialect word), uk: гицель (діалектне)}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/гицель"
+      says: "через польське посередництво запозичене з німецької мови"
+    - id: besters-dilger-2002
+
+- uk: драб
+  de: der Trabant
+  meaning: {en: ragged fellow; foot soldier, de: der Landstreicher}
+  german_meaning: {en: bodyguard; satellite, uk: охоронець; супутник}
+  status: confirmed
+  route: {via: [Polish, Czech]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/драб"
+      says: "зводиться до нім. Drabánt, Trabánt"
+  note: "Old word."
+
+- uk: форналь
+  de: der Vornagel
+  meaning: {en: stableman, de: der Pferdeknecht}
+  german_meaning: {en: pin at the front of a cart shaft (old word), uk: шворінь на кінці дишла (застаріле)}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/форналь"
+      says: "походить від н. Vornagel"
+  note: "Old word."
+
+- uk: кухар
+  de: kochen
+  meaning: {en: cook, de: der Koch}
+  german_meaning: {en: to cook, uk: варити}
+  status: confirmed
+  route: {via: [Polish, Czech], root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/кухар"
+      says: "походить від двн. kochôn «варити»"
+
+- uk: ракло
+  de: der Rekel
+  meaning: {en: "tramp, thief", de: der Strolch}
+  german_meaning: {en: lout, uk: нечема}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/ракло"
+      says: "запозичення з німецької мови"
+  note: "Rude."
+
+- uk: крижмо
+  de: der Chrisam
+  meaning: {en: christening cloth, de: das Tauftuch}
+  german_meaning: {en: holy oil, uk: миро}
+  status: confirmed
+  route: {via: [Polish, Czech], root: Greek}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/крижмо"
+      says: "запозичене через польське і, далі, чеське посередництво з давньоверхньонімецької мови"
+
+- uk: шафер
+  de: der Schaffer
+  meaning: {en: best man, de: der Trauzeuge}
+  german_meaning: {en: steward; master of ceremonies at a wedding (old), uk: управитель; розпорядник на весіллі (застаріле)}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/шафер"
+      says: "запозичення з німецької мови"
+
+- uk: кавалер
+  de: der Kavalier
+  meaning: {en: suitor; dance partner; holder of an order, de: der Verehrer; der Ordensträger}
+  german_meaning: {en: gentleman, uk: галантний чоловік}
+  status: confirmed
+  route: {via: [Polish, French], root: Italian}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/кавалер"
+      says: "запозичене через посередництво польської, німецької та французької мов з італійської"
+
+- uk: банкрут
+  de: der Bankrott
+  meaning: {en: bankrupt person, de: der Bankrotteur}
+  german_meaning: {en: bankruptcy, uk: банкрутство}
+  status: confirmed
+  route: {via: [Polish, Russian], root: Italian}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/банкрут"
+      says: "через польську і російську мови запозичено з французької і німецької мов"
+
+- uk: гурт
+  de: die Hürde
+  meaning: {en: "group, band; herd", de: die Gruppe; die Herde}
+  german_meaning: {en: hurdle; pen for sheep, uk: "бар'єр; загорожа для овець"}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/гурт"
+      says: "запозичення з польської мови; … походить від двн. hurt"
+  note: "Гурт as the rim of a coin is another loan, from der Gurt."

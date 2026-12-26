@@ -337,3 +337,239 @@
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/кегля"
       says: "запозичення з німецької мови"
+
+- uk: альт
+  de: der Alt
+  meaning: {en: alto (voice); viola, de: der Alt; die Bratsche}
+  german_meaning: {en: alto (only the voice), uk: альт (лише голос)}
+  status: confirmed
+  route: {via: [Polish], root: Italian}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/альт"
+      says: "через польську і, очевидно, німецьку мови … запозичено з італійської"
+
+- uk: горн
+  de: das Horn
+  meaning: {en: bugle, de: das Signalhorn}
+  german_meaning: {en: horn, uk: ріг}
+  status: confirmed
+  route: {via: [Russian]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/горн"
+      says: "через російську мову запозичено з німецької"
+  note: "Not the furnace: горн in a forge is a Slavic word."
+
+- uk: дримба
+  de: die Trommel
+  meaning: {en: jaw harp, de: die Maultrommel}
+  german_meaning: {en: drum, uk: барабан}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/дримба"
+      says: "запозичення з німецької мови"
+    - id: besters-dilger-2002
+
+- uk: камертон
+  de: der Kammerton
+  meaning: {en: tuning fork, de: die Stimmgabel}
+  german_meaning: {en: concert pitch, uk: еталонний тон}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/камертон"
+      says: "запозичення з німецької мови"
+
+- uk: клавір
+  de: das Klavier
+  meaning: {en: keyboard instrument; piano score, de: das Tasteninstrument; der Klavierauszug}
+  german_meaning: {en: piano, uk: "піаніно, фортепіано"}
+  status: confirmed
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/клавір"
+      says: "запозичення з німецької мови"
+
+- uk: квінтет
+  de: das Quintett
+  meaning: {en: quintet}
+  status: confirmed
+  route: {root: Italian}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/квінтет"
+      says: "очевидно, через німецьке посередництво … запозичено з італійської"
+
+- uk: статист
+  de: der Statist
+  meaning: {en: extra (in a film or play)}
+  status: confirmed
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/статист"
+      says: "очевидно, запозичення з німецької мови"
+
+- uk: кіно
+  de: das Kino
+  meaning: {en: cinema}
+  status: confirmed
+  route: {via: [Russian], root: Greek}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/кіно"
+      says: "очевидно, запозичене з німецької мови за посередництвом російської"
+
+- uk: кінематограф
+  de: der Kinematograph
+  meaning: {en: film-making, de: die Filmkunst}
+  german_meaning: {en: early film projector, uk: ранній кінопроєктор}
+  status: confirmed
+  route: {via: [Russian, Polish], root: French}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/кінематограф"
+      says: "запозичено з французької мови за посередництвом німецької"
+
+- uk: гастролі
+  de: die Gastrolle
+  meaning: {en: "guest performances, tour", de: das Gastspiel}
+  german_meaning: {en: guest role, uk: роль запрошеного актора}
+  status: confirmed
+  route: {via: [Russian]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/гастролі"
+      says: "запозичене з німецької мови, очевидно, за посередництвом російської"
+
+- uk: шулер
+  de: der Scholderer
+  meaning: {en: card sharp, de: der Falschspieler}
+  german_meaning: {en: keeper of a gambling place, uk: власник грального закладу}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/шулер"
+      says: "запозичене з німецької мови (за польським посередництвом)"
+    - id: besters-dilger-2002
+  note: "An old German word that is no longer used."
+
+- uk: жарт
+  de: serten
+  meaning: {en: joke, de: der Scherz}
+  german_meaning: {en: "to deceive, to torment", uk: "обдурювати, мучити"}
+  status: confirmed
+  route: {via: [Polish, Czech]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/жарт"
+      says: "через посередництво польської і чеської мов запозичено з середньоверхньонімецької"
+  note: "A Middle High German word that no longer exists."
+
+- uk: піротехніка
+  de: die Pyrotechnik
+  meaning: {en: pyrotechnics}
+  status: confirmed
+  route: {root: Greek}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/піротехніка"
+      says: "запозичення із західноєвропейських мов (очевидно, безпосередньо з німецької)"
+
+- uk: гантель
+  de: die Hantel
+  meaning: {en: dumbbell}
+  status: confirmed
+  route: {via: [Russian]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/гантель"
+      says: "через російську мову запозичене з німецької"
+
+- uk: марш
+  de: der Marsch
+  meaning: {en: march}
+  status: confirmed
+  route: {root: French}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/марш"
+      says: "через посередництво німецької мови … запозичено з французької"
+
+- uk: постамент
+  de: das Postament
+  meaning: {en: pedestal}
+  status: confirmed
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/постамент"
+      says: "запозичення з німецької мови"
+
+- uk: вальс
+  de: der Walzer
+  meaning: {en: waltz}
+  status: confirmed
+  route: {via: [Russian, French]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/вальс"
+      says: "запозичено з французької мови; … походить від н. Walzer"
+  note: "Borrowed from French, which has it from German."
+
+- uk: рима
+  de: der Reim
+  meaning: {en: rhyme}
+  status: confirmed
+  route: {root: French}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/рима"
+      says: "запозичення із середньоверхньонімецької мови"
+
+- uk: куншт
+  de: die Kunst
+  meaning: {en: picture; trick (old word), de: das Bild; das Kunststück}
+  german_meaning: {en: art, uk: мистецтво}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/куншт"
+      says: "походить від свн. kunst"
+  note: "Old word."
+
+- uk: кніксен
+  de: der Knicks
+  meaning: {en: curtsy}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/кніксен"
+      says: "запозичення з німецької мови"
+
+- uk: фукс
+  de: der Fuchs
+  meaning: {en: lucky shot (in billiards), de: der Glückstreffer}
+  german_meaning: {en: fox, uk: лис}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/фукс"
+      says: "запозичення з німецької мови"
+    - id: besters-dilger-2002
+  note: "Old word."
+
+- uk: трефа
+  de: das Treff
+  meaning: {en: club (in cards), de: das Kreuz}
+  status: confirmed
+  route: {root: French}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/трефа"
+      says: "запозичення з німецької мови"
