@@ -1,6 +1,9 @@
 - uk: ратуша
   de: das Rathaus
   meaning: {en: town hall}
+  examples:
+    - uk: Годинник на *ратуші* б'є дванадцяту.
+      de: Die Uhr am *Rathaus* schlägt zwölf.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -13,6 +16,9 @@
 - uk: рада
   de: der Rat
   meaning: {en: "council; advice"}
+  examples:
+    - uk: Міська *рада* збирається в середу.
+      de: Der *Rat* der Stadt tagt am Mittwoch.
   status: confirmed
   route: {via: [Polish, Czech]}
   sources:
@@ -25,6 +31,9 @@
 - uk: бургомістр
   de: der Bürgermeister
   meaning: {en: mayor}
+  examples:
+    - uk: "*Бургомістр* відкрив нову школу."
+      de: Der *Bürgermeister* hat eine neue Schule eröffnet.
   status: confirmed
   sources:
     - id: esum
@@ -35,6 +44,9 @@
 - uk: війт
   de: der Vogt
   meaning: {en: village or town head (historical)}
+  examples:
+    - uk: "*Війт* судив селян за крадіжку."
+      de: Der *Vogt* richtete über die Bauern wegen Diebstahls.
   status: confirmed
   route: {via: [Polish], root: Latin}
   sources:
@@ -47,6 +59,11 @@
   de: die Zeche
   meaning: {en: "guild; factory shop", de: "die Zunft, die Werkhalle"}
   german_meaning: {en: "colliery; bill at a pub", uk: "шахта, рахунок у шинку"}
+  examples:
+    - uk: Ковалі мали свій *цех*.
+      de: Die Schmiede hatten ihre eigene Zunft.
+    - de: Heute bezahle ich die *Zeche* im Wirtshaus.
+      uk: Сьогодні я плачу за рахунком у шинку.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -59,6 +76,9 @@
 - uk: герцог
   de: der Herzog
   meaning: {en: duke}
+  examples:
+    - uk: "*Герцог* жив у великому замку."
+      de: Der *Herzog* wohnte in einem großen Schloss.
   status: confirmed
   sources:
     - id: encyclopedia
@@ -66,6 +86,9 @@
 - uk: лицар, рицар
   de: der Ritter
   meaning: {en: knight}
+  examples:
+    - uk: "*Лицар* сів на коня і взяв меч."
+      de: Der *Ritter* stieg aufs Pferd und nahm sein Schwert.
   status: confirmed
   route: {via: [Polish, Czech]}
   sources:
@@ -78,6 +101,11 @@
   de: das Erbe
   meaning: {en: coat of arms, de: das Wappen}
   german_meaning: {en: inheritance, uk: спадщина}
+  examples:
+    - uk: На *гербі* міста зображений лев.
+      de: Das Wappen der Stadt zeigt einen Löwen.
+    - de: Dieses Haus ist das *Erbe* meiner Großmutter.
+      uk: Цей дім — спадщина моєї бабусі.
   status: confirmed
   route: {via: [Polish, Czech]}
   sources:
@@ -93,6 +121,9 @@
 - uk: ґвалт
   de: die Gewalt
   meaning: {en: "uproar, violence"}
+  examples:
+    - uk: Вони забрали худобу *ґвалтом*.
+      de: Sie nahmen das Vieh mit *Gewalt* mit.
   status: confirmed
   sources:
     - id: esum
@@ -166,6 +197,9 @@
 - uk: арешт
   de: der Arrest
   meaning: {en: "arrest, detention"}
+  examples:
+    - uk: Солдат отримав три дні *арешту*.
+      de: Der Soldat bekam drei Tage *Arrest*.
   status: confirmed
   route: {root: Latin}
   sources:
@@ -178,6 +212,11 @@
   de: der Turm
   meaning: {en: prison, de: das Gefängnis}
   german_meaning: {en: tower, uk: "вежа, башта"}
+  examples:
+    - uk: Злодій просидів у *тюрмі* два роки.
+      de: Der Dieb saß zwei Jahre im Gefängnis.
+    - de: Vom *Turm* sieht man die ganze Stadt.
+      uk: З вежі видно все місто.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -189,6 +228,9 @@
 - uk: шпиталь
   de: das Spital
   meaning: {en: hospital}
+  examples:
+    - uk: Поранених привезли до *шпиталю*.
+      de: Die Verletzten wurden ins *Spital* gebracht.
   status: confirmed
   route: {root: Latin}
   sources:
@@ -202,6 +244,9 @@
 - uk: бундестаг
   de: der Bundestag
   meaning: {en: Bundestag}
+  examples:
+    - uk: "*Бундестаг* засідає в Берліні."
+      de: Der *Bundestag* tagt in Berlin.
   status: confirmed
   sources:
     - id: encyclopedia
@@ -209,6 +254,9 @@
 - uk: рейхстаг
   de: der Reichstag
   meaning: {en: Reichstag}
+  examples:
+    - uk: Туристи піднімаються на купол *Рейхстагу*.
+      de: Die Touristen steigen in die Kuppel des *Reichstags*.
   status: confirmed
   sources:
     - id: klimchuk-2009
@@ -216,6 +264,9 @@
 - uk: ґрунт
   de: der Grund
   meaning: {en: "soil, ground"}
+  examples:
+    - uk: "*Ґрунт* біля річки дуже вологий."
+      de: Der *Grund* am Fluss ist sehr feucht.
   status: confirmed
   sources:
     - id: esum
@@ -228,6 +279,9 @@
 - uk: ґрунтовний
   de: gründlich
   meaning: {en: thorough}
+  examples:
+    - uk: Лікарка провела *ґрунтовне* обстеження.
+      de: Die Ärztin machte eine *gründliche* Untersuchung.
   status: confirmed
   sources:
     - id: esum
@@ -239,6 +293,11 @@
   de: das Kleinod
   meaning: {en: regalia, de: die Insignien}
   german_meaning: {en: "jewel, gem", uk: коштовність}
+  examples:
+    - uk: Козацькі *клейноди* зберігаються в музеї.
+      de: Die Insignien der Kosaken liegen im Museum.
+    - de: Dieser Ring ist ein altes *Kleinod*.
+      uk: Цей перстень — давня коштовність.
   status: confirmed
   sources:
     - id: esum
@@ -249,6 +308,9 @@
 - uk: штандарт
   de: die Standarte
   meaning: {en: "standard, banner"}
+  examples:
+    - uk: Над палацом майорить *штандарт* короля.
+      de: Über dem Palast weht die *Standarte* des Königs.
   status: confirmed
   route: {via: [Polish, Russian], root: French}
   sources:
@@ -261,6 +323,9 @@
 - uk: каплиця
   de: die Kapelle
   meaning: {en: chapel}
+  examples:
+    - uk: На горі стоїть маленька *каплиця*.
+      de: Auf dem Berg steht eine kleine *Kapelle*.
   status: confirmed
   route: {via: [Polish], root: Latin}
   sources:
@@ -318,6 +383,9 @@
 - uk: адвокат
   de: der Advokat
   meaning: {en: lawyer}
+  examples:
+    - uk: Мій *адвокат* радить мовчати.
+      de: Mein *Advokat* rät mir zu schweigen.
   status: confirmed
   route: {root: Latin}
   sources:
@@ -329,6 +397,9 @@
 - uk: агітація
   de: die Agitation
   meaning: {en: political campaigning}
+  examples:
+    - uk: Перед виборами починається *агітація*.
+      de: Vor den Wahlen beginnt die *Agitation*.
   status: confirmed
   route: {root: Latin}
   sources:
@@ -340,6 +411,9 @@
 - uk: архів
   de: das Archiv
   meaning: {en: archive}
+  examples:
+    - uk: Історикиня працює в *архіві*.
+      de: Die Historikerin arbeitet im *Archiv*.
   status: confirmed
   route: {root: Greek}
   sources:
@@ -351,6 +425,9 @@
 - uk: граф
   de: der Graf
   meaning: {en: "count, earl"}
+  examples:
+    - uk: "*Граф* запросив гостей на полювання."
+      de: Der *Graf* lud Gäste zur Jagd ein.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -362,6 +439,9 @@
 - uk: лен
   de: das Lehen
   meaning: {en: fief (historical)}
+  examples:
+    - uk: Лицар отримав *лен* від короля.
+      de: Der Ritter bekam vom König ein *Lehen*.
   status: confirmed
   route: {via: [Polish, Russian, Czech]}
   sources:
@@ -373,6 +453,9 @@
 - uk: ленник
   de: der Lehnsmann
   meaning: {en: vassal (historical)}
+  examples:
+    - uk: "*Ленник* присягнув на вірність герцогові."
+      de: Der *Lehnsmann* schwor dem Herzog die Treue.
   status: confirmed
   route: {via: [Polish, Russian, Czech]}
   sources:
@@ -384,6 +467,11 @@
   de: der Bund
   meaning: {en: rebellion, de: der Aufstand}
   german_meaning: {en: "league, alliance", uk: "союз, спілка"}
+  examples:
+    - uk: Матроси підняли *бунт* на кораблі.
+      de: Die Matrosen begannen auf dem Schiff einen Aufstand.
+    - de: Die Städte schlossen einen *Bund*.
+      uk: Міста уклали союз.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -395,6 +483,9 @@
 - uk: нацизм
   de: der Nazismus
   meaning: {en: Nazism}
+  examples:
+    - uk: Цей музей розповідає про злочини *нацизму*.
+      de: Dieses Museum informiert über die Verbrechen des *Nazismus*.
   status: confirmed
   sources:
     - id: esum
@@ -405,6 +496,9 @@
 - uk: партія
   de: die Partei
   meaning: {en: "party; batch"}
+  examples:
+    - uk: Вона вступила до *партії*.
+      de: Sie ist in die *Partei* eingetreten.
   status: confirmed
   route: {root: Latin}
   sources:
@@ -416,6 +510,9 @@
 - uk: принц
   de: der Prinz
   meaning: {en: prince}
+  examples:
+    - uk: "*Принц* розбудив принцесу поцілунком."
+      de: Der *Prinz* weckte die Prinzessin mit einem Kuss.
   status: confirmed
   route: {root: French}
   sources:
