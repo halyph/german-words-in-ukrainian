@@ -428,6 +428,11 @@
   de: das Fräulein
   meaning: {en: lady-in-waiting, de: die Hofdame}
   german_meaning: {en: "miss, young lady", uk: "панна, дівчина"}
+  examples:
+    - uk: "*Фрейліна* супроводжувала королеву."
+      de: Die Hofdame begleitete die Königin.
+    - de: Früher nannte man junge Frauen *Fräulein*.
+      uk: Колись молодих жінок називали «панна».
   status: confirmed
   route: {via: [Russian]}
   sources:
@@ -439,6 +444,11 @@
   de: der Staat
   meaning: {en: state (of a country), de: der Bundesstaat}
   german_meaning: {en: "country, state", uk: держава}
+  examples:
+    - uk: Вона живе у *штаті* Техас.
+      de: Sie wohnt im Bundesstaat Texas.
+    - de: Der *Staat* baut neue Straßen.
+      uk: Держава будує нові дороги.
   status: confirmed
   route: {via: [Russian], root: Latin}
   sources:
@@ -450,6 +460,9 @@
 - uk: проект
   de: das Projekt
   meaning: {en: project}
+  examples:
+    - uk: Ми працюємо над новим *проектом*.
+      de: Wir arbeiten an einem neuen *Projekt*.
   status: confirmed
   route: {root: Latin}
   sources:
@@ -461,6 +474,9 @@
 - uk: резидент
   de: der Resident
   meaning: {en: resident}
+  examples:
+    - uk: "*Резидент* короля жив у столиці сусідньої держави."
+      de: Der *Resident* des Königs wohnte in der Hauptstadt des Nachbarlandes.
   status: confirmed
   route: {root: Latin}
   sources:
@@ -472,6 +488,9 @@
 - uk: магістрат
   de: der Magistrat
   meaning: {en: city council}
+  examples:
+    - uk: "*Магістрат* дозволив купцям торгувати на площі."
+      de: Der *Magistrat* erlaubte den Kaufleuten, auf dem Platz zu handeln.
   status: confirmed
   sources:
     - id: esum
@@ -482,6 +501,11 @@
   de: der Marschall
   meaning: {en: speaker of an assembly (historical), de: "der Landtagsmarschall, der Hofmarschall"}
   german_meaning: {en: marshal, uk: маршал}
+  examples:
+    - uk: "*Маршалок* відкрив засідання сейму."
+      de: Der Landtagsmarschall eröffnete die Sitzung.
+    - de: Der *Marschall* führte das Heer des Königs.
+      uk: Маршал вів військо короля.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -492,6 +516,9 @@
 - uk: солтис
   de: der Schultheiß
   meaning: {en: village head (historical)}
+  examples:
+    - uk: "*Солтис* збирав податки в селі."
+      de: Der *Schultheiß* sammelte im Dorf die Steuern ein.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -502,6 +529,9 @@
 - uk: канцлер
   de: der Kanzler
   meaning: {en: chancellor}
+  examples:
+    - uk: "*Канцлер* підписав угоду."
+      de: Der *Kanzler* unterschrieb den Vertrag.
   status: confirmed
   route: {root: Latin}
   sources:
@@ -512,6 +542,9 @@
 - uk: протест
   de: der Protest
   meaning: {en: protest}
+  examples:
+    - uk: Мешканці висловили *протест* проти шуму.
+      de: Die Bewohner äußerten *Protest* gegen den Lärm.
   status: confirmed
   route: {root: Latin}
   sources:
@@ -522,6 +555,9 @@
 - uk: кляштор
   de: das Kloster
   meaning: {en: Catholic monastery}
+  examples:
+    - uk: У *кляшторі* живуть дванадцять монахинь.
+      de: Im *Kloster* leben zwölf Nonnen.
   status: confirmed
   route: {via: [Polish], root: Latin}
   sources:
@@ -535,6 +571,11 @@
   de: die Stunde
   meaning: {en: Stundists (a Protestant movement), de: der Stundismus}
   german_meaning: {en: hour; lesson, uk: година; урок}
+  examples:
+    - uk: "*Штунда* поширилася серед селян півдня."
+      de: Der Stundismus verbreitete sich unter den Bauern im Süden.
+    - de: Der Film dauert eine *Stunde*.
+      uk: Фільм триває годину.
   status: confirmed
   sources:
     - id: esum
@@ -545,6 +586,11 @@
   de: hulden
   meaning: {en: "to pay tribute, to be a vassal", de: "Tribut zahlen, Vasall sein"}
   german_meaning: {en: "to subject, to be a vassal (Middle High German)", uk: "підкоряти, бути васалом"}
+  examples:
+    - uk: Князь *голдував* королю.
+      de: Der Fürst zahlte dem König Tribut.
+    - de: Für »Vasall sein« sagte man im Mittelalter auch *hulden*.
+      uk: Замість «бути васалом» у середньовіччі казали ще «гульден».
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -557,6 +603,9 @@
 - uk: авторитет
   de: die Autorität
   meaning: {en: authority}
+  examples:
+    - uk: Учителька має великий *авторитет*.
+      de: Die Lehrerin hat große *Autorität*.
   status: confirmed
   route: {via: [Polish], root: Latin}
   sources:
@@ -567,6 +616,9 @@
 - uk: гуманізм
   de: der Humanismus
   meaning: {en: humanism}
+  examples:
+    - uk: "*Гуманізм* ставить людину в центр."
+      de: Der *Humanismus* stellt den Menschen in den Mittelpunkt.
   status: confirmed
   route: {via: [Russian, Polish], root: Latin}
   sources:
@@ -577,6 +629,9 @@
 - uk: колектив
   de: das Kollektiv
   meaning: {en: "collective, team"}
+  examples:
+    - uk: Увесь *колектив* привітав колегу.
+      de: Das ganze *Kollektiv* gratulierte dem Kollegen.
   status: confirmed
   route: {via: [Russian], root: Latin}
   sources:
@@ -587,6 +642,9 @@
 - uk: шталмейстер
   de: der Stallmeister
   meaning: {en: master of the horse}
+  examples:
+    - uk: "*Шталмейстер* доглядав королівських коней."
+      de: Der *Stallmeister* kümmerte sich um die Pferde des Königs.
   status: confirmed
   route: {via: [Russian]}
   sources:
@@ -598,6 +656,9 @@
 - uk: пастор
   de: der Pastor
   meaning: {en: pastor}
+  examples:
+    - uk: "*Пастор* охрестив дитину."
+      de: Der *Pastor* taufte das Kind.
   status: confirmed
   route: {root: Latin}
   sources:
@@ -609,6 +670,11 @@
   de: die Exposition
   meaning: {en: "exhibition, display", de: die Ausstellung}
   german_meaning: {en: exposition (of a play), uk: експозиція (у драмі)}
+  examples:
+    - uk: Нова *експозиція* музею відкрита щодня.
+      de: Die neue Ausstellung des Museums ist täglich geöffnet.
+    - de: In der *Exposition* lernen wir die Helden des Dramas kennen.
+      uk: В експозиції ми знайомимося з героями драми.
   status: confirmed
   route: {root: Latin}
   sources:
@@ -619,6 +685,9 @@
 - uk: крематорій
   de: das Krematorium
   meaning: {en: crematorium}
+  examples:
+    - uk: Церемонія відбулася у *крематорії*.
+      de: Die Trauerfeier fand im *Krematorium* statt.
   status: confirmed
   route: {root: Latin}
   sources:
@@ -630,6 +699,11 @@
   de: die Rente
   meaning: {en: income from capital or land, de: die Kapitalrente}
   german_meaning: {en: pension, uk: пенсія}
+  examples:
+    - uk: Він живе на *ренту* від землі.
+      de: Er lebt von der Kapitalrente aus seinem Land.
+    - de: Meine Oma bekommt eine kleine *Rente*.
+      uk: Моя бабуся отримує невелику пенсію.
   status: confirmed
   route: {root: French}
   sources:
@@ -641,6 +715,11 @@
   de: das Attestat
   meaning: {en: certificate, de: das Zeugnis}
   german_meaning: {en: certificate (old word), uk: свідоцтво (застаріле)}
+  examples:
+    - uk: Учні отримали *атестати* про закінчення школи.
+      de: Die Schüler bekamen ihre Abschlusszeugnisse.
+    - de: Der Diener zeigte dem neuen Herrn sein *Attestat*.
+      uk: Слуга показав новому панові своє свідоцтво.
   status: confirmed
   route: {root: Latin}
   sources:
@@ -652,6 +731,11 @@
   de: das Kontor
   meaning: {en: office, de: das Büro}
   german_meaning: {en: trading office (old word), uk: торгова контора}
+  examples:
+    - uk: Зайдіть до *контори* й підпишіть папери.
+      de: Kommen Sie ins Büro und unterschreiben Sie die Papiere.
+    - de: Der Kaufmann hatte ein *Kontor* am Hafen.
+      uk: Купець мав торгову контору біля порту.
   status: confirmed
   route: {via: [Russian, Polish]}
   sources:
@@ -662,6 +746,9 @@
 - uk: маєстат
   de: die Majestät
   meaning: {en: "majesty, grandeur"}
+  examples:
+    - uk: Усі схилилися перед *маєстатом* короля.
+      de: Alle verneigten sich vor der *Majestät* des Königs.
   status: confirmed
   route: {via: [Polish], root: Latin}
   sources:
@@ -673,6 +760,9 @@
 - uk: орден
   de: der Orden
   meaning: {en: "order, medal"}
+  examples:
+    - uk: Їй вручили *орден* за мужність.
+      de: Sie bekam einen *Orden* für ihren Mut.
   status: confirmed
   route: {root: Latin}
   sources:
@@ -684,6 +774,9 @@
   de: der Bürgermeister
   meaning: {en: mayor}
   standard: бургомістр
+  examples:
+    - uk: "*Бурмістр* носив на шиї ланцюг міста."
+      de: Der *Bürgermeister* trug die Kette der Stadt um den Hals.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -695,6 +788,9 @@
 - uk: шарварок
   de: das Scharwerk
   meaning: {en: forced labour on roads, de: die Fronarbeit}
+  examples:
+    - uk: Навесні селян гнали на *шарварок*.
+      de: Im Frühling mussten die Bauern zum *Scharwerk*.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -706,6 +802,9 @@
 - uk: егіда
   de: die Ägide
   meaning: {en: "aegis, protection"}
+  examples:
+    - uk: Конкурс проходить під *егідою* міста.
+      de: Der Wettbewerb findet unter der *Ägide* der Stadt statt.
   status: confirmed
   route: {root: Greek}
   sources:
@@ -717,6 +816,11 @@
   de: das Kastell
   meaning: {en: Catholic church, de: die katholische Kirche}
   german_meaning: {en: small fort, uk: фортеця}
+  examples:
+    - uk: У неділю поляки йдуть до *костелу*.
+      de: Am Sonntag gehen die Polen in die katholische Kirche.
+    - de: Die Römer bauten ein *Kastell* am Rhein.
+      uk: Римляни збудували фортецю на Рейні.
   status: confirmed
   route: {via: [Polish, Czech], root: Latin}
   sources:
