@@ -363,17 +363,6 @@
       url: "https://goroh.pp.ua/Етимологія/курбелити"
       says: "не зовсім ясне; можливо, семантично видозмінене запозичення з німецької мови"
 
-- uk: ферфелити
-  de: der Verfall
-  meaning: {en: to snow heavily, de: dicht schneien}
-  german_meaning: {en: decay, uk: занепад}
-  status: unreliable
-  reason: sources-disagree
-  sources:
-    - id: esum
-      url: "https://goroh.pp.ua/Етимологія/ферфелити"
-      says: "очевидно, видозмінене запозичення з німецької мови"
-
 - uk: шнупорити
   de: schnuppern
   meaning: {en: "to rummage, to snoop", de: herumstöbern}

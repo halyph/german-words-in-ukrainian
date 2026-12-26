@@ -240,18 +240,6 @@
       says: "через польське посередництво запозичено з італійської мови"
     - id: blog-glossary
 
-- uk: криця
-  de: das Kritzeisen
-  meaning: {en: steel, de: der Stahl}
-  german_meaning: {en: iron covered with slag, uk: "залізо, вкрите шлаком"}
-  status: unreliable
-  reason: sources-disagree
-  sources:
-    - id: esum
-      url: "https://goroh.pp.ua/Етимологія/криця"
-      says: "очевидно, запозичення з німецької мови"
-    - id: besters-dilger-2002
-
 - uk: аквамарин
   de: der Aquamarin
   meaning: {en: aquamarine}
