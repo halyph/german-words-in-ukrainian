@@ -1,6 +1,9 @@
 - uk: нирка
   de: die Niere
   meaning: {en: kidney}
+  examples:
+    - uk: У людини дві *нирки*.
+      de: Der Mensch hat zwei *Nieren*.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -13,6 +16,9 @@
 - uk: амбулаторія
   de: das Ambulatorium
   meaning: {en: outpatient clinic}
+  examples:
+    - uk: Перев'язку зробили в *амбулаторії*.
+      de: Der Verband wurde im *Ambulatorium* gewechselt.
   status: confirmed
   route: {root: Latin}
   sources:
@@ -24,6 +30,9 @@
 - uk: ампутація
   de: die Amputation
   meaning: {en: amputation}
+  examples:
+    - uk: Лікарі врятували ногу від *ампутації*.
+      de: Die Ärzte bewahrten das Bein vor der *Amputation*.
   status: confirmed
   route: {root: Latin}
   sources:
@@ -35,6 +44,9 @@
 - uk: археологія
   de: die Archäologie
   meaning: {en: archaeology}
+  examples:
+    - uk: Вона вивчає *археологію* й любить розкопки.
+      de: Sie studiert *Archäologie* und liebt Ausgrabungen.
   status: confirmed
   route: {via: [Russian], root: Greek}
   sources:
@@ -46,6 +58,9 @@
 - uk: балістика
   de: die Ballistik
   meaning: {en: ballistics}
+  examples:
+    - uk: "*Балістика* вивчає рух куль і ракет."
+      de: Die *Ballistik* untersucht den Flug von Kugeln und Raketen.
   status: confirmed
   route: {root: Greek}
   sources:
@@ -57,6 +72,9 @@
 - uk: бацила
   de: der Bazillus
   meaning: {en: bacillus}
+  examples:
+    - uk: Під мікроскопом видно *бацили*.
+      de: Unter dem Mikroskop sieht man *Bazillen*.
   status: confirmed
   route: {root: Latin}
   sources:
@@ -99,6 +117,9 @@
 - uk: ботаніка
   de: die Botanik
   meaning: {en: botany}
+  examples:
+    - uk: Він захопився *ботанікою* ще в школі.
+      de: Er begeisterte sich schon in der Schule für *Botanik*.
   status: confirmed
   route: {root: Latin}
   sources:
@@ -110,6 +131,9 @@
 - uk: геологія
   de: die Geologie
   meaning: {en: geology}
+  examples:
+    - uk: "*Геологія* пояснює, як виникли гори."
+      de: Die *Geologie* erklärt, wie Berge entstanden sind.
   status: confirmed
   route: {root: Latin}
   sources:
@@ -121,6 +145,9 @@
 - uk: гідравліка
   de: die Hydraulik
   meaning: {en: hydraulics}
+  examples:
+    - uk: В екскаватора зламалася *гідравліка*.
+      de: Beim Bagger ist die *Hydraulik* kaputt.
   status: confirmed
   sources:
     - id: esum
@@ -142,6 +169,9 @@
 - uk: еротика
   de: die Erotik
   meaning: {en: eroticism}
+  examples:
+    - uk: У цьому романі багато *еротики*.
+      de: In diesem Roman gibt es viel *Erotik*.
   status: confirmed
   route: {root: Greek}
   sources:
@@ -153,6 +183,9 @@
 - uk: імунітет
   de: die Immunität
   meaning: {en: immunity}
+  examples:
+    - uk: Після щеплення з'являється *імунітет*.
+      de: Nach der Impfung entsteht *Immunität*.
   status: confirmed
   route: {root: Latin}
   sources:
@@ -164,6 +197,9 @@
 - uk: катетер
   de: der Katheter
   meaning: {en: catheter}
+  examples:
+    - uk: Медсестра ввела пацієнтові *катетер*.
+      de: Die Krankenschwester legte dem Patienten einen *Katheter*.
   status: confirmed
   route: {root: Greek}
   sources:
@@ -197,6 +233,9 @@
 - uk: клініка
   de: die Klinik
   meaning: {en: "clinic, hospital"}
+  examples:
+    - uk: Операцію зробили в дитячій *клініці*.
+      de: Die Operation fand in einer *Klinik* für Kinder statt.
   status: confirmed
   route: {root: Greek}
   sources:
@@ -208,6 +247,9 @@
 - uk: морфологія
   de: die Morphologie
   meaning: {en: morphology}
+  examples:
+    - uk: "*Морфологія* вивчає форми слів."
+      de: Die *Morphologie* untersucht die Formen der Wörter.
   status: confirmed
   route: {root: Greek}
   sources:
@@ -219,6 +261,9 @@
 - uk: планктон
   de: das Plankton
   meaning: {en: plankton}
+  examples:
+    - uk: Кити живляться *планктоном*.
+      de: Wale ernähren sich von *Plankton*.
   status: confirmed
   route: {via: [Russian]}
   sources:
@@ -230,6 +275,9 @@
 - uk: препарат
   de: das Präparat
   meaning: {en: "preparation, drug"}
+  examples:
+    - uk: Цей *препарат* допомагає від кашлю.
+      de: Dieses *Präparat* hilft gegen Husten.
   status: confirmed
   sources:
     - id: esum
@@ -240,6 +288,9 @@
 - uk: рецидив
   de: das Rezidiv
   meaning: {en: "relapse; repeat offence"}
+  examples:
+    - uk: Через рік у хворого стався *рецидив*.
+      de: Nach einem Jahr hatte der Kranke ein *Rezidiv*.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -251,6 +302,9 @@
 - uk: туберкульоз
   de: die Tuberkulose
   meaning: {en: tuberculosis}
+  examples:
+    - uk: Раніше багато людей помирало від *туберкульозу*.
+      de: Früher starben viele Menschen an *Tuberkulose*.
   status: confirmed
   sources:
     - id: esum
@@ -261,6 +315,9 @@
 - uk: фонетика
   de: die Phonetik
   meaning: {en: phonetics}
+  examples:
+    - uk: На *фонетиці* ми тренуємо вимову.
+      de: In *Phonetik* üben wir die Aussprache.
   status: confirmed
   sources:
     - id: esum
@@ -271,6 +328,9 @@
 - uk: циркуляція
   de: die Zirkulation
   meaning: {en: circulation}
+  examples:
+    - uk: Рух покращує *циркуляцію* крові.
+      de: Bewegung verbessert die *Zirkulation* des Blutes.
   status: confirmed
   route: {root: Latin}
   sources:
@@ -282,6 +342,9 @@
 - uk: шприц
   de: die Spritze
   meaning: {en: syringe}
+  examples:
+    - uk: Лікарка набрала ліки у *шприц*.
+      de: Die Ärztin zog das Medikament in die *Spritze* auf.
   status: confirmed
   sources:
     - id: esum
@@ -292,6 +355,9 @@
 - uk: примат
   de: der Primat
   meaning: {en: primacy}
+  examples:
+    - uk: Він вірить у *примат* розуму.
+      de: Er glaubt an den *Primat* der Vernunft.
   status: confirmed
   sources:
     - id: esum
