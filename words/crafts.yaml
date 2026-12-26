@@ -1626,6 +1626,9 @@
 - uk: кит
   de: der Kitt
   meaning: {en: putty}
+  examples:
+    - uk: Скло у вікні тримається на *киті*.
+      de: Die Fensterscheibe hält mit *Kitt*.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -1638,6 +1641,9 @@
 - uk: лата
   de: die Latte
   meaning: {en: "batten, lath"}
+  examples:
+    - uk: Покрівельник прибиває *лати* під черепицю.
+      de: Der Dachdecker nagelt *Latten* für die Dachziegel an.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -1650,6 +1656,9 @@
 - uk: шпуля
   de: die Spule
   meaning: {en: "bobbin, spool"}
+  examples:
+    - uk: На *шпулі* скінчилася нитка.
+      de: Auf der *Spule* ist kein Faden mehr.
   status: confirmed
   sources:
     - id: esum
@@ -1660,6 +1669,11 @@
   de: bolt
   meaning: {en: bolt, de: die Schraube; der Bolzen}
   german_meaning: {en: "bolt, pin", uk: "болт, штир"}
+  examples:
+    - uk: Закрути *болт* ключем.
+      de: Zieh die Schraube mit dem Schlüssel an.
+    - de: Auf Plattdeutsch heißt der Bolzen *Bolt*.
+      uk: Нижньонімецькою болт називається «болт».
   status: confirmed
   sources:
     - id: esum
@@ -1670,6 +1684,9 @@
 - uk: вальці
   de: die Walze
   meaning: {en: rollers}
+  examples:
+    - uk: Метал проходить крізь *вальці*.
+      de: Das Metall läuft durch die *Walzen*.
   status: confirmed
   sources:
     - id: esum
@@ -1680,6 +1697,11 @@
   de: die Reißkohle
   meaning: {en: charcoal pencil, de: die Zeichenkohle}
   german_meaning: {en: charcoal pencil (old word), uk: вугільний олівець (застаріле)}
+  examples:
+    - uk: Художник зробив ескіз *рашкулем*.
+      de: Der Künstler machte die Skizze mit Zeichenkohle.
+    - de: Früher zeichneten Maler mit *Reißkohle*.
+      uk: Колись художники малювали вугільним олівцем.
   status: confirmed
   sources:
     - id: esum
@@ -1691,6 +1713,11 @@
   meaning: {en: "crossbar, tie beam", de: der Querbalken}
   standard: ригель
   german_meaning: {en: "bolt, bar", uk: засув}
+  examples:
+    - uk: "*Регель* з'єднує дві колони."
+      de: Der Querbalken verbindet zwei Säulen.
+    - de: Schieb den *Riegel* vor die Tür.
+      uk: Засунь засув на дверях.
   status: confirmed
   route: {via: [Polish, Russian]}
   sources:
@@ -1701,6 +1728,9 @@
 - uk: шліхта
   de: die Schlichte
   meaning: {en: "size, finishing paste"}
+  examples:
+    - uk: Ткач наносить на нитки *шліхту*.
+      de: Der Weber trägt *Schlichte* auf die Fäden auf.
   status: confirmed
   sources:
     - id: esum
@@ -1710,6 +1740,9 @@
 - uk: шуфлювати
   de: schaufeln
   meaning: {en: to shovel}
+  examples:
+    - uk: Ми цілий ранок *шуфлювали* сніг.
+      de: Wir haben den ganzen Morgen Schnee *geschaufelt*.
   status: confirmed
   sources:
     - id: esum
@@ -1720,6 +1753,9 @@
 - uk: зензубель
   de: der Simshobel
   meaning: {en: rabbet plane}
+  examples:
+    - uk: Паз у дошці роблять *зензубелем*.
+      de: Den Falz im Brett macht man mit dem *Simshobel*.
   status: confirmed
   route: {via: [Russian]}
   sources:
@@ -1730,6 +1766,9 @@
 - uk: кернер
   de: der Körner
   meaning: {en: centre punch}
+  examples:
+    - uk: Познач місце отвору *кернером*.
+      de: Markiere das Bohrloch mit dem *Körner*.
   status: confirmed
   sources:
     - id: esum
@@ -1740,6 +1779,11 @@
   de: der Reif
   meaning: {en: "metal hoop, ferrule", de: die Zwinge}
   german_meaning: {en: hoop; frost, uk: обруч; іній}
+  examples:
+    - uk: На руків'ї ножа блищить *рихва*.
+      de: Am Griff des Messers glänzt eine Zwinge.
+    - de: Am Morgen lag *Reif* auf den Wiesen.
+      uk: Уранці на луках лежав іній.
   status: confirmed
   sources:
     - id: esum
@@ -1750,6 +1794,9 @@
   de: der Klotz
   meaning: {en: block of wood}
   standard: колода
+  examples:
+    - uk: Дід рубає дрова на *кльоці*.
+      de: Opa hackt Holz auf dem *Klotz*.
   status: confirmed
   sources:
     - id: esum
@@ -1761,6 +1808,9 @@
   de: die Speiche
   meaning: {en: spoke}
   standard: спиця
+  examples:
+    - uk: У колесі зламалася одна *шприха*.
+      de: Im Rad ist eine *Speiche* gebrochen.
   status: confirmed
   sources:
     - id: esum
@@ -1771,6 +1821,9 @@
 - uk: шлея
   de: die Siele
   meaning: {en: harness strap}
+  examples:
+    - uk: Кінь тягне воза в новій *шлеї*.
+      de: Das Pferd zieht den Wagen in einer neuen *Siele*.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -1782,6 +1835,9 @@
 - uk: дрезина
   de: die Draisine
   meaning: {en: railway handcar}
+  examples:
+    - uk: Робітники їхали колією на *дрезині*.
+      de: Die Arbeiter fuhren mit der *Draisine* auf den Schienen.
   status: confirmed
   sources:
     - id: esum
@@ -1792,6 +1848,9 @@
 - uk: ухналь
   de: der Hufnagel
   meaning: {en: horseshoe nail}
+  examples:
+    - uk: Коваль забиває *ухналі* в підкову.
+      de: Der Schmied schlägt *Hufnägel* in das Hufeisen.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -1803,6 +1862,11 @@
   de: fugen
   meaning: {en: "to plane the edge of a board, to joint", de: fügen}
   german_meaning: {en: to point (joints), uk: заповнювати шви}
+  examples:
+    - uk: Столяр *фугує* краї дощок.
+      de: Der Tischler fügt die Kanten der Bretter.
+    - de: Der Handwerker *fugt* die Kacheln im Bad.
+      uk: Майстер заповнює шви між кахлями у ванній.
   status: confirmed
   sources:
     - id: esum
@@ -1812,6 +1876,9 @@
 - uk: шпунтубель
   de: der Spundhobel
   meaning: {en: grooving plane}
+  examples:
+    - uk: "*Шпунтубелем* роблять жолобок у дошці."
+      de: Mit dem *Spundhobel* macht man eine Rille ins Brett.
   status: confirmed
   sources:
     - id: esum
@@ -1821,6 +1888,9 @@
 - uk: будувати
   de: buden
   meaning: {en: to build, de: bauen}
+  examples:
+    - uk: Наші сусіди *будують* новий дім.
+      de: Unsere Nachbarn bauen ein neues Haus.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -1832,6 +1902,9 @@
 - uk: "дишло, дишель"
   de: die Deichsel
   meaning: {en: shaft of a cart}
+  examples:
+    - uk: Коней запрягли до *дишла*.
+      de: Die Pferde wurden an die *Deichsel* gespannt.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -1843,6 +1916,11 @@
   de: der Kneip
   meaning: {en: "shoemaker's knife", de: das Schustermesser}
   german_meaning: {en: "shoemaker's knife (regional word)", uk: шевський ніж (регіональне)}
+  examples:
+    - uk: Швець ріже шкіру *ґнипом*.
+      de: Der Schuster schneidet das Leder mit dem Schustermesser.
+    - de: In manchen Gegenden heißt das Schustermesser *Kneip*.
+      uk: У деяких краях шевський ніж називають «кнайп».
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -1854,6 +1932,9 @@
 - uk: шалювати
   de: schalen
   meaning: {en: "to cover with boards, to panel"}
+  examples:
+    - uk: Вони *шалюють* стіни дошками.
+      de: Sie *schalen* die Wände mit Brettern.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -1864,6 +1945,9 @@
 - uk: "стельвага, штельвага"
   de: die Stellwaage
   meaning: {en: crossbar of a cart, de: das Ortscheit}
+  examples:
+    - uk: Посторонки прив'язали до *стельваги*.
+      de: Die Zugseile wurden am Ortscheit befestigt.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -1876,6 +1960,11 @@
   meaning: {en: reed of a loom, de: das Webblatt}
   standard: бердо
   german_meaning: {en: leaf; sheet, uk: листок; аркуш}
+  examples:
+    - uk: Ткаля протягує нитки крізь *блят*.
+      de: Die Weberin zieht die Fäden durch das Webblatt.
+    - de: Ein gelbes *Blatt* fiel vom Baum.
+      uk: Жовтий листок упав із дерева.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -1887,6 +1976,11 @@
   de: das Band
   meaning: {en: collar beam in a roof, de: der Kehlbalken}
   german_meaning: {en: "ribbon, band", uk: стрічка}
+  examples:
+    - uk: Крокви з'єднує міцна *банта*.
+      de: Ein starker Kehlbalken verbindet die Dachsparren.
+    - de: Sie bindet die Haare mit einem *Band* zusammen.
+      uk: Вона зав'язує волосся стрічкою.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -1898,6 +1992,9 @@
 - uk: клема
   de: die Klemme
   meaning: {en: "terminal, clamp"}
+  examples:
+    - uk: Під'єднай дріт до *клеми*.
+      de: Schließ den Draht an die *Klemme* an.
   status: confirmed
   sources:
     - id: esum
@@ -1908,6 +2005,9 @@
   de: der Gerber
   meaning: {en: tanner}
   standard: чинбар
+  examples:
+    - uk: "*Гарбар* вимочує шкури."
+      de: Der *Gerber* weicht die Häute ein.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -1920,6 +2020,9 @@
   de: der Damm
   meaning: {en: dam}
   standard: дамба
+  examples:
+    - uk: Бобри збудували *таму* на річці.
+      de: Die Biber haben am Fluss einen *Damm* gebaut.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -1931,6 +2034,11 @@
   de: die Hohlkehle
   meaning: {en: cove plane; cove moulding, de: der Hohlkehlhobel; die Hohlkehle}
   german_meaning: {en: "groove, cove moulding", uk: "жолобок, галтель"}
+  examples:
+    - uk: Столяр робить жолобок *галтелем*.
+      de: Der Tischler macht die Rille mit dem Hohlkehlhobel.
+    - de: Zwischen Wand und Decke verläuft eine *Hohlkehle*.
+      uk: Між стіною і стелею тягнеться жолобок.
   status: confirmed
   sources:
     - id: esum
@@ -1940,6 +2048,9 @@
 - uk: цикля
   de: die Ziehklinge
   meaning: {en: scraper (tool)}
+  examples:
+    - uk: Він зняв старий лак *циклею*.
+      de: Er hat den alten Lack mit der *Ziehklinge* entfernt.
   status: confirmed
   sources:
     - id: esum
@@ -1950,6 +2061,11 @@
   de: der Stangenzirkel
   meaning: {en: calliper, de: der Messschieber}
   german_meaning: {en: beam compass, uk: штанговий циркуль}
+  examples:
+    - uk: Виміряй діаметр *штангенциркулем*.
+      de: Miss den Durchmesser mit dem Messschieber.
+    - de: Mit dem *Stangenzirkel* zeichnet man sehr große Kreise.
+      uk: Штанговим циркулем креслять дуже великі кола.
   status: confirmed
   sources:
     - id: esum
@@ -1960,6 +2076,11 @@
   de: das Instrument
   meaning: {en: "tool, instrument", de: das Werkzeug; das Instrument}
   german_meaning: {en: instrument, uk: "інструмент, прилад"}
+  examples:
+    - uk: Поклади *інструменти* назад у ящик.
+      de: Leg das Werkzeug zurück in den Kasten.
+    - de: Die Ärztin legte die *Instrumente* bereit.
+      uk: Лікарка підготувала прилади.
   status: confirmed
   route: {via: [Polish, French], root: Latin}
   sources:
