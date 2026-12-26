@@ -228,3 +228,309 @@
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/пантофель"
       says: "очевидно, через польське і німецьке посередництво запозичено з французької мови"
+
+- uk: замша
+  de: das Sämischleder
+  meaning: {en: suede, de: das Wildleder}
+  german_meaning: {en: oil-tanned leather, uk: шкіра жирового дублення}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/замша"
+      says: "запозичено з середньоверхньонімецької мови через польську"
+    - id: besters-dilger-2002
+
+- uk: панчоха
+  de: der Bundschuh
+  meaning: {en: stocking, de: der Strumpf}
+  german_meaning: {en: laced shoe of a peasant, uk: селянський черевик зі шнурівкою}
+  status: confirmed
+  route: {via: [Polish, Slovak]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/панчоха"
+      says: "через польське і словацьке посередництво запозичено з німецької мови"
+    - id: besters-dilger-2002
+
+- uk: мантля
+  de: der Mantel
+  meaning: {en: "cloak, coat"}
+  standard: плащ
+  status: confirmed
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/мантля"
+      says: "запозичення з німецької мови"
+    - id: besters-dilger-2002
+
+- uk: шлейф
+  de: die Schleife
+  meaning: {en: train of a dress; trail, de: die Schleppe}
+  german_meaning: {en: "bow, loop; train of a dress (old)", uk: "бант, петля; шлейф сукні (застаріле)"}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/шлейф"
+      says: "запозичення з німецької мови"
+
+- uk: бант
+  de: das Band
+  meaning: {en: "bow, ribbon bow", de: die Schleife}
+  german_meaning: {en: "ribbon, tape", uk: стрічка}
+  status: confirmed
+  route: {via: [Russian, Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/бант"
+      says: "через російську або польську мову запозичено з німецької"
+
+- uk: бая
+  de: der Boi
+  meaning: {en: "flannelette, baize"}
+  standard: байка
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/бая"
+      says: "через польську мову запозичено з німецької"
+
+- uk: фалда
+  de: die Falte
+  meaning: {en: "fold, pleat"}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/фалда"
+      says: "через польське посередництво запозичене з німецької мови"
+    - id: besters-dilger-2002
+
+- uk: штиблети
+  de: die Stiefelette
+  meaning: {en: "men's shoes; gaiters", de: die Halbschuhe; die Gamaschen}
+  german_meaning: {en: ankle boot, uk: чобіток до щиколотки}
+  status: confirmed
+  route: {via: [Russian], root: Italian}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/штиблети"
+      says: "запозичене з італійської мови за посередництвом російської та німецької"
+
+- uk: шляра
+  de: der Schleier
+  meaning: {en: "frill, flounce", de: die Rüsche}
+  german_meaning: {en: veil, uk: вуаль}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/шляра"
+      says: "запозичене з німецької мови за посередництвом польської"
+
+- uk: камвольний
+  de: die Kammwolle
+  meaning: {en: worsted, de: aus Kammgarn}
+  german_meaning: {en: combed wool, uk: чесана вовна}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/камвольний"
+      says: "запозичення з німецької мови"
+
+- uk: штоф
+  de: der Stoff
+  meaning: {en: silk or wool fabric, de: "der Seidenstoff, der Wollstoff"}
+  german_meaning: {en: cloth; substance, uk: тканина; речовина}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/штоф"
+      says: "запозичення з німецької мови"
+    - id: besters-dilger-2002
+  note: "Штоф as an old measure and a bottle comes from another German word, der Stauf."
+
+- uk: мода
+  de: die Mode
+  meaning: {en: fashion}
+  status: confirmed
+  route: {root: French}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/мода"
+      says: "через посередництво німецької мови … запозичено з французької"
+
+- uk: фабра
+  de: die Farbe
+  meaning: {en: dye for a moustache, de: die Bartfarbe}
+  german_meaning: {en: "colour, paint", uk: "колір, фарба"}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/фабра"
+      says: "результат видозміни запозиченого нім. Farbe «фарба»"
+  note: "Old word."
+
+- uk: шик
+  de: der Schick
+  meaning: {en: "chic, style"}
+  status: confirmed
+  route: {via: [French]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/шик"
+      says: "походить з німецької мови"
+  note: "Borrowed from French, which has it from German."
+
+- uk: фіжми
+  de: das Fischbein
+  meaning: {en: "hoop skirt, farthingale", de: der Reifrock}
+  german_meaning: {en: whalebone, uk: китовий вус}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/фіжми"
+      says: "запозичене, очевидно, через польське посередництво з німецької мови"
+
+- uk: штапель
+  de: der Stapel
+  meaning: {en: "staple fibre, viscose fabric", de: die Viskose}
+  german_meaning: {en: "pile, stack", uk: "купа, стос"}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/штапель"
+      says: "запозичення з німецької мови"
+
+- uk: комір
+  de: das Koller
+  meaning: {en: collar, de: der Kragen}
+  german_meaning: {en: leather jerkin, uk: шкіряна безрукавка}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/комір"
+      says: "запозичення з польської мови; … походить від свн. kolner (koller, kollier) «комір, хомут»"
+
+- uk: криси
+  de: der Kritz
+  meaning: {en: hat brim, de: die Krempe}
+  german_meaning: {en: "scratch, line", uk: "риска, подряпина"}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/криси"
+      says: "очевидно, через польське посередництво запозичено з середньоверхньонімецької або середньонижньонімецької мови"
+  note: "An old German word that is no longer used."
+
+- uk: френзлі
+  de: die Franse
+  meaning: {en: fringe}
+  standard: торочки
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/френзлі"
+      says: "походять від н. Fränsel ( зменш. від Franse «бахрома, торочки»), свн. *franse, що через фр. ст. fringe, frenge пов'язане з етимологічно нез'ясованим лат. fimbria, fimbriae «бахрома, торочки»"
+
+- uk: рант
+  de: der Rand
+  meaning: {en: welt of a shoe, de: der Rahmen}
+  german_meaning: {en: edge, uk: край}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/рант"
+      says: "запозичення з німецької мови"
+    - id: besters-dilger-2002
+
+- uk: "брижі, брижа"
+  de: der Fries
+  meaning: {en: "ripples, wrinkles", de: "die Falten, die Kräuselwellen"}
+  german_meaning: {en: coarse cloth; frieze, uk: груба вовняна тканина; фриз}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/брижа"
+      says: "походить від нвн. Fries «фриз, грубе сукно», що, як і двн. brize « тс. », виводиться з французької мови"
+
+- uk: фіолетовий
+  de: violett
+  meaning: {en: "violet, purple"}
+  status: confirmed
+  route: {via: [Polish], root: French}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/фіолетовий"
+      says: "походить від нім. violett « тс. »"
+
+- uk: "галоша, калоша"
+  de: die Galosche
+  meaning: {en: galosh}
+  status: confirmed
+  route: {root: French}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/галоша"
+      says: "запозичення з німецької мови"
+
+- uk: лацкан
+  de: das Lätzchen
+  meaning: {en: lapel, de: das Revers}
+  german_meaning: {en: bib, uk: нагрудничок}
+  status: confirmed
+  route: {via: [Russian]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/лацкан"
+      says: "через посередництво російської мови запозичено з німецької"
+
+- uk: кепка
+  de: das Käppi
+  meaning: {en: cap, de: die Schirmmütze}
+  german_meaning: {en: "small soldier's cap", uk: військова шапочка}
+  status: confirmed
+  route: {via: [Polish, French]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/кепка"
+      says: "походить від швейц.-нім. Käppi"
+  note: "Borrowed from French, which has it from Swiss German."
+
+- uk: штрипка
+  de: die Strippe
+  meaning: {en: stirrup strap on trousers, de: der Steg}
+  german_meaning: {en: string, uk: мотузка}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/штрипка"
+      says: "запозичення з німецької мови"
+
+- uk: брокат
+  de: der Brokat
+  meaning: {en: brocade}
+  standard: парча
+  status: confirmed
+  route: {via: [Polish], root: Italian}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/брокат"
+      says: "через польське і німецьке посередництво"
+
+- uk: штапувати
+  de: steppen
+  meaning: {en: "to quilt, to stitch"}
+  standard: стьобати
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/штапувати"
+      says: "запозичення з німецької мови"

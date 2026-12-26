@@ -288,3 +288,125 @@
       url: "https://goroh.pp.ua/Етимологія/фальсифікат"
       says: "очевидно, через німецьке посередництво (н. Falsifikát) запозичене із середньовічної латини"
     - id: wiktionary
+
+- uk: пунктир
+  de: punktieren
+  meaning: {en: dotted line, de: die gepunktete Linie}
+  german_meaning: {en: to dot; to puncture, uk: ставити крапки; проколювати}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/пунктир"
+      says: "запозичення з німецької мови"
+
+- uk: папка
+  de: die Pappe
+  meaning: {en: folder, de: die Mappe}
+  german_meaning: {en: cardboard, uk: картон}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/папка"
+      says: "запозичення з німецької мови"
+
+- uk: семінар
+  de: das Seminar
+  meaning: {en: seminar}
+  status: confirmed
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/семінар"
+      says: "запозичення з німецької мови"
+
+- uk: факультет
+  de: die Fakultät
+  meaning: {en: faculty}
+  status: confirmed
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/факультет"
+      says: "запозичення з німецької мови"
+
+- uk: студент
+  de: der Student
+  meaning: {en: student}
+  status: confirmed
+  route: {via: [Polish], root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/студент"
+      says: "через польське посередництво запозичено з німецької мови"
+
+- uk: асистент
+  de: der Assistent
+  meaning: {en: assistant}
+  status: confirmed
+  route: {via: [Polish], root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/асистент"
+      says: "запозичено з німецької мови через польську"
+
+- uk: шмуцтитул
+  de: der Schmutztitel
+  meaning: {en: part title (divider page in a book), de: der Zwischentitel}
+  german_meaning: {en: half title (page before the title page), uk: авантитул}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/шмуцтитул"
+      says: "запозичення з ні-мецької мови"
+
+- uk: скандувати
+  de: skandieren
+  meaning: {en: to chant}
+  status: confirmed
+  route: {via: [Polish], root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/скандувати"
+      says: "запозичено з німецької мови, очевидно, через польську"
+
+- uk: кегль
+  de: der Kegel
+  meaning: {en: type size, de: die Schriftgröße}
+  german_meaning: {en: cone; skittle; body of a printing type, uk: конус; кегля; ніжка літери}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/кегль"
+      says: "запозичення з німецької мови"
+  note: "The dictionary ЕСУМ explains only the skittles, not the type size."
+
+- uk: лігатура
+  de: die Ligatur
+  meaning: {en: ligature}
+  status: confirmed
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/лігатура"
+      says: "через посередництво німецької мови … запозичено з середньолатинської"
+
+- uk: грифель
+  de: der Griffel
+  meaning: {en: slate pencil; pencil lead, de: die Bleistiftmine}
+  german_meaning: {en: slate pencil; stylus, uk: паличка для письма на дошці}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/грифель"
+      says: "запозичення з німецької мови"
+
+- uk: креслити
+  de: kritzen
+  meaning: {en: to draw (plans), de: zeichnen}
+  german_meaning: {en: to scratch (old word), uk: дряпати (застаріле)}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/креслити"
+      says: "запозичені з німецької мови"
