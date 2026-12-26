@@ -145,6 +145,28 @@
       says: "очевидно, через польське посередництво запозичене з німецької мови"
     - id: blog-glossary
 
+- uk: гімназія
+  de: das Gymnasium
+  meaning: {en: grammar school}
+  status: unreliable
+  reason: sources-disagree
+  route: {root: Greek}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/гімназія"
+      says: "через польське або німецьке посередництво"
+
+- uk: карта
+  de: die Karte
+  meaning: {en: map; playing card}
+  status: unreliable
+  reason: sources-disagree
+  route: {root: French}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/карта"
+      says: "через польську або німецьку … мову запозичено з французької"
+
 - uk: доцент
   de: der Dozent
   meaning: {en: associate professor, de: "der Dozent, der außerordentliche Professor"}

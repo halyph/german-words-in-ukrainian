@@ -273,6 +273,50 @@
     uk: "Гвоздяк наводить форму «шанц»."
     de: "Hwosdjak nennt die Form «шанц»."
 
+- uk: граната
+  de: die Granate
+  meaning: {en: "grenade, shell"}
+  status: unreliable
+  reason: sources-disagree
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/граната"
+      says: "запозичення з німецької або італійської мови"
+
+- uk: фланг
+  de: die Flanke
+  meaning: {en: flank}
+  status: unreliable
+  reason: sources-disagree
+  route: {via: [Russian]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/фланг"
+      says: "засвоєно у XVIII ст. через н. Flanke"
+
+- uk: мушкет
+  de: die Muskete
+  meaning: {en: musket}
+  status: unreliable
+  reason: sources-disagree
+  route: {root: Italian}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/мушкет"
+      says: "через посередництво польської та західноєвропейських мов … запозичено з італійської"
+
+- uk: ракета
+  de: die Rakete
+  meaning: {en: rocket}
+  status: unreliable
+  reason: sources-disagree
+  route: {root: Italian}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/ракета"
+      says: "запозичення з німецької або голландської мови"
+  note: "The tennis racket (ракетка) is another word, from French."
+
 - uk: багнет
   de: das Bajonett
   meaning: {en: bayonet}

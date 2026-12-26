@@ -207,6 +207,17 @@
       says: "запозичення з польської мови"
     - id: blog-glossary
 
+- uk: кандидат
+  de: der Kandidat
+  meaning: {en: candidate}
+  status: unreliable
+  reason: sources-disagree
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/кандидат"
+      says: "запозичення з німецької або латинської мови"
+
 - uk: король
   de: Karl (der Große)
   meaning: {en: king}

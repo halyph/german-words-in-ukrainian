@@ -311,6 +311,38 @@
       says: "запозичення з німецької мови"
     - id: encyclopedia
 
+- uk: фрахт
+  de: die Fracht
+  meaning: {en: freight}
+  status: unreliable
+  reason: sources-disagree
+  route: {via: [Russian]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/фрахт"
+      says: "запозичене з голландської або німецької мови через посередництво російської"
+
+- uk: карат
+  de: das Karat
+  meaning: {en: carat}
+  status: unreliable
+  reason: sources-disagree
+  route: {root: Arabic}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/карат"
+      says: "запозичення з німецької або італійської мови"
+
+- uk: квота
+  de: die Quote
+  meaning: {en: "quota, share"}
+  status: unreliable
+  reason: sources-disagree
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/квота"
+      says: "запозичення з німецької, англійської або італійської мови"
+
 - uk: штука
   de: das Stück
   meaning: {en: "piece, item"}

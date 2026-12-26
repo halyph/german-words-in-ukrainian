@@ -300,6 +300,17 @@
       says: "через польську мову запозичено із середньоверхньонімецької (з метатезою приголосних у більшості форм)"
     - id: besters-dilger-2002
 
+- uk: бодня
+  de: die Bütte
+  meaning: {en: wooden tub with a lid}
+  status: unreliable
+  reason: sources-disagree
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/бодня"
+      says: "через германське посередництво … або безпосередньо запозичено з латинської мови"
+
 - uk: пляшка
   de: die Flasche
   meaning: {en: bottle}
