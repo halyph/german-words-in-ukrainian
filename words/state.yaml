@@ -63,7 +63,7 @@
   sources:
     - id: encyclopedia
 
-- uk: лицар
+- uk: лицар, рицар
   de: der Ritter
   meaning: {en: knight}
   status: confirmed
@@ -487,3 +487,228 @@
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/солтис"
       says: "запозичення з польської мови; походить від нім. Schultheiss"
+
+- uk: канцлер
+  de: der Kanzler
+  meaning: {en: chancellor}
+  status: confirmed
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/канцлер"
+      says: "запозичення з німецької мови"
+
+- uk: протест
+  de: der Protest
+  meaning: {en: protest}
+  status: confirmed
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/протест"
+      says: "запозичення з латинської, пізніше з німецької мови"
+
+- uk: кляштор
+  de: das Kloster
+  meaning: {en: Catholic monastery}
+  status: confirmed
+  route: {via: [Polish], root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/кляштор"
+      says: "через німецьке … посередництво запозичено з латинської мови"
+    - id: besters-dilger-2002
+  note: "Old and regional."
+
+- uk: штунда
+  de: die Stunde
+  meaning: {en: Stundists (a Protestant movement), de: der Stundismus}
+  german_meaning: {en: hour; lesson, uk: година; урок}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/штунда"
+      says: "походить від н. Stunde"
+
+- uk: голдувати
+  de: hulden
+  meaning: {en: "to pay tribute, to be a vassal", de: "Tribut zahlen, Vasall sein"}
+  german_meaning: {en: "to subject, to be a vassal (Middle High German)", uk: "підкоряти, бути васалом"}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/голдувати"
+      says: "запозиченням з німецької мови"
+    - id: besters-dilger-2002
+  note: "Old word. Related to huldigen."
+
+- uk: авторитет
+  de: die Autorität
+  meaning: {en: authority}
+  status: confirmed
+  route: {via: [Polish], root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/авторитет"
+      says: "запозичено з німецької мови через польське посередництво"
+
+- uk: гуманізм
+  de: der Humanismus
+  meaning: {en: humanism}
+  status: confirmed
+  route: {via: [Russian, Polish], root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/гуманізм"
+      says: "запозичено через російську і через польську мови з німецької"
+
+- uk: колектив
+  de: das Kollektiv
+  meaning: {en: "collective, team"}
+  status: confirmed
+  route: {via: [Russian], root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/колектив"
+      says: "очевидно, через російське посередняцтво запозичене з німецької мови"
+
+- uk: шталмейстер
+  de: der Stallmeister
+  meaning: {en: master of the horse}
+  status: confirmed
+  route: {via: [Russian]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/шталмейстер"
+      says: "запозичене з німецької мови через російське посередництво"
+  note: "Old word. Today also a ringmaster in a circus."
+
+- uk: пастор
+  de: der Pastor
+  meaning: {en: pastor}
+  status: confirmed
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/пастор"
+      says: "запозичення з німецької мови"
+
+- uk: експозиція
+  de: die Exposition
+  meaning: {en: "exhibition, display", de: die Ausstellung}
+  german_meaning: {en: exposition (of a play), uk: експозиція (у драмі)}
+  status: confirmed
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/експозиція"
+      says: "запозичено з латинської мови, очевидно, через німецьку"
+
+- uk: крематорій
+  de: das Krematorium
+  meaning: {en: crematorium}
+  status: confirmed
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/крематорій"
+      says: "запозичення з німецької (і французької) мови"
+
+- uk: рента
+  de: die Rente
+  meaning: {en: income from capital or land, de: die Kapitalrente}
+  german_meaning: {en: pension, uk: пенсія}
+  status: confirmed
+  route: {root: French}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/рента"
+      says: "запозичено через німецьке посередництво"
+
+- uk: атестат
+  de: das Attestat
+  meaning: {en: certificate, de: das Zeugnis}
+  german_meaning: {en: certificate (old word), uk: свідоцтво (застаріле)}
+  status: confirmed
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/атестат"
+      says: "запозичення з латинської мови – атестат через німецьку … , інші два через польську"
+
+- uk: контора
+  de: das Kontor
+  meaning: {en: office, de: das Büro}
+  german_meaning: {en: trading office (old word), uk: торгова контора}
+  status: confirmed
+  route: {via: [Russian, Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/контора"
+      says: "запозичено за російським і польським посередництвом з німецької й голландської мов"
+
+- uk: маєстат
+  de: die Majestät
+  meaning: {en: "majesty, grandeur"}
+  status: confirmed
+  route: {via: [Polish], root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/маєстат"
+      says: "через посередництво польської та німецької мов … запозичено з латинської"
+  note: "Old word."
+
+- uk: орден
+  de: der Orden
+  meaning: {en: "order, medal"}
+  status: confirmed
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/орден"
+      says: "запозичення з німецької мови"
+
+- uk: "бурмістр, бурмистер"
+  de: der Bürgermeister
+  meaning: {en: mayor}
+  standard: бургомістр
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/бурмістр"
+      says: "походить від свн. burmēster «начальник городян»"
+  note: "Old word."
+
+- uk: шарварок
+  de: das Scharwerk
+  meaning: {en: forced labour on roads, de: die Fronarbeit}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/шарварок"
+      says: "запозичене через польське посередництво із середньоверхньонімецької мови"
+  note: "Old word. Today шарварок also means commotion."
+
+- uk: егіда
+  de: die Ägide
+  meaning: {en: "aegis, protection"}
+  status: confirmed
+  route: {root: Greek}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/егіда"
+      says: "через посередництво німецької і латинської мов … запозичено з грецької"
+
+- uk: "костел, костьол"
+  de: das Kastell
+  meaning: {en: Catholic church, de: die katholische Kirche}
+  german_meaning: {en: small fort, uk: фортеця}
+  status: confirmed
+  route: {via: [Polish, Czech], root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/костел"
+      says: "запозичення з польської мови; … походить від двн. kastel «фортеця»"

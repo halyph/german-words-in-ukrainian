@@ -306,3 +306,202 @@
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/шрам"
       says: "запозичення з німецької мови"
+
+- uk: бинт
+  de: die Binde
+  meaning: {en: bandage}
+  status: confirmed
+  route: {via: [Russian]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/бинт"
+      says: "запозичено через російську мову з німецької"
+
+- uk: гашиш
+  de: das Haschisch
+  meaning: {en: hashish}
+  status: confirmed
+  route: {via: [French], root: Arabic}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/гашиш"
+      says: "запозичення з німецької мови"
+
+- uk: колба
+  de: der Kolben
+  meaning: {en: flask, de: der Glaskolben}
+  german_meaning: {en: flask; piston, uk: колба; поршень}
+  status: confirmed
+  route: {via: [Russian, Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/колба"
+      says: "очевидно, через російське і польське посередництво запозичено з німецької мови"
+    - id: besters-dilger-2002
+
+- uk: концентрат
+  de: das Konzentrat
+  meaning: {en: concentrate}
+  status: confirmed
+  route: {via: [Russian], root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/концентрат"
+      says: "очевидно, за російським посередництвом запозичене з німецької мови"
+
+- uk: урологія
+  de: die Urologie
+  meaning: {en: urology}
+  status: confirmed
+  route: {root: Greek}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/урологія"
+      says: "запозичення із західноєвропейських мов, найвірогідніше, з німецької"
+
+- uk: імунний
+  de: immun
+  meaning: {en: immune}
+  status: confirmed
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/імунний"
+      says: "запозичення з німецької мови"
+
+- uk: фільтр
+  de: der Filter
+  meaning: {en: filter}
+  status: confirmed
+  route: {via: [French], root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/фільтр"
+      says: "запозичення з німецької мови"
+
+- uk: флюс
+  de: der Fluss
+  meaning: {en: "gumboil, swollen cheek", de: die dicke Backe}
+  german_meaning: {en: "river, flow", uk: "річка, потік"}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/флюс"
+      says: "запозичення з німецької мови"
+
+- uk: пластир
+  de: das Pflaster
+  meaning: {en: sticking plaster}
+  status: confirmed
+  route: {root: Greek}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/пластир"
+      says: "запозичення з давньоверхньонімецької мови"
+    - id: besters-dilger-2002
+
+- uk: ментол
+  de: das Menthol
+  meaning: {en: menthol}
+  status: confirmed
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/ментол"
+      says: "запозичення з німецької мови"
+
+- uk: аспірин
+  de: das Aspirin
+  meaning: {en: aspirin}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/аспірин"
+      says: "запозичення з німецької мови"
+
+- uk: вісмут
+  de: das Wismut
+  meaning: {en: bismuth}
+  standard: бісмут
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/вісмут"
+      says: "запозичення з німецької мови"
+  note: "Older name."
+
+- uk: статистика
+  de: die Statistik
+  meaning: {en: statistics}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/статистика"
+      says: "запозичення з німецької мови"
+
+- uk: трапеція
+  de: das Trapez
+  meaning: {en: trapezium (shape); trapeze}
+  status: confirmed
+  route: {via: [Russian], root: Greek}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/трапеція"
+      says: "німецьку … мови запозичено з середньолатинської"
+
+- uk: пранці
+  de: die Franzosen
+  meaning: {en: syphilis, de: die Syphilis}
+  standard: сифіліс
+  german_meaning: {en: the French, uk: французи}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/пранці"
+      says: "походить від нвн. Franzen, Franzosen «сифіліс, пранці»"
+  note: "Old word."
+
+- uk: генератор
+  de: der Generator
+  meaning: {en: generator}
+  status: confirmed
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/генератор"
+      says: "очевидно, запозичення з німецької мови"
+
+- uk: клістир
+  de: das Klistier
+  meaning: {en: enema, de: der Einlauf}
+  standard: клізма
+  status: confirmed
+  route: {root: Greek}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/клістир"
+      says: "запозичено з грецької мови, очевидно, за посередництвом латинської ( лат. clystēr(ium) і німецької"
+  note: "Old word."
+
+- uk: момент
+  de: der Moment
+  meaning: {en: moment}
+  status: confirmed
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/момент"
+      says: "запозичення з німецької мови"
+  note: "The moment in physics is das Moment in German."
+
+- uk: фокус
+  de: der Fokus
+  meaning: {en: focus}
+  status: confirmed
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/фокус"
+      says: "запозичення з німецької мови"
+  note: "Фокус as a conjuring trick comes from another German word, der Hokuspokus."
