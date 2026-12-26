@@ -114,6 +114,60 @@
       says: "запозичення з німецької мови"
     - id: lutsenko-2024
 
+- uk: категоричний
+  de: kategorisch
+  meaning: {en: categorical}
+  status: unreliable
+  reason: german-or-other
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/категоричний"
+      says: "запозичення з німецької або французької мови"
+
+- uk: нейтральний
+  de: neutral
+  meaning: {en: neutral}
+  status: unreliable
+  reason: german-or-other
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/нейтральний"
+      says: "запозичення з німецької або французької мови"
+
+- uk: спонтанний
+  de: spontan
+  meaning: {en: spontaneous}
+  status: unreliable
+  reason: german-or-other
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/спонтанний"
+      says: "запозичення з німецької або французької мови"
+
+- uk: грандіозний
+  de: grandios
+  meaning: {en: "grand, magnificent"}
+  status: unreliable
+  reason: german-or-other
+  route: {root: Italian}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/грандіозний"
+      says: "запозичення з німецької або французької мови"
+
+- uk: конкретний
+  de: konkret
+  meaning: {en: "concrete, specific"}
+  status: unreliable
+  reason: german-or-other
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/конкретний"
+      says: "видозмінене запозичення з німецької або французької мови"
+
 - uk: штудіювати
   de: studieren
   meaning: {en: to study closely, de: gründlich studieren}

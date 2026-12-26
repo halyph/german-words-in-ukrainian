@@ -62,6 +62,40 @@
       says: "запозичення з німецької мови"
     - id: lutsenko-2024
 
+- uk: атлет
+  de: der Athlet
+  meaning: {en: athlete}
+  status: unreliable
+  reason: german-or-other
+  route: {via: [Russian], root: Greek}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/атлет"
+      says: "запозичено через російську мову з німецької або французької"
+
+- uk: інвалід
+  de: der Invalide
+  meaning: {en: disabled person, de: der Mensch mit Behinderung}
+  german_meaning: {en: disabled soldier or worker (dated), uk: непрацездатний; поранений ветеран}
+  status: unreliable
+  reason: german-or-other
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/інвалід"
+      says: "запозичення з німецької чи французької мови"
+  note: "Dated and often felt as offensive. Better: людина з інвалідністю."
+
+- uk: ідеал
+  de: das Ideal
+  meaning: {en: ideal}
+  status: unreliable
+  reason: german-or-other
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/ідеал"
+      says: "запозичення з французької або німецької мови"
+
 - uk: штрейкбрехер
   de: der Streikbrecher
   meaning: {en: strike-breaker}

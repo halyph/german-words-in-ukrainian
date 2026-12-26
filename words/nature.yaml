@@ -92,6 +92,26 @@
       says: "запозичення з німецької мови"
     - id: wiktionary
 
+- uk: баркас
+  de: die Barkasse
+  meaning: {en: "launch, large rowing boat"}
+  status: unreliable
+  reason: german-or-other
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/баркас"
+      says: "запозичення з французької або німецької мови"
+
+- uk: тапір
+  de: der Tapir
+  meaning: {en: tapir}
+  status: unreliable
+  reason: german-or-other
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/тапір"
+      says: "запозичення з французької або німецької мови"
+
 - uk: шлагбаум
   de: der Schlagbaum
   meaning: {en: "barrier (road, railway)"}
