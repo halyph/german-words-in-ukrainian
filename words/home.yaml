@@ -446,6 +446,18 @@
       says: "псл. kotьlъ, запозичене з готської мови"
     - id: encyclopedia
 
+- uk: скриня
+  de: der Schrein
+  meaning: {en: chest, de: die Truhe}
+  german_meaning: {en: shrine; cabinet, uk: рака; шафка}
+  status: unreliable
+  reason: sources-disagree
+  route: {via: [Polish], root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/скриня"
+      says: "вважається запозиченням з латинської і (у східнослов'янські мови через польську) із середньоверхньонімецької мов"
+
 - uk: килим
   de: der Kelim
   meaning: {en: carpet}

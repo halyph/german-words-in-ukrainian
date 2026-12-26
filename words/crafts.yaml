@@ -904,6 +904,28 @@
       says: "запозичення з німецької мови"
     - id: wiktionary
 
+- uk: кайло
+  de: der Keil
+  meaning: {en: pickaxe, de: die Spitzhacke}
+  german_meaning: {en: wedge, uk: клин}
+  status: unreliable
+  reason: sources-disagree
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/кайло"
+      says: "неясне; можливо, є запозиченням з німецької мови"
+
+- uk: лудити
+  de: löten
+  meaning: {en: to coat with tin, de: verzinnen}
+  german_meaning: {en: to solder, uk: паяти}
+  status: unreliable
+  reason: sources-disagree
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/лудити"
+      says: "не зовсім ясне; здебільшого пояснюється як запозичення з німецької мови"
+
 - uk: шаблон
   de: die Schablone
   meaning: {en: "template, stencil"}

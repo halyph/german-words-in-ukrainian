@@ -174,6 +174,31 @@
       url: "https://goroh.pp.ua/Етимологія/вовна"
     - id: blog-glossary
 
+- uk: картуз
+  de: kartuse
+  meaning: {en: peaked cap, de: die Schirmmütze}
+  german_meaning: {en: paper bag for tobacco (Middle Low German), uk: паперовий кульок для тютюну}
+  status: unreliable
+  reason: sources-disagree
+  route: {via: [Russian], root: French}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/картуз"
+      says: "через російську і, очевидно, середньонижньонімецьку мови … запозичено з французької"
+  note: "Related to today's die Kartusche."
+
+- uk: туфля
+  de: der Tuffel
+  meaning: {en: shoe, de: der Halbschuh}
+  german_meaning: {en: slipper (Low German), uk: капець}
+  status: unreliable
+  reason: sources-disagree
+  route: {via: [Russian]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/туфля"
+      says: "від снн. tuffele, нн. tuffel «черевик, туфля»"
+
 - uk: капелюх
   de: die Kappe
   meaning: {en: hat}

@@ -761,6 +761,20 @@
       says: "через посередництво польської мови запозичено з німецької"
     - id: lviv-dictionary
 
+- uk: путня
+  de: die Bütte
+  meaning: {en: "bucket, tub", de: der Eimer}
+  standard: відро
+  german_meaning: {en: "tub, vat", uk: "чан, діжка"}
+  status: unreliable
+  reason: sources-disagree
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/путня"
+      says: "вважається запозиченим через польське посередництво з давньоверхньонімецької мови"
+    - id: besters-dilger-2002
+
 - uk: штайфувати
   de: steifen
   meaning: {en: "to starch, to stiffen"}

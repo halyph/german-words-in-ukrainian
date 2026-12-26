@@ -386,6 +386,16 @@
       says: "псл. ocьtъ, запозичене, очевидно, з готської мови"
     - id: blog-glossary
 
+- uk: крохмаль
+  de: das Kraftmehl
+  meaning: {en: starch, de: die Stärke}
+  german_meaning: {en: starch flour (old word), uk: крохмальне борошно (застаріле)}
+  status: unreliable
+  reason: weak-source
+  route: {via: [Polish]}
+  sources:
+    - id: wiktionary
+
 - uk: вермут
   de: der Wermut
   meaning: {en: vermouth}
