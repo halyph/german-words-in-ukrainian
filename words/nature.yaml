@@ -467,3 +467,389 @@
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/фіалка"
       says: "запозичене з німецької мови, можливо, через польське посередництво"
+
+- uk: барвінок
+  de: der Bärwinkel
+  meaning: {en: periwinkle, de: das Immergrün}
+  german_meaning: {en: periwinkle (old word), uk: барвінок (застаріле)}
+  status: confirmed
+  route: {via: [Polish, Czech], root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/барвінок"
+      says: "через польську і чеську мови запозичено з німецької"
+    - id: besters-dilger-2002
+
+- uk: каплун
+  de: der Kapaun
+  meaning: {en: capon}
+  status: confirmed
+  route: {via: [Polish, Czech], root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/каплун"
+      says: "через польське і, далі, старочеське посередництво запозичено з середньоверхньонімецької мови"
+    - id: besters-dilger-2002
+
+- uk: бегемот
+  de: der Behemoth
+  meaning: {en: hippopotamus, de: das Nilpferd}
+  german_meaning: {en: behemoth (a beast in the Bible), uk: чудовисько з Біблії}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/бегемот"
+      says: "запозичення з німецької мови"
+
+- uk: мушля
+  de: die Muschel
+  meaning: {en: shell}
+  status: confirmed
+  route: {via: [Polish], root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/мушля"
+      says: "через посередництво польської мови запозичено з німецької"
+    - id: besters-dilger-2002
+
+- uk: гейзер
+  de: der Geysir
+  meaning: {en: geyser}
+  status: confirmed
+  route: {via: [Russian]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/гейзер"
+      says: "запозичено з ісландської мови через німецьку … і російську"
+
+- uk: риф
+  de: das Riff
+  meaning: {en: reef}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/риф"
+      says: "запозичення з німецької мови"
+
+- uk: крона
+  de: die Krone
+  meaning: {en: crown of a tree, de: die Baumkrone}
+  german_meaning: {en: crown, uk: "корона, крона"}
+  status: confirmed
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/крона"
+      says: "запозичення з німецької мови"
+
+- uk: оркан
+  de: der Orkan
+  meaning: {en: hurricane}
+  standard: ураган
+  status: confirmed
+  route: {root: Dutch}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/оркан"
+      says: "через західно-слов'янські мови запозичено з німецької"
+  note: "Old word."
+
+- uk: валах
+  de: der Wallach
+  meaning: {en: "gelding, wether", de: der Wallach; der Hammel}
+  german_meaning: {en: gelding (only a horse), uk: кастрований кінь}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/валах"
+      says: "запозичення з німецької мови"
+    - id: besters-dilger-2002
+
+- uk: барка
+  de: die Barke
+  meaning: {en: river barge, de: der Lastkahn}
+  german_meaning: {en: small boat, uk: човен}
+  status: confirmed
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/барка"
+      says: "давнє запозичення з німецької мови"
+
+- uk: пікірувати
+  de: pikieren
+  meaning: {en: to prick out seedlings}
+  status: confirmed
+  route: {root: French}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/пікірувати"
+      says: "запозичення з німецької мови"
+    - id: besters-dilger-2002
+  note: "Not пікірувати in the sense of diving, which is said of a plane."
+
+- uk: бурт
+  de: der Bord
+  meaning: {en: "clamp, heap (of beets or potatoes)", de: die Miete}
+  german_meaning: {en: "edge; ship's side", uk: край; борт}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/бурт"
+      says: "запозичено через польську мову з німецької"
+    - id: besters-dilger-2002
+
+- uk: вегетація
+  de: die Vegetation
+  meaning: {en: "plant growth, growing season", de: das Pflanzenwachstum}
+  german_meaning: {en: plants of an area, uk: рослинність}
+  status: confirmed
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/вегетація"
+      says: "запозичення з німецької мови"
+
+- uk: вайда
+  de: der Waid
+  meaning: {en: woad (dye plant)}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/вайда"
+      says: "запозичення з німецької мови"
+
+- uk: штамб
+  de: der Stamm
+  meaning: {en: lower trunk of a tree, de: der untere Baumstamm}
+  german_meaning: {en: trunk; tribe, uk: "стовбур; плем'я"}
+  status: confirmed
+  route: {via: [Russian]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/штамб"
+      says: "запозичене з німецької мови, можливо, за посередництвом російської"
+
+- uk: трухан
+  de: der Truthahn
+  meaning: {en: turkey cock}
+  standard: індик
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/трухан"
+      says: "запозичення з німецької мови"
+    - id: besters-dilger-2002
+
+- uk: компас
+  de: der Kompass
+  meaning: {en: compass}
+  status: confirmed
+  route: {root: Italian}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/компас"
+      says: "очевидно, запозичення з німецької мови"
+
+- uk: трензель
+  de: die Trense
+  meaning: {en: snaffle bit}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/трензель"
+      says: "запозичення з німецької мови"
+
+- uk: рожа
+  de: die Rose
+  meaning: {en: mallow, de: "die Malve, die Stockrose"}
+  german_meaning: {en: rose, uk: троянда}
+  status: confirmed
+  route: {via: [Polish], root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/рожа"
+      says: "через німецьке посередництво походить від лат. rosa « тс. »"
+  note: "Regionally also a rose. Рожа is also the name of a skin disease."
+
+- uk: стодола
+  de: der Stadel
+  meaning: {en: barn, de: die Scheune}
+  status: confirmed
+  route: {via: [Polish, Czech]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/стодола"
+      says: "походять від двн. stadal «сарай, стодола, хлів, стійло»"
+
+- uk: "ґраса, ґраца"
+  de: die Kratze
+  meaning: {en: hoe, de: die Hacke}
+  standard: "сапа, мотика"
+  german_meaning: {en: scraper, uk: скребачка}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/ґраса"
+      says: "походить від свн. kratze «скребачка»"
+
+- uk: фільварок
+  de: das Vorwerk
+  meaning: {en: "farm, small manor"}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/фільварок"
+      says: "запозичення з польської мови; … походить від н. Vorwerk"
+  note: "Old word."
+
+- uk: петрушка
+  de: die Petersilie
+  meaning: {en: parsley}
+  status: confirmed
+  route: {via: [Polish], root: Greek}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/петрушка"
+      says: "через польське посередництво запозичено із середньоверхньонімецької мови"
+
+- uk: любисток
+  de: der Liebstöckel
+  meaning: {en: lovage}
+  status: confirmed
+  route: {via: [Polish], root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/любисток"
+      says: "через посередництво польської мови запозичено з німецької"
+
+- uk: павіан
+  de: der Pavian
+  meaning: {en: baboon}
+  status: confirmed
+  route: {root: French}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/павіан"
+      says: "через німецьке і голландське посередництво … запозичено з французької мови"
+
+- uk: страус
+  de: der Strauß
+  meaning: {en: ostrich}
+  status: confirmed
+  route: {via: [Russian], root: Greek}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/страус"
+      says: "очевидно, через посередництво російської мови запозичено з німецької"
+
+- uk: блават
+  de: blau
+  meaning: {en: cornflower, de: die Kornblume}
+  standard: волошка
+  german_meaning: {en: blue, uk: синій}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/блават"
+      says: "запозичено через польську мову з середньоверхньонімецької"
+  note: "Also an old word for blue silk cloth."
+
+- uk: жак
+  de: der Sack
+  meaning: {en: fyke net, de: die Reuse}
+  standard: ятір
+  german_meaning: {en: "bag, sack", uk: мішок}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/жак"
+      says: "через посередництво польської мови запозичено з німецької"
+  note: "An old word жак also meant a pupil."
+
+- uk: цуг
+  de: der Zug
+  meaning: {en: team of horses in a row, de: das Gespann}
+  german_meaning: {en: train; pull, uk: потяг; тяга}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/цуг"
+      says: "запозичене з німецької мови, можливо, через посередництво польської"
+  note: "Old word."
+
+- uk: редька
+  de: der Rettich
+  meaning: {en: radish}
+  status: confirmed
+  route: {root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/редька"
+      says: "запозичене через посередництво германських мов … з латинської"
+
+- uk: пастернак
+  de: die Pastinake
+  meaning: {en: parsnip}
+  status: confirmed
+  route: {via: [Polish], root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/пастернак"
+      says: "запозичення з польської мови; … зводиться до н. [Pasternak]"
+
+- uk: буксир
+  de: der Bugsierer
+  meaning: {en: "tugboat, tow", de: der Schlepper}
+  german_meaning: {en: tugboat (old word), uk: буксирне судно (застаріле)}
+  status: confirmed
+  route: {via: [Russian], root: Dutch}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/буксир"
+      says: "походить від гол. boegseeren «буксирувати», а буксир від н. Bugsíerer «буксирне судно»"
+
+- uk: доберман
+  de: der Dobermann
+  meaning: {en: Dobermann (dog)}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/доберман"
+      says: "запозичення з німецької мови"
+
+- uk: кокос
+  de: die Kokosnuss
+  meaning: {en: coconut}
+  status: confirmed
+  route: {via: [Russian]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/кокос"
+      says: "очевидно, за посередництвом російської мови запозичено з німецької"
+
+- uk: лазур
+  de: die Lasur
+  meaning: {en: "azure, sky blue", de: das Himmelblau}
+  german_meaning: {en: glaze (clear paint), uk: "прозоре покриття, лесування"}
+  status: confirmed
+  route: {via: [Polish], root: Arabic}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/лазур"
+      says: "через посередництво польської, середньоверхньонімецької"
+
+- uk: борт
+  de: der Bord
+  meaning: {en: side of a ship; edge}
+  status: confirmed
+  route: {via: [Russian, Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/борт"
+      says: "запозичено через російське посередництво з голландської мови і через польське посередництво з німецької"

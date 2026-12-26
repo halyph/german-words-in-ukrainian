@@ -589,3 +589,385 @@
     - id: esum
       url: "https://goroh.pp.ua/Етимологія/корок"
       says: "запозичено з німецької мови, можливо, через польське посередництво"
+
+- uk: фіранка
+  de: der Vorhang
+  meaning: {en: curtain}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/фіранка"
+      says: "запозичення з німецької мови"
+    - id: besters-dilger-2002
+
+- uk: шиба
+  de: die Scheibe
+  meaning: {en: window pane, de: die Fensterscheibe}
+  german_meaning: {en: "disc, slice, pane", uk: "диск, скибка, шибка"}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/шиба"
+      says: "запозичене з німецької мови, можливо, через польське посередництво"
+    - id: besters-dilger-2002
+
+- uk: тафля
+  de: die Tafel
+  meaning: {en: "pane, slab", de: "die Scheibe, die Platte"}
+  standard: "шибка, плита"
+  german_meaning: {en: "board, bar of chocolate", uk: "дошка, плитка шоколаду"}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/тафля"
+      says: "через польську мову запозичено з німецької"
+    - id: besters-dilger-2002
+
+- uk: тапета
+  de: die Tapete
+  meaning: {en: wallpaper}
+  standard: шпалери
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/тапета"
+      says: "через польську мову запозичено з німецької"
+    - id: besters-dilger-2002
+
+- uk: кнопка
+  de: der Knopf
+  meaning: {en: "push button, snap fastener, drawing pin", de: "der Druckknopf, die Reißzwecke"}
+  german_meaning: {en: button, uk: "ґудзик, кнопка"}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/кнопка"
+      says: "запозичення з нижньонімецької або верхньонімецької мови ( р. кноп , можливо, також із голландської)"
+
+- uk: кибель
+  de: der Kübel
+  meaning: {en: "bucket, tub"}
+  standard: "відро, цебер"
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/кибель"
+      says: "очевидно, через польське посередництво запозичено з німецької мови"
+  note: "In everyday speech also a rude word for a toilet."
+
+- uk: футрина
+  de: das Futter
+  meaning: {en: door or window frame, de: "der Türrahmen, der Fensterrahmen"}
+  german_meaning: {en: "lining, casing", uk: "підкладка, обшивка"}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/футрина"
+      says: "походить від н. Futter «підшивка, підкладка»"
+
+- uk: шпінгалет
+  de: das Spaniolett
+  meaning: {en: window bolt, de: der Fensterriegel}
+  german_meaning: {en: espagnolette bolt (rare), uk: віконна засувка (рідкісне)}
+  status: confirmed
+  route: {via: [Russian], root: French}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/шпінгалет"
+      says: "безпосереднім джерелом р. шпингалет є н. Spaniolétt «шпінгалет»"
+
+- uk: швабра
+  de: der Schwabber
+  meaning: {en: mop, de: der Schrubber}
+  german_meaning: {en: deck mop, uk: корабельна швабра}
+  status: confirmed
+  route: {via: [Russian], root: Dutch}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/швабра"
+      says: "запозичене (через російське й німецьке посередництво) з голландської мови"
+
+- uk: ляда
+  de: die Lade
+  meaning: {en: "hatch, lid", de: "die Luke, die Klappe"}
+  german_meaning: {en: "drawer, chest", uk: "шухляда, скриня"}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/ляда"
+      says: "запозичено з німецької мови (можливо, через посередництво польської)"
+
+- uk: вакса
+  de: das Wachs
+  meaning: {en: shoe polish, de: die Schuhcreme}
+  german_meaning: {en: wax, uk: віск}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/вакса"
+      says: "запозичення з німецької мови"
+    - id: besters-dilger-2002
+
+- uk: балдахін
+  de: der Baldachin
+  meaning: {en: canopy}
+  status: confirmed
+  route: {root: Italian}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/балдахін"
+      says: "запозичення з німецької мови"
+
+- uk: прасувати
+  de: pressen
+  meaning: {en: to iron, de: bügeln}
+  german_meaning: {en: to press, uk: "тиснути, пресувати"}
+  status: confirmed
+  route: {via: [Polish], root: French}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/прасувати"
+      says: "зводяться до фр. presse «прес» через нвн. Presse"
+
+- uk: штора
+  de: der Store
+  meaning: {en: "curtain, blind", de: "der Vorhang, das Rollo"}
+  german_meaning: {en: net curtain, uk: тюль}
+  status: confirmed
+  route: {root: Italian}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/штора"
+      says: "запозичене з італійської мови, очевидно, за німецьким та французьким посередництвом"
+
+- uk: братван
+  de: die Bratpfanne
+  meaning: {en: frying pan}
+  standard: сковорода
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/братван"
+      says: "через польське посередництво запозичено з німецької мови"
+
+- uk: дзиґлик
+  de: die Siedel
+  meaning: {en: stool, de: der Hocker}
+  standard: "стілець, табурет"
+  german_meaning: {en: seat; chest to sit on (old word), uk: сидіння; лава-скриня (застаріле)}
+  status: confirmed
+  route: {via: [Slavic], root: Latin}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/дзиґлик"
+      says: "запозичено через посередництво західнослов'янських мов і, далі, середньоверхньонімецької"
+
+- uk: таця
+  de: die Tatze
+  meaning: {en: tray, de: das Tablett}
+  german_meaning: {en: "bowl, tray (dialect word)", uk: "чаша, піднос"}
+  status: confirmed
+  route: {via: [Polish], root: Italian}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/таця"
+      says: "через посередництво нім. [Tátze] «чаша"
+  note: "Today die Tatze is a paw, which is another word."
+
+- uk: "шаля, шалька"
+  de: die Schale
+  meaning: {en: pan of a balance}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/шаля"
+      says: "запозичене (через польське посередництво) з німецької мови"
+
+- uk: гарнітур
+  de: die Garnitur
+  meaning: {en: "set, suite of furniture"}
+  status: confirmed
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/гарнітур"
+      says: "запозичення з німецької мови"
+
+- uk: квартира
+  de: das Quartier
+  meaning: {en: "flat, apartment", de: die Wohnung}
+  german_meaning: {en: lodging; quarter, uk: тимчасове житло; квартал}
+  status: confirmed
+  route: {via: [Russian, Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/квартира"
+      says: "через російське і через польське посередництво запозичено з німецької мови"
+
+- uk: пудло
+  de: die Paudel
+  meaning: {en: "box, case", de: die Schachtel}
+  standard: коробка
+  german_meaning: {en: box (dialect word), uk: коробка (діалектне)}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/пудло"
+      says: "походить від нн. pudel … «коробка»"
+
+- uk: кухоль
+  de: der Kufel
+  meaning: {en: mug, de: der Krug}
+  german_meaning: {en: drinking vessel (dialect), uk: посудина для пиття (діалектне)}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/кухоль"
+      says: "запозичене, можливо, через польське посередництво з середньоверхньонімецької або нововерхньонімецької мови"
+
+- uk: ґонт
+  de: gant
+  meaning: {en: shingles (for a roof), de: die Schindel}
+  german_meaning: {en: layer of beams (Middle High German), uk: балкове перекриття}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/ґонт"
+      says: "запозичення з польської мови; … походить, очевидно, від свн. gant «балочне перекриття»"
+
+- uk: паркан
+  de: der Parkan
+  meaning: {en: fence, de: der Zaun}
+  german_meaning: {en: outer fortress wall (Middle High German), uk: зовнішня фортечна стіна}
+  status: confirmed
+  route: {via: [Polish, Czech], root: French}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/паркан"
+      says: "через польське та чеське посередництво запозичено із середньоверхньонімецької мови"
+
+- uk: кінва
+  de: die Kanne
+  meaning: {en: "jug, mug", de: der Krug}
+  standard: кухоль
+  german_meaning: {en: "jug, pot, can", uk: "глек, чайник, бідон"}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/кінва"
+      says: "запозичене з німецької мови (можливо, через посередництво польської)"
+
+- uk: каструля
+  de: die Kasserolle
+  meaning: {en: saucepan, de: der Kochtopf}
+  german_meaning: {en: "casserole, braising pan", uk: "сотейник, гусятниця"}
+  status: confirmed
+  route: {via: [Russian], root: French}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/каструля"
+      says: "через російське і, очевидно, німецьке посередництво … запозичено з французької мови"
+
+- uk: праска
+  de: die Presse
+  meaning: {en: iron (for clothes), de: das Bügeleisen}
+  german_meaning: {en: press, uk: прес}
+  status: confirmed
+  route: {via: [Polish], root: French}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/праска"
+      says: "через нвн. Presse"
+
+- uk: ринка
+  de: die Rein
+  meaning: {en: clay pan, de: die Tonschüssel}
+  standard: глиняна миска
+  german_meaning: {en: roasting pan (South German), uk: "деко, жаровня (південнонімецьке)"}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/ринка"
+      says: "походить від двн. rīna … «неглибока каструля, сотейник»"
+
+- uk: катеринка
+  de: die Katharine
+  meaning: {en: barrel organ, de: der Leierkasten}
+  german_meaning: {en: Catherine (a name), uk: "Катерина (ім'я)"}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/катеринка"
+      says: "походить від німецької назви ляльки die schöne Katharine «прекрасна Катерина», яка виконувала головну роль у популярній виставі лялькового театру, супроводжуваній грою на шарманці"
+  note: "Old word."
+
+- uk: "ванькир, алькир"
+  de: der Erker
+  meaning: {en: side room, de: die Nebenkammer}
+  german_meaning: {en: bay window, uk: еркер}
+  status: confirmed
+  route: {via: [Polish, Czech], root: French}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/ванькир"
+      says: "походить від ч. ст. alkéř, засвоєного з давньоверхньонімецької мови"
+
+- uk: оберліхт
+  de: das Oberlicht
+  meaning: {en: small upper window}
+  standard: кватирка
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/оберліхт"
+      says: "походить від нвн. Oberlicht «вікно в стелі»"
+
+- uk: лямус
+  de: das Lehmhaus
+  meaning: {en: storehouse, de: der Speicher}
+  standard: комора
+  german_meaning: {en: clay house, uk: глиняний будинок}
+  status: confirmed
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/лямус"
+      says: "через посередництво польської мови запозичено з німецької"
+  note: "Old word."
+
+- uk: кабінет
+  de: das Kabinett
+  meaning: {en: "study, office; cabinet (ministers)", de: das Arbeitszimmer; das Kabinett}
+  german_meaning: {en: small side room; cabinet, uk: кімнатка; кабінет міністрів}
+  status: confirmed
+  route: {root: French}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/кабінет"
+      says: "запозичення з німецької мови"
+
+- uk: салфетка
+  de: die Salvette
+  meaning: {en: napkin, de: die Serviette}
+  standard: серветка
+  german_meaning: {en: napkin (old word), uk: серветка (застаріле)}
+  status: confirmed
+  route: {via: [Russian], root: Italian}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/салфетка"
+      says: "запозичення з російської мови; … походить від нім. Salvétte"
