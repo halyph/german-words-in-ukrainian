@@ -53,7 +53,9 @@ nav a[aria-current] { display: none; }
 #look svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 #look span, [data-look="sign"] .to-sign, [data-look="board"] .to-board { display: none; }
 .languages { display: flex; gap: 2px; margin-left: -8px; }
-.languages button { min-width: 44px; height: 44px; padding: 0 8px; border: 0; border-radius: 6px; background: none; font-size: 15px; font-weight: 700; }
+.languages button { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; min-width: 44px; height: 44px; padding: 0 8px; border: 0; border-radius: 6px; background: none; font-size: 11px; font-weight: 700; line-height: 1; }
+/* The outline keeps yellow and blue flags apart from a header of the same color. */
+.languages svg { width: 24px; height: 16px; border-radius: 3px; box-shadow: 0 0 0 1.5px var(--outline); }
 h1 { margin: 0; line-height: 1; }
 
 /* Look 1: town sign */
@@ -61,7 +63,8 @@ h1 { margin: 0; line-height: 1; }
 .fields { position: absolute; inset: auto 0 0; width: 100%; height: 42%; }
 [data-look="sign"] nav { position: relative; max-width: 1160px; margin: 0 auto; padding: 8px var(--edge); color: #fff; }
 [data-look="sign"] nav a[aria-current] { text-decoration-line: underline; text-decoration-color: var(--yellow); }
-[data-look="sign"] .languages [aria-pressed="true"] { background: var(--yellow); color: var(--on-yellow); }
+[data-look="sign"] .languages { --outline: #fff; }
+[data-look="sign"] .languages [aria-pressed="true"] { --outline: var(--on-yellow); background: var(--yellow); color: var(--on-yellow); }
 [data-look="sign"] header :focus-visible { outline-color: #fff; }
 [data-look="sign"] .town { position: relative; width: fit-content; max-width: 100%; margin: 0 auto; padding: 0 var(--edge); }
 [data-look="sign"] .plate { background: var(--yellow); padding: 5px; border-radius: 17px; }
@@ -75,7 +78,8 @@ h1 { margin: 0; line-height: 1; }
 [data-look="board"] :is(.fields, .posts, #second-title, #legend) { display: none; }
 [data-look="board"] header { background: var(--yellow); color: var(--on-yellow); padding: 8px var(--edge) 12px; }
 [data-look="board"] h1 { font-size: clamp(24px, 7.6vw, 31px); }
-[data-look="board"] .languages [aria-pressed="true"] { background: var(--on-yellow); color: var(--yellow); }
+[data-look="board"] .languages { --outline: var(--on-yellow); }
+[data-look="board"] .languages [aria-pressed="true"] { --outline: #fff; background: var(--on-yellow); color: var(--yellow); }
 [data-look="board"] header :focus-visible { outline-color: var(--on-yellow); }
 #board { padding: 16px 0 4px; }
 .track { display: flex; flex-direction: column; gap: 8px; }
