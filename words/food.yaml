@@ -600,6 +600,9 @@
 - uk: розмарин
   de: der Rosmarin
   meaning: {en: rosemary}
+  examples:
+    - uk: Я смажу картоплю з *розмарином*.
+      de: Ich brate Kartoffeln mit *Rosmarin*.
   status: confirmed
   sources:
     - id: esum
@@ -609,7 +612,12 @@
 - uk: форшмак
   de: der Vorschmack
   meaning: {en: chopped herring starter, de: der gehackte Hering}
-  german_meaning: {en: foretaste, uk: "передчуття, перше враження"}
+  german_meaning: {en: foretaste, uk: "передсмак, перше враження"}
+  examples:
+    - uk: Бабуся готує *форшмак* з оселедця та яблука.
+      de: Oma macht gehackten Hering mit Apfel.
+    - de: Das war nur ein *Vorschmack* auf den Winter.
+      uk: Це був лише передсмак зими.
   status: confirmed
   sources:
     - id: esum
@@ -619,6 +627,9 @@
 - uk: шрот
   de: das Schrot
   meaning: {en: coarse meal}
+  examples:
+    - uk: Фермер годує свиней *шротом*.
+      de: Der Bauer füttert die Schweine mit *Schrot*.
   status: confirmed
   sources:
     - id: esum
@@ -628,6 +639,9 @@
 - uk: шпик
   de: der Speck
   meaning: {en: "pork fat, bacon"}
+  examples:
+    - uk: Наріж *шпик* тонкими скибками.
+      de: Schneide den *Speck* in dünne Scheiben.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -638,6 +652,9 @@
 - uk: імбир
   de: der Ingwer
   meaning: {en: ginger}
+  examples:
+    - uk: Від застуди я п'ю чай з *імбиром*.
+      de: Bei Erkältung trinke ich Tee mit *Ingwer*.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -650,6 +667,11 @@
   de: die Fisole
   meaning: {en: beans, de: die Bohne}
   german_meaning: {en: green bean (in Austria), uk: стручкова квасоля (в Австрії)}
+  examples:
+    - uk: Мама варить суп із *квасолею*.
+      de: Mama kocht eine Suppe mit Bohnen.
+    - de: Heute gibt es *Fisolen* mit Butter.
+      uk: Сьогодні в нас стручкова квасоля з маслом.
   status: confirmed
   route: {via: [Polish], root: Greek}
   sources:
@@ -660,6 +682,9 @@
 - uk: редиска
   de: das Radieschen
   meaning: {en: radish}
+  examples:
+    - uk: Навесні ми їмо салат із *редискою*.
+      de: Im Frühling essen wir Salat mit *Radieschen*.
   status: confirmed
   route: {via: [Russian], root: Latin}
   sources:
@@ -670,6 +695,9 @@
 - uk: цукат
   de: die Sukkade
   meaning: {en: candied fruit or peel}
+  examples:
+    - uk: У цьому кексі багато *цукатів*.
+      de: In diesem Kuchen ist viel *Sukkade*.
   status: confirmed
   route: {root: Italian}
   sources:
@@ -681,6 +709,11 @@
   de: der Kringel
   meaning: {en: pretzel, de: die Brezel}
   german_meaning: {en: ring-shaped biscuit, uk: печиво-кільце}
+  examples:
+    - uk: До чаю вона купила солодкий *крендель*.
+      de: Zum Tee kaufte sie eine süße Brezel.
+    - de: Die Kinder backen *Kringel* mit Zucker.
+      uk: Діти печуть печиво-кільця з цукром.
   status: confirmed
   route: {via: [Russian]}
   sources:
@@ -691,6 +724,9 @@
 - uk: паштет
   de: die Pastete
   meaning: {en: pâté}
+  examples:
+    - uk: На закуску був *паштет* із качиної печінки.
+      de: Als Vorspeise gab es *Pastete* aus Entenleber.
   status: confirmed
   route: {root: Latin}
   sources:
@@ -702,6 +738,11 @@
   de: der Pfannkuchen
   meaning: {en: "doughnut, small yeast bun", de: der Krapfen}
   german_meaning: {en: pancake; doughnut (in Berlin), uk: млинець; пончик (у Берліні)}
+  examples:
+    - uk: На Різдво бабуся смажить *пампухи* з варенням.
+      de: Zu Weihnachten macht Oma Krapfen mit Marmelade.
+    - de: Zum Frühstück gibt es *Pfannkuchen* mit Honig.
+      uk: На сніданок у нас млинці з медом.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -714,6 +755,11 @@
   de: der Beiguss
   meaning: {en: cabbage stew with meat, de: das Bigos}
   german_meaning: {en: sauce, uk: підлива}
+  examples:
+    - uk: "*Бігос* готують із капусти й м'яса."
+      de: Bigos kocht man aus Kraut und Fleisch.
+    - de: Zum Braten gab es einen *Beiguss* aus Pilzen.
+      uk: До печені була підлива з грибів.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -726,6 +772,11 @@
   de: die Sülze
   meaning: {en: "head cheese, brawn", de: der Presskopf}
   german_meaning: {en: "aspic, jellied meat", uk: холодець}
+  examples:
+    - uk: Дідусь їсть *зельц* із гірчицею.
+      de: Opa isst Presskopf mit Senf.
+    - de: Die *Sülze* zittert auf dem Teller.
+      uk: Холодець тремтить на тарілці.
   status: confirmed
   sources:
     - id: esum
@@ -735,6 +786,9 @@
 - uk: портвейн
   de: der Portwein
   meaning: {en: port wine}
+  examples:
+    - uk: Після вечері він випив келих *портвейну*.
+      de: Nach dem Abendessen trank er ein Glas *Portwein*.
   status: confirmed
   route: {via: [Russian], root: English}
   sources:
@@ -746,6 +800,9 @@
   de: der Kloß
   meaning: {en: dumpling}
   standard: галушка
+  examples:
+    - uk: У супі плавають *клюски*.
+      de: In der Suppe schwimmen *Klöße*.
   status: confirmed
   sources:
     - id: esum
@@ -756,6 +813,9 @@
 - uk: рислінг
   de: der Riesling
   meaning: {en: Riesling}
+  examples:
+    - uk: До риби ми замовили *рислінг*.
+      de: Zum Fisch haben wir *Riesling* bestellt.
   status: confirmed
   sources:
     - id: esum
@@ -765,6 +825,9 @@
 - uk: зельтерська
   de: das Selterswasser
   meaning: {en: "mineral water, soda water"}
+  examples:
+    - uk: У спеку він пив холодну *зельтерську*.
+      de: In der Hitze trank er kaltes *Selterswasser*.
   status: confirmed
   sources:
     - id: esum
@@ -775,6 +838,11 @@
   de: die Spezies
   meaning: {en: spice, de: das Gewürz}
   german_meaning: {en: species; formerly also spices, uk: вид (у біології); раніше також прянощі}
+  examples:
+    - uk: Я додаю в суп різні *спеції*.
+      de: Ich gebe verschiedene Gewürze in die Suppe.
+    - de: Diese *Spezies* lebt nur in Afrika.
+      uk: Цей вид живе лише в Африці.
   status: confirmed
   route: {via: [Russian], root: Latin}
   sources:
@@ -786,6 +854,11 @@
   de: der Kuddelmuddel
   meaning: {en: egg yolk beaten with sugar, de: das Zuckerei}
   german_meaning: {en: "muddle, mess", uk: "безлад, плутанина"}
+  examples:
+    - uk: Коли болить горло, мама робить *ґоґель-моґель*.
+      de: Bei Halsschmerzen macht Mama ein Zuckerei.
+    - de: So ein *Kuddelmuddel* auf deinem Schreibtisch!
+      uk: Який безлад на твоєму столі!
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -796,6 +869,9 @@
 - uk: кондитер
   de: der Konditor
   meaning: {en: confectioner}
+  examples:
+    - uk: Наш *кондитер* пече чудові торти.
+      de: Unser *Konditor* backt wunderbare Torten.
   status: confirmed
   route: {via: [Russian], root: Latin}
   sources:
@@ -807,6 +883,9 @@
   de: der Kellner
   meaning: {en: waiter}
   standard: офіціант
+  examples:
+    - uk: "*Кельнер* приніс нам меню."
+      de: Der *Kellner* brachte uns die Speisekarte.
   status: confirmed
   route: {root: Latin}
   sources:
@@ -820,6 +899,11 @@
   de: der Küchenmeister
   meaning: {en: "canteen owner, head cook", de: der Speisewirt}
   german_meaning: {en: chef, uk: шеф-кухар}
+  examples:
+    - uk: "*Кухмістер* подавав студентам дешеві обіди."
+      de: Der Speisewirt servierte den Studenten billige Mittagessen.
+    - de: Der *Küchenmeister* leitet die Hotelküche.
+      uk: Шеф-кухар керує кухнею готелю.
   status: confirmed
   route: {via: [Czech]}
   sources:
@@ -832,6 +916,11 @@
   de: der Platz
   meaning: {en: "flat cake, pie", de: der Kuchen}
   german_meaning: {en: "square, place; flat cake (dialect)", uk: "площа, місце; корж (діалектне)"}
+  examples:
+    - uk: На свята мама пече *пляцок* з горіхами.
+      de: Zu den Feiertagen backt Mama einen Kuchen mit Nüssen.
+    - de: Auf dem *Platz* steht ein alter Brunnen.
+      uk: На площі стоїть старий фонтан.
   status: confirmed
   route: {via: [Polish, Czech]}
   sources:
@@ -844,6 +933,11 @@
   de: die Frikadelle
   meaning: {en: meatball (in soup), de: das Fleischklößchen}
   german_meaning: {en: fried meat patty, uk: смажена котлета}
+  examples:
+    - uk: Діти люблять суп із *фрикадельками*.
+      de: Die Kinder mögen Suppe mit Fleischklößchen.
+    - de: Ich esse eine *Frikadelle* mit Kartoffelsalat.
+      uk: Я їм смажену котлету з картопляним салатом.
   status: confirmed
   route: {root: Italian}
   sources:
@@ -854,6 +948,9 @@
 - uk: шоколад
   de: die Schokolade
   meaning: {en: chocolate}
+  examples:
+    - uk: Цей *шоколад* надто солодкий.
+      de: Diese *Schokolade* ist zu süß.
   status: confirmed
   route: {root: Spanish}
   sources:
@@ -864,6 +961,9 @@
 - uk: шафран
   de: der Safran
   meaning: {en: saffron}
+  examples:
+    - uk: "*Шафран* робить рис жовтим."
+      de: "*Safran* macht den Reis gelb."
   status: confirmed
   route: {via: [Polish], root: Arabic}
   sources:
@@ -874,6 +974,9 @@
 - uk: рис
   de: der Reis
   meaning: {en: rice}
+  examples:
+    - uk: Ти будеш рибу з *рисом* чи з картоплею?
+      de: Möchtest du den Fisch mit *Reis* oder mit Kartoffeln?
   status: confirmed
   route: {via: [Russian, Polish], root: Greek}
   sources:
@@ -885,6 +988,11 @@
   de: die Flasche
   meaning: {en: flask, de: die Feldflasche}
   german_meaning: {en: bottle, uk: пляшка}
+  examples:
+    - uk: Солдат пив воду з *фляги*.
+      de: Der Soldat trank Wasser aus der Feldflasche.
+    - de: Im Kühlschrank steht eine *Flasche* Milch.
+      uk: У холодильнику стоїть пляшка молока.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -896,6 +1004,11 @@
   de: die Flecke
   meaning: {en: tripe (dish), de: die Kutteln}
   german_meaning: {en: tripe; stains, uk: тельбухи; плями}
+  examples:
+    - uk: У Львові він уперше скуштував *фляки*.
+      de: In Lemberg hat er zum ersten Mal Kutteln probiert.
+    - de: Auf dem Hemd sind *Flecke* von Rotwein.
+      uk: На сорочці плями від червоного вина.
   status: confirmed
   sources:
     - id: esum
@@ -906,6 +1019,11 @@
   de: die Soda
   meaning: {en: soda (baking or washing soda), de: das Natron}
   german_meaning: {en: washing soda, uk: кальцинована сода}
+  examples:
+    - uk: Для пирога потрібна чайна ложка *соди*.
+      de: Für den Kuchen braucht man einen Teelöffel Natron.
+    - de: Früher wusch man die Wäsche mit *Soda*.
+      uk: Колись білизну прали з кальцинованою содою.
   status: confirmed
   route: {via: [Slavic], root: Arabic}
   sources:
@@ -917,6 +1035,11 @@
   de: das Schenkfass
   meaning: {en: bar counter, de: der Tresen}
   german_meaning: {en: vessel for drinks (old word), uk: посудина для напоїв (застаріле)}
+  examples:
+    - uk: Корчмар стояв за *шинквасом*.
+      de: Der Wirt stand hinter dem Tresen.
+    - de: Der Diener füllte das *Schenkfass* mit Wein.
+      uk: Слуга наповнив посудину вином.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -928,6 +1051,9 @@
   de: die Feige
   meaning: {en: fig}
   standard: інжир
+  examples:
+    - uk: Улітку ми їли свіжі *фіги*.
+      de: Im Sommer haben wir frische *Feigen* gegessen.
   status: confirmed
   route: {via: [Polish], root: Latin}
   sources:
