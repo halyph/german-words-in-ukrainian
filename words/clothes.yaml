@@ -1,6 +1,9 @@
 - uk: фартух
   de: das Vortuch
   meaning: {en: apron}
+  examples:
+    - uk: Кухар одягнув чистий *фартух*.
+      de: Der Koch zog eine saubere Schürze an.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -31,6 +34,11 @@
   de: das Halstuch
   meaning: {en: tie, de: die Krawatte}
   german_meaning: {en: neckerchief, uk: шийна хустка}
+  examples:
+    - uk: Він купив синій *галстук*.
+      de: Er hat eine blaue Krawatte gekauft.
+    - de: Sie trägt ein rotes *Halstuch*.
+      uk: Вона носить червону хустку на шиї.
   status: confirmed
   sources:
     - id: esum
@@ -42,6 +50,11 @@
   de: das Futter
   meaning: {en: fur, de: der Pelz}
   german_meaning: {en: lining, uk: "підкладка, корм"}
+  examples:
+    - uk: Ця шапка з *хутра*.
+      de: Diese Mütze ist aus Pelz.
+    - de: Der Mantel hat ein warmes *Futter*.
+      uk: Пальто має теплу підкладку.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -76,6 +89,9 @@
 - uk: шуба
   de: die Schaube
   meaning: {en: fur coat}
+  examples:
+    - uk: Узимку вона носить довгу *шубу*.
+      de: Im Winter trägt sie einen langen Pelzmantel.
   status: confirmed
   route: {root: Arabic}
   sources:
@@ -92,6 +108,11 @@
   de: der Kittel
   meaning: {en: uniform jacket, de: die Uniformjacke}
   german_meaning: {en: "smock, work coat", uk: робочий халат}
+  examples:
+    - uk: Офіцер застебнув *кітель*.
+      de: Der Offizier knöpfte seine Uniformjacke zu.
+    - de: Der Maler trägt einen weißen *Kittel*.
+      uk: Маляр носить білий робочий халат.
   status: confirmed
   route: {root: Arabic}
   sources:
@@ -103,6 +124,9 @@
 - uk: бавовна
   de: die Baumwolle
   meaning: {en: cotton}
+  examples:
+    - uk: Ця сорочка з *бавовни*.
+      de: Dieses Hemd ist aus *Baumwolle*.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -134,6 +158,9 @@
 - uk: бюстгальтер
   de: der Büstenhalter
   meaning: {en: bra}
+  examples:
+    - uk: Вона купила новий *бюстгальтер*.
+      de: Sie hat einen neuen *Büstenhalter* gekauft.
   status: confirmed
   sources:
     - id: esum
@@ -166,6 +193,9 @@
 - uk: бакенбарди
   de: der Backenbart
   meaning: {en: side whiskers}
+  examples:
+    - uk: Мій прадід носив *бакенбарди*.
+      de: Mein Urgroßvater trug einen *Backenbart*.
   status: confirmed
   sources:
     - id: esum
@@ -177,6 +207,11 @@
   de: das Stück
   meaning: {en: artificial, de: künstlich}
   german_meaning: {en: piece, uk: "шматок, штука"}
+  examples:
+    - uk: На столі стоять *штучні* квіти.
+      de: Auf dem Tisch stehen künstliche Blumen.
+    - de: Möchtest du ein *Stück* Kuchen?
+      uk: Хочеш шматок пирога?
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -257,6 +292,9 @@
 - uk: плюш
   de: der Plüsch
   meaning: {en: plush}
+  examples:
+    - uk: Ведмедик зроблений із *плюшу*.
+      de: Der Teddy ist aus *Plüsch*.
   status: confirmed
   route: {root: Arabic}
   sources:
@@ -269,6 +307,11 @@
   de: die Reithose
   meaning: {en: "leggings, long underpants", de: die Leggings}
   german_meaning: {en: riding breeches, uk: штани для верхової їзди}
+  examples:
+    - uk: Дитина одягла теплі *рейтузи*.
+      de: Das Kind hat warme Leggings angezogen.
+    - de: Zum Reiten braucht man eine *Reithose*.
+      uk: Для їзди верхи потрібні спеціальні штани.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -280,6 +323,9 @@
 - uk: пантофель
   de: der Pantoffel
   meaning: {en: slipper}
+  examples:
+    - uk: Де мої *пантофлі*?
+      de: Wo sind meine *Pantoffeln*?
   status: confirmed
   route: {via: [Polish], root: Greek}
   sources:
@@ -291,6 +337,11 @@
   de: das Sämischleder
   meaning: {en: suede, de: das Wildleder}
   german_meaning: {en: oil-tanned leather, uk: шкіра жирового дублення}
+  examples:
+    - uk: Ці черевики із *замші*.
+      de: Diese Schuhe sind aus Wildleder.
+    - de: Mit *Sämischleder* putzt man Fenster.
+      uk: Шкірою жирового дублення миють вікна.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -303,6 +354,11 @@
   de: der Bundschuh
   meaning: {en: stocking, de: der Strumpf}
   german_meaning: {en: laced shoe of a peasant, uk: селянський черевик зі шнурівкою}
+  examples:
+    - uk: На одній *панчосі* дірка.
+      de: Ein Strumpf hat ein Loch.
+    - de: Die Bauern trugen *Bundschuhe* aus Leder.
+      uk: Селяни носили шкіряні черевики зі шнурівкою.
   status: confirmed
   route: {via: [Polish, Slovak]}
   sources:
@@ -315,6 +371,9 @@
   de: der Mantel
   meaning: {en: "cloak, coat"}
   standard: плащ
+  examples:
+    - uk: Одягни *мантлю*, надворі холодно.
+      de: Zieh den *Mantel* an, draußen ist es kalt.
   status: confirmed
   route: {root: Latin}
   sources:
@@ -327,6 +386,11 @@
   de: die Schleife
   meaning: {en: train of a dress; trail, de: die Schleppe}
   german_meaning: {en: "bow, loop; train of a dress (old)", uk: "бант, петля; шлейф сукні (застаріле)"}
+  examples:
+    - uk: "*Шлейф* сукні волочився підлогою."
+      de: Die Schleppe des Kleides schleifte über den Boden.
+    - de: Das Mädchen hat eine *Schleife* im Haar.
+      uk: У дівчинки бант у волоссі.
   status: confirmed
   sources:
     - id: esum
@@ -337,6 +401,11 @@
   de: das Band
   meaning: {en: "bow, ribbon bow", de: die Schleife}
   german_meaning: {en: "ribbon, tape", uk: стрічка}
+  examples:
+    - uk: Подарунок перев'язаний червоним *бантом*.
+      de: Um das Geschenk ist eine rote Schleife gebunden.
+    - de: Sie misst das *Band* mit dem Lineal.
+      uk: Вона міряє стрічку лінійкою.
   status: confirmed
   route: {via: [Russian, Polish]}
   sources:
@@ -348,6 +417,9 @@
   de: der Boi
   meaning: {en: "flannelette, baize"}
   standard: байка
+  examples:
+    - uk: Піжама пошита з м'якої *баї*.
+      de: Der Schlafanzug ist aus weichem *Boi* genäht.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -358,6 +430,9 @@
 - uk: фалда
   de: die Falte
   meaning: {en: "fold, pleat"}
+  examples:
+    - uk: Вона розправила *фалди* спідниці.
+      de: Sie strich die *Falten* des Rocks glatt.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -370,6 +445,11 @@
   de: die Stiefelette
   meaning: {en: "men's shoes; gaiters", de: die Halbschuhe; die Gamaschen}
   german_meaning: {en: ankle boot, uk: чобіток до щиколотки}
+  examples:
+    - uk: Він начистив свої чорні *штиблети*.
+      de: Er putzte seine schwarzen Halbschuhe.
+    - de: Sie trägt *Stiefeletten* zum Rock.
+      uk: До спідниці вона носить чобітки до щиколотки.
   status: confirmed
   route: {via: [Russian], root: Italian}
   sources:
@@ -381,6 +461,11 @@
   de: der Schleier
   meaning: {en: "frill, flounce", de: die Rüsche}
   german_meaning: {en: veil, uk: вуаль}
+  examples:
+    - uk: На рукаві сукні пишна *шляра*.
+      de: Am Ärmel des Kleides ist eine üppige Rüsche.
+    - de: Die Braut trägt einen weißen *Schleier*.
+      uk: На нареченій біла вуаль.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -392,6 +477,11 @@
   de: die Kammwolle
   meaning: {en: worsted, de: aus Kammgarn}
   german_meaning: {en: combed wool, uk: чесана вовна}
+  examples:
+    - uk: Він носить *камвольний* костюм.
+      de: Er trägt einen Anzug aus Kammgarn.
+    - de: Aus *Kammwolle* macht man feine Stoffe.
+      uk: Із чесаної вовни роблять тонкі тканини.
   status: confirmed
   sources:
     - id: esum
@@ -402,6 +492,11 @@
   de: der Stoff
   meaning: {en: silk or wool fabric, de: "der Seidenstoff, der Wollstoff"}
   german_meaning: {en: cloth; substance, uk: тканина; речовина}
+  examples:
+    - uk: Стіни палацу оббиті *штофом*.
+      de: Die Wände des Palasts sind mit Seidenstoff bespannt.
+    - de: Dieser *Stoff* ist sehr weich.
+      uk: Ця тканина дуже м'яка.
   status: confirmed
   sources:
     - id: esum
@@ -413,6 +508,9 @@
 - uk: мода
   de: die Mode
   meaning: {en: fashion}
+  examples:
+    - uk: Цей колір знову в *моді*.
+      de: Diese Farbe ist wieder in *Mode*.
   status: confirmed
   route: {root: French}
   sources:
@@ -424,6 +522,11 @@
   de: die Farbe
   meaning: {en: dye for a moustache, de: die Bartfarbe}
   german_meaning: {en: "colour, paint", uk: "колір, фарба"}
+  examples:
+    - uk: Він підкручував вуса й фарбував їх *фаброю*.
+      de: Er zwirbelte seinen Schnurrbart und färbte ihn mit Bartfarbe.
+    - de: Welche *Farbe* hat dein Auto?
+      uk: Якого кольору твоє авто?
   status: confirmed
   sources:
     - id: esum
@@ -434,6 +537,9 @@
 - uk: шик
   de: der Schick
   meaning: {en: "chic, style"}
+  examples:
+    - uk: Вона вдягається просто, але з *шиком*.
+      de: Sie kleidet sich einfach, aber mit *Schick*.
   status: confirmed
   route: {via: [French]}
   sources:
@@ -446,6 +552,11 @@
   de: das Fischbein
   meaning: {en: "hoop skirt, farthingale", de: der Reifrock}
   german_meaning: {en: whalebone, uk: китовий вус}
+  examples:
+    - uk: Дами при дворі носили *фіжми*.
+      de: Die Damen am Hof trugen Reifröcke.
+    - de: Im alten Korsett steckt *Fischbein*.
+      uk: У старому корсеті є китовий вус.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -457,6 +568,11 @@
   de: der Stapel
   meaning: {en: "staple fibre, viscose fabric", de: die Viskose}
   german_meaning: {en: "pile, stack", uk: "купа, стос"}
+  examples:
+    - uk: Ця літня сукня зі *штапелю*.
+      de: Dieses Sommerkleid ist aus Viskose.
+    - de: Neben der Tür liegt ein *Stapel* Zeitungen.
+      uk: Біля дверей лежить стос газет.
   status: confirmed
   sources:
     - id: esum
@@ -467,6 +583,11 @@
   de: das Koller
   meaning: {en: collar, de: der Kragen}
   german_meaning: {en: leather jerkin, uk: шкіряна безрукавка}
+  examples:
+    - uk: "*Комір* сорочки брудний."
+      de: Der Kragen des Hemdes ist schmutzig.
+    - de: Der Ritter trug ein *Koller* aus Leder.
+      uk: Лицар носив шкіряну безрукавку.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -478,6 +599,11 @@
   de: der Kritz
   meaning: {en: hat brim, de: die Krempe}
   german_meaning: {en: "scratch, line", uk: "риска, подряпина"}
+  examples:
+    - uk: Він насунув *криси* капелюха на очі.
+      de: Er zog die Krempe des Hutes über die Augen.
+    - de: Einen Kratzer nannte man früher auch *Kritz*.
+      uk: Подряпину колись називали ще «криц».
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -490,6 +616,9 @@
   de: die Franse
   meaning: {en: fringe}
   standard: торочки
+  examples:
+    - uk: Хустка має довгі *френзлі*.
+      de: Das Tuch hat lange *Fransen*.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -501,6 +630,11 @@
   de: der Rand
   meaning: {en: welt of a shoe, de: der Rahmen}
   german_meaning: {en: edge, uk: край}
+  examples:
+    - uk: Підошва пришита до *ранту*.
+      de: Die Sohle ist an den Rahmen genäht.
+    - de: Das Glas steht am *Rand* des Tisches.
+      uk: Склянка стоїть на краю стола.
   status: confirmed
   sources:
     - id: esum
@@ -512,6 +646,11 @@
   de: der Fries
   meaning: {en: "ripples, wrinkles", de: "die Falten, die Kräuselwellen"}
   german_meaning: {en: coarse cloth; frieze, uk: груба вовняна тканина; фриз}
+  examples:
+    - uk: Вітер підняв *брижі* на воді.
+      de: Der Wind kräuselte das Wasser.
+    - de: Der Tempel hat einen *Fries* aus Marmor.
+      uk: Храм має мармуровий фриз.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -522,6 +661,9 @@
 - uk: фіолетовий
   de: violett
   meaning: {en: "violet, purple"}
+  examples:
+    - uk: Вона одягла *фіолетову* сукню.
+      de: Sie zog ein *violettes* Kleid an.
   status: confirmed
   route: {via: [Polish], root: French}
   sources:
@@ -532,6 +674,9 @@
 - uk: "галоша, калоша"
   de: die Galosche
   meaning: {en: galosh}
+  examples:
+    - uk: Одягни *галоші*, надворі болото.
+      de: Zieh die *Galoschen* an, draußen ist Matsch.
   status: confirmed
   route: {root: French}
   sources:
@@ -543,6 +688,11 @@
   de: das Lätzchen
   meaning: {en: lapel, de: das Revers}
   german_meaning: {en: bib, uk: нагрудничок}
+  examples:
+    - uk: На *лацкані* піджака значок.
+      de: Am Revers der Jacke steckt ein Abzeichen.
+    - de: Das Baby bekommt beim Essen ein *Lätzchen*.
+      uk: Під час їжі немовляті одягають нагрудничок.
   status: confirmed
   route: {via: [Russian]}
   sources:
@@ -554,6 +704,11 @@
   de: das Käppi
   meaning: {en: cap, de: die Schirmmütze}
   german_meaning: {en: "small soldier's cap", uk: військова шапочка}
+  examples:
+    - uk: Він зняв *кепку* і привітався.
+      de: Er nahm die Schirmmütze ab und grüßte.
+    - de: Der Soldat trägt ein *Käppi*.
+      uk: Солдат носить військову шапочку.
   status: confirmed
   route: {via: [Polish, French]}
   sources:
@@ -566,6 +721,11 @@
   de: die Strippe
   meaning: {en: stirrup strap on trousers, de: der Steg}
   german_meaning: {en: string, uk: мотузка}
+  examples:
+    - uk: Спортивні штани були зі *штрипками*.
+      de: Die Sporthose hatte Stege.
+    - de: Er bindet die Zeitungen mit einer *Strippe* zusammen.
+      uk: Він зв'язує газети мотузкою.
   status: confirmed
   sources:
     - id: esum
@@ -576,6 +736,9 @@
   de: der Brokat
   meaning: {en: brocade}
   standard: парча
+  examples:
+    - uk: Королева носила сукню з *брокату*.
+      de: Die Königin trug ein Kleid aus *Brokat*.
   status: confirmed
   route: {via: [Polish], root: Italian}
   sources:
@@ -587,6 +750,9 @@
   de: steppen
   meaning: {en: "to quilt, to stitch"}
   standard: стьобати
+  examples:
+    - uk: Бабуся *штапує* теплу ковдру.
+      de: Oma *steppt* eine warme Decke.
   status: confirmed
   sources:
     - id: esum
