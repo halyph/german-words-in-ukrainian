@@ -18,7 +18,7 @@ let language = oneOf(parameters.get("lang"), LANGUAGES) ?? oneOf(saved("language
 let look = oneOf(saved("look"), Object.keys(LOOKS)) ?? "sign";
 let query = parameters.get("q") ?? "";
 let topic = parameters.get("topic") ?? "";
-let show = oneOf(parameters.get("show"), SHOW) ?? "all";
+let show = oneOf(parameters.get("show"), SHOW) ?? "confirmed";
 let limit = PAGE;
 let data;
 let boardWord;
@@ -63,10 +63,10 @@ function line(word) {
       h("span", { class: `line-status ${word.status === "confirmed" ? "sure" : "unsure"}` }, h("span", {}, word.status === "confirmed" ? t().confirmedOne : t().unreliableOne))));
 }
 
-function found() {
+function found(shown) {
   const wanted = plain(query);
   return data.words
-    .filter((word) => (!topic || word.topic === topic) && (show === "all" || (show === "differs" ? word.german_meaning : word.status === show)))
+    .filter((word) => (!topic || word.topic === topic) && (shown === "all" || (shown === "differs" ? word.german_meaning : word.status === shown)))
     .map((word) => ({ word, points: score(word.text, wanted) }))
     .filter(({ points }) => points > 0)
     .sort((a, b) => b.points - a.points)
@@ -74,8 +74,12 @@ function found() {
 }
 
 function drawWords() {
-  const words = found();
-  $("count").textContent = words.length ? t().count(words.length) : t().none;
+  const words = found(show);
+  // A search must not look empty when the word is there but not in what is shown.
+  const others = plain(query) ? found("all").length - words.length : 0;
+  $("count").textContent = words.length || others ? t().count(words.length) : t().none;
+  $("others").textContent = t().others(others);
+  $("others").hidden = !others;
   $("words").replaceChildren(...words.slice(0, limit).map(look === "sign" ? sign : line));
   $("more").hidden = words.length <= limit;
 }
@@ -188,7 +192,7 @@ function draw() {
 
 /** Keeps the search in the address, so that it can be shared and survives a reload. */
 function remember() {
-  const now = new URLSearchParams(Object.entries({ lang: language, q: query, topic, show: show === "all" ? "" : show }).filter(([, value]) => value));
+  const now = new URLSearchParams(Object.entries({ lang: language, q: query, topic, show: show === "confirmed" ? "" : show }).filter(([, value]) => value));
   history.replaceState(history.state, "", `?${now}${location.hash}`);
 }
 
@@ -219,6 +223,11 @@ $("search").addEventListener("keydown", (event) => { if (event.key === "Enter") 
 $("search").form.addEventListener("submit", (event) => event.preventDefault());
 $("topic").addEventListener("change", (event) => { topic = event.target.value; search(); });
 $("show").addEventListener("change", (event) => { show = event.target.value; search(); });
+$("others").addEventListener("click", () => {
+  $("show").value = show = "all";
+  search();
+  $("show").focus({ preventScroll: true }); // the button is gone now
+});
 $("more").addEventListener("click", () => {
   const next = $("words").children.length;
   limit += PAGE;
