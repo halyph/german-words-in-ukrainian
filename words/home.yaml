@@ -626,6 +626,9 @@
 - uk: фіранка
   de: der Vorhang
   meaning: {en: curtain}
+  examples:
+    - uk: Вона відсунула *фіранку* й визирнула надвір.
+      de: Sie schob den *Vorhang* zur Seite und schaute hinaus.
   status: confirmed
   sources:
     - id: esum
@@ -637,6 +640,11 @@
   de: die Scheibe
   meaning: {en: window pane, de: die Fensterscheibe}
   german_meaning: {en: "disc, slice, pane", uk: "диск, скибка, шибка"}
+  examples:
+    - uk: Мороз намалював квіти на *шибі*.
+      de: Der Frost hat Blumen an die Fensterscheibe gemalt.
+    - de: Er legt eine *Scheibe* Käse aufs Brot.
+      uk: Він кладе скибку сиру на хліб.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -650,6 +658,11 @@
   meaning: {en: "pane, slab", de: "die Scheibe, die Platte"}
   standard: "шибка, плита"
   german_meaning: {en: "board, bar of chocolate", uk: "дошка, плитка шоколаду"}
+  examples:
+    - uk: Майстер вставив у двері скляну *тафлю*.
+      de: Der Handwerker setzte eine Glasplatte in die Tür ein.
+    - de: Die Lehrerin schreibt an die *Tafel*.
+      uk: Учителька пише на дошці.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -662,6 +675,9 @@
   de: die Tapete
   meaning: {en: wallpaper}
   standard: шпалери
+  examples:
+    - uk: У бабусиній вітальні старі *тапети*.
+      de: In Omas Wohnzimmer hängen alte *Tapeten*.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -674,6 +690,11 @@
   de: der Knopf
   meaning: {en: "push button, snap fastener, drawing pin", de: "der Druckknopf, die Reißzwecke"}
   german_meaning: {en: button, uk: "ґудзик, кнопка"}
+  examples:
+    - uk: Вона прикріпила плакат *кнопками*.
+      de: Sie hat das Plakat mit Reißzwecken befestigt.
+    - de: Der *Knopf* an meiner Jacke ist lose.
+      uk: Ґудзик на моїй куртці ледь тримається.
   status: confirmed
   sources:
     - id: esum
@@ -684,6 +705,9 @@
   de: der Kübel
   meaning: {en: "bucket, tub"}
   standard: "відро, цебер"
+  examples:
+    - uk: Вона принесла *кибель* води.
+      de: Sie brachte einen *Kübel* Wasser.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -696,6 +720,11 @@
   de: das Futter
   meaning: {en: door or window frame, de: "der Türrahmen, der Fensterrahmen"}
   german_meaning: {en: "lining, casing", uk: "підкладка, обшивка"}
+  examples:
+    - uk: Він обперся об *футрину* дверей.
+      de: Er lehnte sich an den Türrahmen.
+    - de: Das *Futter* der Jacke ist zerrissen.
+      uk: Підкладка куртки порвана.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -707,6 +736,11 @@
   de: das Spaniolett
   meaning: {en: window bolt, de: der Fensterriegel}
   german_meaning: {en: espagnolette bolt (rare), uk: віконна засувка (рідкісне)}
+  examples:
+    - uk: Зачини вікно на *шпінгалет*.
+      de: Mach das Fenster mit dem Riegel zu.
+    - de: Das *Spaniolett* am alten Fenster ist verrostet.
+      uk: Засувка на старому вікні заіржавіла.
   status: confirmed
   route: {via: [Russian], root: French}
   sources:
@@ -718,6 +752,11 @@
   de: der Schwabber
   meaning: {en: mop, de: der Schrubber}
   german_meaning: {en: deck mop, uk: корабельна швабра}
+  examples:
+    - uk: Він миє підлогу *шваброю*.
+      de: Er wischt den Boden mit dem Schrubber.
+    - de: Der Matrose putzt das Deck mit dem *Schwabber*.
+      uk: Матрос миє палубу корабельною шваброю.
   status: confirmed
   route: {via: [Russian], root: Dutch}
   sources:
@@ -729,6 +768,11 @@
   de: die Lade
   meaning: {en: "hatch, lid", de: "die Luke, die Klappe"}
   german_meaning: {en: "drawer, chest", uk: "шухляда, скриня"}
+  examples:
+    - uk: Він підняв *ляду* і спустився в льох.
+      de: Er öffnete die Luke und stieg in den Keller.
+    - de: Der Löffel liegt in der *Lade*.
+      uk: Ложка лежить у шухляді.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -740,6 +784,11 @@
   de: das Wachs
   meaning: {en: shoe polish, de: die Schuhcreme}
   german_meaning: {en: wax, uk: віск}
+  examples:
+    - uk: Солдат чистить чоботи *ваксою*.
+      de: Der Soldat putzt seine Stiefel mit Schuhcreme.
+    - de: Die Kerze ist aus *Wachs*.
+      uk: Свічка зроблена з воску.
   status: confirmed
   sources:
     - id: esum
@@ -750,6 +799,9 @@
 - uk: балдахін
   de: der Baldachin
   meaning: {en: canopy}
+  examples:
+    - uk: Над ліжком висить *балдахін*.
+      de: Über dem Bett hängt ein *Baldachin*.
   status: confirmed
   route: {root: Italian}
   sources:
@@ -761,6 +813,11 @@
   de: pressen
   meaning: {en: to iron, de: bügeln}
   german_meaning: {en: to press, uk: "тиснути, пресувати"}
+  examples:
+    - uk: Я *прасую* сорочку.
+      de: Ich bügle das Hemd.
+    - de: Sie *presst* den Saft aus der Zitrone.
+      uk: Вона витискає сік із лимона.
   status: confirmed
   route: {via: [Polish], root: French}
   sources:
@@ -772,6 +829,11 @@
   de: der Store
   meaning: {en: "curtain, blind", de: "der Vorhang, das Rollo"}
   german_meaning: {en: net curtain, uk: тюль}
+  examples:
+    - uk: Засунь *штори*, сонце світить в очі.
+      de: Zieh die Vorhänge zu, die Sonne blendet.
+    - de: Durch den *Store* sieht man die Straße.
+      uk: Крізь тюль видно вулицю.
   status: confirmed
   route: {root: Italian}
   sources:
@@ -783,6 +845,9 @@
   de: die Bratpfanne
   meaning: {en: frying pan}
   standard: сковорода
+  examples:
+    - uk: Тато смажить рибу на *братвані*.
+      de: Papa brät Fisch in der *Bratpfanne*.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -795,6 +860,11 @@
   meaning: {en: stool, de: der Hocker}
   standard: "стілець, табурет"
   german_meaning: {en: seat; chest to sit on (old word), uk: сидіння; лава-скриня (застаріле)}
+  examples:
+    - uk: Дід сидить на *дзиґлику* біля печі.
+      de: Opa sitzt auf einem Hocker am Ofen.
+    - de: In der alten *Siedel* lag die Wäsche.
+      uk: У старій лаві-скрині лежала білизна.
   status: confirmed
   route: {via: [Slavic], root: Latin}
   sources:
@@ -806,6 +876,11 @@
   de: die Tatze
   meaning: {en: tray, de: das Tablett}
   german_meaning: {en: "bowl, tray (dialect word)", uk: "чаша, піднос"}
+  examples:
+    - uk: Офіціант приніс каву на *таці*.
+      de: Der Kellner brachte den Kaffee auf einem Tablett.
+    - de: Im Dialekt hieß eine Schale auch *Tatze*.
+      uk: У діалекті чашу називали ще «татце».
   status: confirmed
   route: {via: [Polish], root: Italian}
   sources:
@@ -817,6 +892,9 @@
 - uk: "шаля, шалька"
   de: die Schale
   meaning: {en: pan of a balance}
+  examples:
+    - uk: Він поклав яблука на *шальку* терезів.
+      de: Er legte die Äpfel auf die *Schale* der Waage.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -827,6 +905,9 @@
 - uk: гарнітур
   de: die Garnitur
   meaning: {en: "set, suite of furniture"}
+  examples:
+    - uk: Вони купили новий *гарнітур* для спальні.
+      de: Sie kauften eine neue *Garnitur* für das Schlafzimmer.
   status: confirmed
   sources:
     - id: esum
@@ -837,6 +918,11 @@
   de: das Quartier
   meaning: {en: "flat, apartment", de: die Wohnung}
   german_meaning: {en: lodging; quarter, uk: тимчасове житло; квартал}
+  examples:
+    - uk: Наша *квартира* мала, але світла.
+      de: Unsere Wohnung ist klein, aber hell.
+    - de: Die Wanderer suchen ein *Quartier* für die Nacht.
+      uk: Туристи шукають житло на ніч.
   status: confirmed
   route: {via: [Russian, Polish]}
   sources:
@@ -849,6 +935,11 @@
   meaning: {en: "box, case", de: die Schachtel}
   standard: коробка
   german_meaning: {en: box (dialect word), uk: коробка (діалектне)}
+  examples:
+    - uk: Вона склала старі листи в *пудло*.
+      de: Sie legte die alten Briefe in eine Schachtel.
+    - de: Im Dialekt heißt eine Schachtel auch *Paudel*.
+      uk: У діалекті коробку називають ще «паудель».
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -860,6 +951,11 @@
   de: der Kufel
   meaning: {en: mug, de: der Krug}
   german_meaning: {en: drinking vessel (dialect), uk: посудина для пиття (діалектне)}
+  examples:
+    - uk: Він випив *кухоль* холодного пива.
+      de: Er trank einen Krug kaltes Bier.
+    - de: Im Dialekt heißt ein Trinkgefäß auch *Kufel*.
+      uk: У діалекті посудину для пиття називають ще «куфель».
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -871,6 +967,11 @@
   de: gant
   meaning: {en: shingles (for a roof), de: die Schindel}
   german_meaning: {en: layer of beams (Middle High German), uk: балкове перекриття}
+  examples:
+    - uk: Стара церква вкрита *ґонтом*.
+      de: Die alte Kirche ist mit Schindeln gedeckt.
+    - de: Im Mittelalter nannte man eine Balkenlage *gant*.
+      uk: У середньовіччі балкове перекриття називали «ґант».
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -882,6 +983,11 @@
   de: der Parkan
   meaning: {en: fence, de: der Zaun}
   german_meaning: {en: outer fortress wall (Middle High German), uk: зовнішня фортечна стіна}
+  examples:
+    - uk: Сусід фарбує *паркан*.
+      de: Der Nachbar streicht den Zaun.
+    - de: Im Mittelalter hieß die äußere Burgmauer *Parkan*.
+      uk: У середньовіччі зовнішню стіну фортеці називали «паркан».
   status: confirmed
   route: {via: [Polish, Czech], root: French}
   sources:
@@ -894,6 +1000,11 @@
   meaning: {en: "jug, mug", de: der Krug}
   standard: кухоль
   german_meaning: {en: "jug, pot, can", uk: "глек, чайник, бідон"}
+  examples:
+    - uk: Господиня налила квасу в *кінву*.
+      de: Die Hausfrau goss Kwas in den Krug.
+    - de: In der *Kanne* ist noch Tee.
+      uk: У чайнику ще є чай.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -905,6 +1016,11 @@
   de: die Kasserolle
   meaning: {en: saucepan, de: der Kochtopf}
   german_meaning: {en: "casserole, braising pan", uk: "сотейник, гусятниця"}
+  examples:
+    - uk: Вода в *каструлі* вже кипить.
+      de: Das Wasser im Kochtopf kocht schon.
+    - de: Das Fleisch schmort in der *Kasserolle*.
+      uk: М'ясо тушкується в сотейнику.
   status: confirmed
   route: {via: [Russian], root: French}
   sources:
@@ -916,6 +1032,11 @@
   de: die Presse
   meaning: {en: iron (for clothes), de: das Bügeleisen}
   german_meaning: {en: press, uk: прес}
+  examples:
+    - uk: Обережно, *праска* гаряча!
+      de: Vorsicht, das Bügeleisen ist heiß!
+    - de: Mit der *Presse* macht er Saft aus Äpfeln.
+      uk: Пресом він чавить сік із яблук.
   status: confirmed
   route: {via: [Polish], root: French}
   sources:
@@ -928,6 +1049,11 @@
   meaning: {en: clay pan, de: die Tonschüssel}
   standard: глиняна миска
   german_meaning: {en: roasting pan (South German), uk: "деко, жаровня (південнонімецьке)"}
+  examples:
+    - uk: Сметана стоїть у глиняній *ринці*.
+      de: Die saure Sahne steht in einer Tonschüssel.
+    - de: Der Braten liegt in der *Rein*.
+      uk: Печеня лежить на деку.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -939,6 +1065,11 @@
   de: die Katharine
   meaning: {en: barrel organ, de: der Leierkasten}
   german_meaning: {en: Catherine (a name), uk: "Катерина (ім'я)"}
+  examples:
+    - uk: Старий музикант крутив *катеринку*.
+      de: Der alte Musikant drehte den Leierkasten.
+    - de: Meine Tante heißt *Katharine*.
+      uk: Мою тітку звати Катерина.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -951,6 +1082,11 @@
   de: der Erker
   meaning: {en: side room, de: die Nebenkammer}
   german_meaning: {en: bay window, uk: еркер}
+  examples:
+    - uk: Діти сплять у *ванькирі*.
+      de: Die Kinder schlafen in der Nebenkammer.
+    - de: Im *Erker* steht ein kleiner Tisch.
+      uk: В еркері стоїть маленький столик.
   status: confirmed
   route: {via: [Polish, Czech], root: French}
   sources:
@@ -962,6 +1098,9 @@
   de: das Oberlicht
   meaning: {en: small upper window}
   standard: кватирка
+  examples:
+    - uk: Відчини *оберліхт*, тут душно.
+      de: Mach das *Oberlicht* auf, hier ist es stickig.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -974,6 +1113,11 @@
   meaning: {en: storehouse, de: der Speicher}
   standard: комора
   german_meaning: {en: clay house, uk: глиняний будинок}
+  examples:
+    - uk: Зерно зберігали в *лямусі*.
+      de: Das Getreide lagerte man im Speicher.
+    - de: Im Sommer ist es im *Lehmhaus* kühl.
+      uk: Улітку в глиняному будинку прохолодно.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -986,6 +1130,11 @@
   de: das Kabinett
   meaning: {en: "study, office; cabinet (ministers)", de: das Arbeitszimmer; das Kabinett}
   german_meaning: {en: small side room; cabinet, uk: кімнатка; кабінет міністрів}
+  examples:
+    - uk: Директор чекає у своєму *кабінеті*.
+      de: Der Direktor wartet in seinem Arbeitszimmer.
+    - de: Die Wohnung hat zwei Zimmer und ein *Kabinett*.
+      uk: У квартирі дві кімнати й ще одна маленька кімнатка.
   status: confirmed
   route: {root: French}
   sources:
@@ -998,6 +1147,11 @@
   meaning: {en: napkin, de: die Serviette}
   standard: серветка
   german_meaning: {en: napkin (old word), uk: серветка (застаріле)}
+  examples:
+    - uk: Поклади *салфетки* біля тарілок.
+      de: Leg die Servietten neben die Teller.
+    - de: Der Diener faltete die *Salvette*.
+      uk: Слуга склав серветку.
   status: confirmed
   route: {via: [Russian], root: Italian}
   sources:
