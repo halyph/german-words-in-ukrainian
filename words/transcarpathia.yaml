@@ -2,6 +2,9 @@
   de: die Grundbirne
   meaning: {en: potatoes}
   standard: картопля
+  examples:
+    - uk: На вечерю варимо *крумплі*.
+      de: Zum Abendessen kochen wir Kartoffeln.
   status: confirmed
   route: {via: [Hungarian]}
   sources:
@@ -15,6 +18,9 @@
   de: frisch
   meaning: {en: fresh}
   standard: свіжий
+  examples:
+    - uk: Баба спекла *фрішний* хліб.
+      de: Oma hat *frisches* Brot gebacken.
   status: confirmed
   sources:
     - id: esum
@@ -26,6 +32,9 @@
   de: das Frühstück
   meaning: {en: breakfast}
   standard: сніданок
+  examples:
+    - uk: На *фріштик* у нас яйця й сало.
+      de: Zum *Frühstück* gibt es bei uns Eier und Speck.
   status: confirmed
   sources:
     - id: esum
@@ -37,6 +46,9 @@
   de: frühstücken
   meaning: {en: to have breakfast}
   standard: снідати
+  examples:
+    - uk: Ми *фріштикуємо* о сьомій.
+      de: Wir *frühstücken* um sieben.
   status: confirmed
   sources:
     - id: hvozdyak-2016
@@ -45,6 +57,9 @@
   de: die Tasche
   meaning: {en: bag}
   standard: сумка
+  examples:
+    - uk: Поклади гроші в *ташку*.
+      de: Steck das Geld in die *Tasche*.
   status: confirmed
   route: {root: Arabic}
   sources:
@@ -57,6 +72,9 @@
   de: der Vorhang
   meaning: {en: curtains}
   standard: фіранки
+  examples:
+    - uk: Няньо повісив нові *фірганґи*.
+      de: Papa hat neue *Vorhänge* aufgehängt.
   status: confirmed
   sources:
     - id: hvozdyak-2016
@@ -65,6 +83,9 @@
   de: der Strumpf
   meaning: {en: "stockings, socks"}
   standard: "панчохи, шкарпетки"
+  examples:
+    - uk: Взуй теплі *штрімфлі*, бо зима.
+      de: Zieh warme *Strümpfe* an, es ist Winter.
   status: confirmed
   sources:
     - id: hvozdyak-2016
@@ -73,6 +94,9 @@
   de: die Schürze
   meaning: {en: apron}
   standard: фартух
+  examples:
+    - uk: Баба витерла руки об *шурц*.
+      de: Oma wischte sich die Hände an der *Schürze* ab.
   status: confirmed
   sources:
     - id: esum
@@ -84,6 +108,9 @@
   de: der Schleier
   meaning: {en: veil}
   standard: "вуаль, фата"
+  examples:
+    - uk: Молода має довгий *шлаєр*.
+      de: Die Braut hat einen langen *Schleier*.
   status: confirmed
   sources:
     - id: hvozdyak-2016
@@ -92,6 +119,9 @@
   de: das Bügeleisen
   meaning: {en: iron (for clothes)}
   standard: праска
+  examples:
+    - uk: Вимкни *біґлязь*, бо спалиш сорочку!
+      de: Mach das *Bügeleisen* aus, sonst verbrennst du das Hemd!
   status: confirmed
   sources:
     - id: esum
@@ -103,6 +133,9 @@
   de: bügeln
   meaning: {en: to iron}
   standard: прасувати
+  examples:
+    - uk: Мамка *біґлює* білизну.
+      de: Mama *bügelt* die Wäsche.
   status: confirmed
   sources:
     - id: hvozdyak-2016
@@ -111,6 +144,9 @@
   de: die Speisekammer
   meaning: {en: pantry}
   standard: комора
+  examples:
+    - uk: Варення стоїть у *шпайзі*.
+      de: Die Marmelade steht in der *Speisekammer*.
   status: confirmed
   sources:
     - id: hvozdyak-2016
@@ -123,6 +159,9 @@
   de: die Kanne
   meaning: {en: "can, jug"}
   standard: "бідон, глечик"
+  examples:
+    - uk: Няньо приніс *канту* молока.
+      de: Papa brachte eine *Kanne* Milch.
   status: confirmed
   sources:
     - id: hvozdyak-2016
@@ -132,6 +171,11 @@
   meaning: {en: cup, de: die Tasse}
   standard: чашка
   german_meaning: {en: bowl, uk: "миска, чаша"}
+  examples:
+    - uk: Дай мені *шалку* кави.
+      de: Gib mir eine Tasse Kaffee.
+    - de: In der *Schale* liegen Nüsse.
+      uk: У мисці лежать горіхи.
   status: confirmed
   sources:
     - id: hvozdyak-2016
@@ -144,6 +188,9 @@
   de: die Bratpfanne
   meaning: {en: roasting tin}
   standard: "деко, бляшанка для печені"
+  examples:
+    - uk: У *бротванці* печеться гуска.
+      de: In der *Bratpfanne* brät eine Gans.
   status: confirmed
   sources:
     - id: hvozdyak-2016
@@ -165,6 +212,9 @@
   de: der Zeiger
   meaning: {en: clock hand}
   standard: стрілка годинника
+  examples:
+    - uk: Великий *цайґер* показує хвилини.
+      de: Der große *Zeiger* zeigt die Minuten.
   status: confirmed
   sources:
     - id: hvozdyak-2016
@@ -174,6 +224,11 @@
   meaning: {en: "corner; set square", de: "die Ecke, der Winkel"}
   standard: "куток; косинець"
   german_meaning: {en: angle, uk: кут}
+  examples:
+    - uk: Стілець стоїть у *винклі*.
+      de: Der Stuhl steht in der Ecke.
+    - de: Ein rechter *Winkel* hat neunzig Grad.
+      uk: Прямий кут має дев'яносто градусів.
   status: confirmed
   sources:
     - id: hvozdyak-2016
@@ -182,6 +237,9 @@
   de: der Zug
   meaning: {en: "train; draught"}
   standard: "поїзд; протяг"
+  examples:
+    - uk: Поспіши, бо *цуґ* уже їде!
+      de: Beeil dich, der *Zug* kommt schon!
   status: confirmed
   sources:
     - id: esum
@@ -193,6 +251,9 @@
   de: der Hobel
   meaning: {en: plane (tool)}
   standard: рубанок
+  examples:
+    - uk: Столяр узяв *гоблик* і вирівняв двері.
+      de: Der Tischler nahm den *Hobel* und glättete die Tür.
   status: confirmed
   sources:
     - id: hvozdyak-2016
@@ -201,6 +262,9 @@
   de: hobeln
   meaning: {en: to plane}
   standard: стругати
+  examples:
+    - uk: Дідо *гоблює* нову лавку.
+      de: Opa *hobelt* eine neue Bank.
   status: confirmed
   sources:
     - id: hvozdyak-2016
@@ -209,6 +273,9 @@
   de: der Hocker
   meaning: {en: stool}
   standard: табуретка
+  examples:
+    - uk: Сядь на *гокерлик* коло стола.
+      de: Setz dich auf den *Hocker* am Tisch.
   status: confirmed
   sources:
     - id: hvozdyak-2016
@@ -218,6 +285,9 @@
   de: die Wasserwaage
   meaning: {en: spirit level}
   standard: рівень (інструмент)
+  examples:
+    - uk: Поклади *васерваґу* на полицю, чи рівна.
+      de: Leg die *Wasserwaage* aufs Regal, ob es gerade ist.
   status: confirmed
   sources:
     - id: hvozdyak-2016
@@ -227,6 +297,9 @@
   de: der Riegel
   meaning: {en: bolt}
   standard: засув
+  examples:
+    - uk: На ніч баба засуває *рігель*.
+      de: Für die Nacht schiebt Oma den *Riegel* vor.
   status: confirmed
   sources:
     - id: hvozdyak-2016
@@ -239,6 +312,9 @@
   de: der Schotter
   meaning: {en: gravel}
   standard: "гравій, щебінь"
+  examples:
+    - uk: Дорогу засипали *шутером*.
+      de: Der Weg wurde mit *Schotter* aufgefüllt.
   status: confirmed
   sources:
     - id: esum
@@ -250,6 +326,9 @@
   de: die Flinte
   meaning: {en: shotgun}
   standard: рушниця
+  examples:
+    - uk: Мисливець почистив *флінту*.
+      de: Der Jäger putzte seine *Flinte*.
   status: confirmed
   sources:
     - id: esum
@@ -261,6 +340,9 @@
   de: der Träger
   meaning: {en: "porter; girder"}
   standard: "носій; балка"
+  examples:
+    - uk: "*Трогер* поніс наші валізи."
+      de: Der *Träger* trug unsere Koffer.
   status: confirmed
   sources:
     - id: hvozdyak-2016
@@ -269,6 +351,9 @@
   de: der Schwager
   meaning: {en: brother-in-law}
   standard: швагро
+  examples:
+    - uk: Мій *шовгор* живе в Мукачеві.
+      de: Mein *Schwager* wohnt in Mukatschewo.
   status: confirmed
   route: {via: [Hungarian]}
   sources:
@@ -278,6 +363,9 @@
   de: das Schwefelholz
   meaning: {en: match}
   standard: сірник
+  examples:
+    - uk: Запали свічку *швабликом*.
+      de: Zünde die Kerze mit einem Streichholz an.
   status: confirmed
   route: {via: [Slovak]}
   sources:
@@ -294,6 +382,9 @@
   de: der Paradeiser
   meaning: {en: tomatoes}
   standard: помідори
+  examples:
+    - uk: На городі достигли *парадички*.
+      de: Im Garten sind die *Paradeiser* reif.
   status: confirmed
   route: {via: [Hungarian]}
   sources:
@@ -307,6 +398,9 @@
   de: der Hosenträger
   meaning: {en: braces}
   standard: підтяжки
+  examples:
+    - uk: Дідо носить штани на *госундраґах*.
+      de: Opa trägt seine Hose mit *Hosenträgern*.
   status: confirmed
   sources:
     - id: hvozdyak-2016
@@ -327,6 +421,9 @@
   de: die Tinte
   meaning: {en: ink}
   standard: чорнило
+  examples:
+    - uk: Лист написаний синьою *тинтою*.
+      de: Der Brief ist mit blauer *Tinte* geschrieben.
   status: confirmed
   sources:
     - id: hvozdyak-2016
@@ -335,6 +432,9 @@
   de: geschickt
   meaning: {en: skilful}
   standard: "вправний, спритний"
+  examples:
+    - uk: Він *шіковний* майстер.
+      de: Er ist ein *geschickter* Handwerker.
   status: confirmed
   sources:
     - id: hvozdyak-2016
@@ -343,6 +443,9 @@
   de: stimmen
   meaning: {en: "to be right, to fit"}
   standard: "відповідати, пасувати"
+  examples:
+    - uk: Рахунок не *штимує*.
+      de: Die Rechnung *stimmt* nicht.
   status: confirmed
   sources:
     - id: hvozdyak-2016
@@ -351,6 +454,9 @@
   de: der Kotzen
   meaning: {en: coarse blanket}
   standard: груба ковдра
+  examples:
+    - uk: Уночі було зимно, і він укрився *коцом*.
+      de: Die Nacht war kalt, und er deckte sich mit einem *Kotzen* zu.
   status: confirmed
   sources:
     - id: esum
@@ -366,6 +472,9 @@
   de: der Schraubstock
   meaning: {en: vice}
   standard: лещата
+  examples:
+    - uk: Затисни трубу в *шрубстак*.
+      de: Spann das Rohr in den *Schraubstock* ein.
   status: confirmed
   sources:
     - id: yakym-2012
@@ -375,6 +484,9 @@
   de: der Absatz
   meaning: {en: heel}
   standard: "каблук, підбор"
+  examples:
+    - uk: На цих черевиках високі *обцаси*.
+      de: Diese Schuhe haben hohe *Absätze*.
   status: confirmed
   route: {via: [Polish]}
   sources:
