@@ -130,6 +130,81 @@
     - id: lutsenko-2024
     - id: yakym-2012
 
+- uk: бригада
+  de: die Brigade
+  meaning: {en: "brigade, team"}
+  status: unreliable
+  reason: german-or-other
+  route: {via: [Russian, Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/бригада"
+      says: "через російське і польське посередництво запозичено з німецької або французької мови"
+
+- uk: гарнізон
+  de: die Garnison
+  meaning: {en: garrison}
+  status: unreliable
+  reason: german-or-other
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/гарнізон"
+      says: "запозичення з німецької або французької мови"
+
+- uk: батарея
+  de: die Batterie
+  meaning: {en: battery}
+  status: unreliable
+  reason: german-or-other
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/батарея"
+      says: "запозичення з німецької або французької мови"
+
+- uk: бомба
+  de: die Bombe
+  meaning: {en: bomb}
+  status: unreliable
+  reason: german-or-other
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/бомба"
+      says: "запозичення з німецької або французької мови"
+
+- uk: лазарет
+  de: das Lazarett
+  meaning: {en: military hospital}
+  status: unreliable
+  reason: german-or-other
+  route: {root: Italian}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/лазарет"
+      says: "через посередництво російської або польської, а також верхньонімецької або французької мов … запозичено з італійської"
+
+- uk: команда
+  de: das Kommando
+  meaning: {en: command; team, de: der Befehl; die Mannschaft}
+  german_meaning: {en: command; special unit, uk: команда; спецпідрозділ}
+  status: unreliable
+  reason: german-or-other
+  route: {via: [Russian], root: Italian}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/команда"
+      says: "очевидно, через російську і, далі, через німецьку чи французьку мови"
+
+- uk: комендант
+  de: der Kommandant
+  meaning: {en: commandant}
+  status: unreliable
+  reason: german-or-other
+  route: {via: [Russian], root: French}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/комендант"
+      says: "через російське посередництво запозичено з французької або німецької мови"
+
 - uk: фельдфебель
   de: der Feldwebel
   meaning: {en: sergeant major}

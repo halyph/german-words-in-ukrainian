@@ -69,6 +69,48 @@
   sources:
     - id: encyclopedia
 
+- uk: граніт
+  de: der Granit
+  meaning: {en: granite}
+  status: unreliable
+  reason: german-or-other
+  route: {root: Italian}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/граніт"
+      says: "запозичено через посередництво німецької або французької мови … з італійської"
+
+- uk: йод
+  de: das Jod
+  meaning: {en: iodine}
+  status: unreliable
+  reason: german-or-other
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/йод"
+      says: "запозичення з німецької чи французької мови"
+
+- uk: мінерал
+  de: das Mineral
+  meaning: {en: mineral}
+  status: unreliable
+  reason: german-or-other
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/мінерал"
+      says: "запозичення з французької або німецької мови"
+
+- uk: лак
+  de: der Lack
+  meaning: {en: "varnish, lacquer"}
+  status: unreliable
+  reason: german-or-other
+  route: {via: [Russian], root: Italian}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/лак"
+      says: "через посередництво російської і німецької, французької або голландської мов … запозичено з італійської"
+
 - uk: сталь
   de: der Stahl
   meaning: {en: steel}
@@ -132,7 +174,7 @@
   de: der Graphit
   meaning: {en: graphite}
   status: unreliable
-  reason: sources-disagree
+  reason: german-or-other
   route: {root: Greek}
   sources:
     - id: esum
