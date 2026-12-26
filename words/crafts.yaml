@@ -1277,6 +1277,9 @@
 - uk: стамеска
   de: das Stemmeisen
   meaning: {en: chisel}
+  examples:
+    - uk: Столяр вибирає паз *стамескою*.
+      de: Der Tischler macht die Nut mit dem *Stemmeisen*.
   status: confirmed
   route: {via: [Russian]}
   sources:
@@ -1289,6 +1292,11 @@
   de: heften
   meaning: {en: to embroider, de: sticken}
   german_meaning: {en: "to fasten, to stitch loosely", uk: "скріплювати, приметувати"}
+  examples:
+    - uk: Вона *гаптує* золотими нитками.
+      de: Sie stickt mit goldenen Fäden.
+    - de: Sie *heftet* den Zettel an die Tür.
+      uk: Вона прикріплює записку до дверей.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -1300,6 +1308,11 @@
   de: der Stift
   meaning: {en: "pin, dowel", de: der Metallstift}
   german_meaning: {en: pin; pencil, uk: штифт; олівець}
+  examples:
+    - uk: Деталі тримаються на сталевому *штифті*.
+      de: Ein Metallstift hält die Teile zusammen.
+    - de: Schreib das bitte mit einem *Stift* auf.
+      uk: Запиши це, будь ласка, олівцем.
   status: confirmed
   sources:
     - id: esum
@@ -1310,6 +1323,11 @@
   de: sture
   meaning: {en: "pin, rod", de: der Bolzen}
   german_meaning: {en: rudder (Middle Low German), uk: "стерно, кермо"}
+  examples:
+    - uk: Він забив у землю залізний *штир*.
+      de: Er schlug einen Bolzen aus Eisen in den Boden.
+    - de: Im Mittelalter nannte man das Ruder eines Schiffes *sture*.
+      uk: У середньовіччі стерно корабля називали «стуре».
   status: confirmed
   sources:
     - id: esum
@@ -1320,6 +1338,9 @@
 - uk: шплінт
   de: der Splint
   meaning: {en: cotter pin}
+  examples:
+    - uk: "*Шплінт* не дає гайці відкрутитися."
+      de: Der *Splint* sichert die Mutter.
   status: confirmed
   sources:
     - id: esum
@@ -1330,6 +1351,11 @@
   de: die Schlange
   meaning: {en: hose, de: der Schlauch}
   german_meaning: {en: snake; queue, uk: змія; черга}
+  examples:
+    - uk: Він поливає сад зі *шланга*.
+      de: Er gießt den Garten mit dem Schlauch.
+    - de: Vor der Kasse ist eine lange *Schlange*.
+      uk: Перед касою довга черга.
   status: confirmed
   sources:
     - id: esum
@@ -1339,6 +1365,9 @@
 - uk: шибер
   de: der Schieber
   meaning: {en: "damper, gate valve"}
+  examples:
+    - uk: Відкрий *шибер*, у печі немає тяги.
+      de: Mach den *Schieber* auf, der Ofen zieht nicht.
   status: confirmed
   sources:
     - id: esum
@@ -1349,6 +1378,11 @@
   de: der Schlamm
   meaning: {en: sludge, de: der Industrieschlamm}
   german_meaning: {en: "mud, sludge", uk: "багно, мул"}
+  examples:
+    - uk: Після фільтрації в баку лишається *шлам*.
+      de: Nach dem Filtern bleibt im Tank Industrieschlamm zurück.
+    - de: Das Kind spielt im *Schlamm*.
+      uk: Дитина бавиться в багні.
   status: confirmed
   sources:
     - id: esum
@@ -1360,6 +1394,11 @@
   de: die Spur
   meaning: {en: blast hole, de: das Sprengloch}
   german_meaning: {en: "track, trace", uk: "слід, колія"}
+  examples:
+    - uk: Робітник заклав вибухівку в *шпур*.
+      de: Der Arbeiter legte den Sprengstoff in das Sprengloch.
+    - de: Der Hund folgt der *Spur* des Hasen.
+      uk: Собака йде слідом зайця.
   status: confirmed
   sources:
     - id: esum
@@ -1369,6 +1408,9 @@
 - uk: шурф
   de: der Schurf
   meaning: {en: prospecting pit}
+  examples:
+    - uk: Геологи викопали глибокий *шурф*.
+      de: Die Geologen gruben einen tiefen *Schurf*.
   status: confirmed
   sources:
     - id: esum
@@ -1379,6 +1421,11 @@
   de: der Stock
   meaning: {en: rod; ore body, de: die Kolbenstange}
   german_meaning: {en: stick; storey, uk: палиця; поверх}
+  examples:
+    - uk: "*Шток* рухає поршень."
+      de: Die Kolbenstange bewegt den Kolben.
+    - de: Opa geht am *Stock*.
+      uk: Дідусь ходить із палицею.
   status: confirmed
   sources:
     - id: esum
@@ -1388,6 +1435,9 @@
 - uk: штатив
   de: das Stativ
   meaning: {en: "tripod, stand"}
+  examples:
+    - uk: Фотографка поставила камеру на *штатив*.
+      de: Die Fotografin stellte die Kamera auf das *Stativ*.
   status: confirmed
   route: {root: Latin}
   sources:
@@ -1398,6 +1448,9 @@
 - uk: клуп
   de: die Kluppe
   meaning: {en: die stock (for cutting threads)}
+  examples:
+    - uk: Сантехнік нарізає різьбу *клупом*.
+      de: Der Klempner schneidet das Gewinde mit der *Kluppe*.
   status: confirmed
   sources:
     - id: esum
@@ -1407,6 +1460,9 @@
 - uk: кельма
   de: die Kelle
   meaning: {en: trowel}
+  examples:
+    - uk: Муляр накладає розчин *кельмою*.
+      de: Der Maurer trägt den Mörtel mit der *Kelle* auf.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -1419,6 +1475,11 @@
   meaning: {en: plaster (on a wall), de: der Putz}
   standard: штукатурка
   german_meaning: {en: whitewash, uk: побілка}
+  examples:
+    - uk: Зі стіни сиплеться *тиньк*.
+      de: Von der Wand bröckelt der Putz.
+    - de: Der Bauer strich den Stall mit weißer *Tünche*.
+      uk: Селянин побілив хлів.
   status: confirmed
   route: {via: [Polish], root: Latin}
   sources:
@@ -1431,6 +1492,11 @@
   de: rüsten
   meaning: {en: to put up scaffolding; to equip, de: "ein Gerüst aufbauen, ausrüsten"}
   german_meaning: {en: "to arm, to prepare", uk: "озброювати, готувати"}
+  examples:
+    - uk: Будівельники *риштують* стіни церкви.
+      de: Die Bauarbeiter bauen ein Gerüst an den Kirchenmauern auf.
+    - de: Das Land *rüstet* für den Krieg.
+      uk: Країна озброюється до війни.
   status: confirmed
   sources:
     - id: esum
@@ -1440,6 +1506,9 @@
 - uk: рольганг
   de: der Rollgang
   meaning: {en: roller conveyor}
+  examples:
+    - uk: "*Рольганг* везе важкі балки до пилки."
+      de: Der *Rollgang* bringt die schweren Balken zur Säge.
   status: confirmed
   sources:
     - id: esum
@@ -1449,6 +1518,9 @@
 - uk: фланець
   de: der Flansch
   meaning: {en: flange}
+  examples:
+    - uk: Труби з'єднані *фланцем*.
+      de: Die Rohre sind mit einem *Flansch* verbunden.
   status: confirmed
   sources:
     - id: esum
@@ -1459,6 +1531,9 @@
 - uk: диль
   de: die Diele
   meaning: {en: thick plank}
+  examples:
+    - uk: Підлога в хаті з дубових *дилів*.
+      de: Der Boden im Haus ist aus *Dielen* aus Eiche.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -1472,6 +1547,11 @@
   de: die Kante
   meaning: {en: "piping, edging", de: "der Besatz, die Umrandung"}
   german_meaning: {en: edge, uk: "край, ребро"}
+  examples:
+    - uk: Штани мають червоний *кант*.
+      de: Die Hose hat einen roten Besatz.
+    - de: Ich habe mich an der *Kante* des Tisches gestoßen.
+      uk: Я вдарився об край стола.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -1484,6 +1564,11 @@
   de: der Stab
   meaning: {en: metal bar, de: die Metallstange}
   german_meaning: {en: "rod, staff", uk: "палиця, прут"}
+  examples:
+    - uk: Двері замкнені залізною *штабою*.
+      de: Die Tür ist mit einer Metallstange verriegelt.
+    - de: Der Wanderer stützt sich auf einen *Stab*.
+      uk: Мандрівник спирається на палицю.
   status: confirmed
   sources:
     - id: esum
@@ -1495,6 +1580,11 @@
   de: die Gehrung
   meaning: {en: mitre square, de: das Gehrmaß}
   german_meaning: {en: mitre (a cut at an angle), uk: скіс під кутом}
+  examples:
+    - uk: Столяр розмічає кут *ярунком*.
+      de: Der Tischler zeichnet den Winkel mit dem Gehrmaß an.
+    - de: Die *Gehrung* am Bilderrahmen ist nicht genau.
+      uk: Скіс на рамі картини неточний.
   status: confirmed
   route: {via: [Russian]}
   sources:
@@ -1506,6 +1596,11 @@
   de: der Schärfhobel
   meaning: {en: scrub plane, de: der Schrupphobel}
   german_meaning: {en: sharp plane, uk: гострий рубанок}
+  examples:
+    - uk: Грубу дошку спершу стругають *шерхебелем*.
+      de: Ein raues Brett bearbeitet man zuerst mit dem Schrupphobel.
+    - de: Einen scharfen Hobel nannte man früher *Schärfhobel*.
+      uk: Гострий рубанок колись називали «шерфгобель».
   status: confirmed
   sources:
     - id: esum
@@ -1517,6 +1612,9 @@
   de: der Hobel
   meaning: {en: plane (tool)}
   standard: рубанок
+  examples:
+    - uk: Дід стругає дошку *гебелем*.
+      de: Opa glättet das Brett mit dem *Hobel*.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -1528,6 +1626,11 @@
   de: trampeln
   meaning: {en: "to ram down, to tamp", de: stampfen}
   german_meaning: {en: to trample, uk: "тупати, топтати"}
+  examples:
+    - uk: Робітники *трамбують* землю на дорозі.
+      de: Die Arbeiter stampfen die Erde auf dem Weg fest.
+    - de: Die Elefanten *trampeln* durch das Gras.
+      uk: Слони тупають по траві.
   status: confirmed
   sources:
     - id: esum
@@ -1538,6 +1641,11 @@
   de: der Kern
   meaning: {en: core sample, de: der Bohrkern}
   german_meaning: {en: "core, kernel", uk: "ядро, серцевина"}
+  examples:
+    - uk: Геологи витягли *керн* із глибини ста метрів.
+      de: Die Geologen holten einen Bohrkern aus hundert Metern Tiefe.
+    - de: Der Pfirsich hat einen großen *Kern*.
+      uk: У персика велика кісточка.
   status: confirmed
   sources:
     - id: esum
@@ -1547,6 +1655,9 @@
 - uk: рейсшина
   de: die Reißschiene
   meaning: {en: T-square}
+  examples:
+    - uk: Архітекторка креслить лінії за *рейсшиною*.
+      de: Die Architektin zieht die Linien mit der *Reißschiene*.
   status: confirmed
   route: {via: [Russian]}
   sources:
@@ -1557,6 +1668,9 @@
 - uk: рейсфедер
   de: die Reißfeder
   meaning: {en: drawing pen}
+  examples:
+    - uk: Він набрав у *рейсфедер* туші.
+      de: Er füllte Tusche in die *Reißfeder*.
   status: confirmed
   route: {via: [Russian]}
   sources:
@@ -1567,6 +1681,9 @@
 - uk: паля
   de: der Pfahl
   meaning: {en: "pile, stake"}
+  examples:
+    - uk: Будинок стоїть на дерев'яних *палях*.
+      de: Das Haus steht auf *Pfählen* aus Holz.
   status: confirmed
   route: {via: [Polish], root: Latin}
   sources:
@@ -1579,6 +1696,9 @@
   de: das Gesims
   meaning: {en: cornice}
   standard: карниз
+  examples:
+    - uk: Під дахом тягнеться гарний *ґзимс*.
+      de: Unter dem Dach verläuft ein schönes *Gesims*.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -1591,6 +1711,11 @@
   de: das Gradierwerk
   meaning: {en: cooling tower, de: der Kühlturm}
   german_meaning: {en: graduation tower (for making salt), uk: споруда для згущення розсолу}
+  examples:
+    - uk: Над *градирнею* здіймається біла пара.
+      de: Über dem Kühlturm steigt weißer Dampf auf.
+    - de: Am *Gradierwerk* atmet man salzige Luft.
+      uk: Біля споруди для згущення розсолу дихають солоним повітрям.
   status: confirmed
   route: {via: [Russian, Polish]}
   sources:
@@ -1602,6 +1727,11 @@
   de: der Stich
   meaning: {en: spade depth of soil; stitch, de: der Spatenstich}
   german_meaning: {en: "stab, sting, stitch", uk: "укол, стібок"}
+  examples:
+    - uk: Він скопав грядку на один *штих*.
+      de: Er grub das Beet einen Spatenstich tief um.
+    - de: Der Schneider näht mit kleinen *Stichen*.
+      uk: Кравець шиє дрібними стібками.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -1615,6 +1745,11 @@
   de: der Trieb
   meaning: {en: cogwheel; manner, de: das Zahnrad; die Art und Weise}
   german_meaning: {en: "drive, urge", uk: "потяг, рушійна сила"}
+  examples:
+    - uk: У годиннику зламався *триб*.
+      de: In der Uhr ist ein Zahnrad gebrochen.
+    - de: Der *Trieb* zum Spielen ist bei Katzen stark.
+      uk: Потяг до гри в котів сильний.
   status: confirmed
   route: {via: [Polish]}
   sources:
