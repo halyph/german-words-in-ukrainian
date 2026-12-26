@@ -144,6 +144,12 @@ function details(word) {
   ].flat();
 }
 
+/** The small sign takes over when only its own height is left of the big one. */
+function shrinkSign() {
+  const big = $("word-body").firstElementChild;
+  $("small-sign").classList.toggle("shown", $("word").scrollTop > big.offsetHeight - $("small-sign").offsetHeight);
+}
+
 /** The address decides what is open: #sources, #дах, or the list. */
 function drawPlace() {
   let place = "";
@@ -157,8 +163,11 @@ function drawPlace() {
   const word = data?.words.find(({ uk }) => uk === place);
   if (word) {
     $("word-body").replaceChildren(...details(word));
+    $("small-sign").className = `${word.status} ${word.uk.length + word.de.length > 22 ? "long" : ""}`;
+    $("small-sign").replaceChildren(h("span", { lang: "uk" }, word.uk), german(word.de));
     if (!$("word").open) $("word").showModal();
     $("word").scrollTop = 0;
+    shrinkSign();
   } else if ($("word").open) $("word").close();
   document.title = word ? `${word.uk} – ${word.de}` : onSources ? `${t().sources} – ${t().title}` : t().title;
 }
@@ -247,6 +256,7 @@ function closeWord() {
 }
 document.addEventListener("click", (event) => { if (event.target.closest?.('a[href^="#"]')) openedHere = true; });
 $("close").addEventListener("click", closeWord);
+$("word").addEventListener("scroll", shrinkSign, { passive: true });
 // The browser can close it too, for example with Esc. Then the address still names the word.
 $("word").addEventListener("close", () => { if (location.hash.length > 1 && location.hash !== "#sources") closeWord(); });
 $("word").addEventListener("click", (event) => { if (event.target === $("word")) closeWord(); });
