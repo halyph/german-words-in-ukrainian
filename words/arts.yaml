@@ -81,6 +81,88 @@
     - id: encyclopedia
     - id: lutsenko-2024
 
+- uk: бас
+  de: der Bass
+  meaning: {en: bass}
+  status: unreliable
+  reason: german-or-other
+  route: {via: [Polish]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/бас"
+      says: "через польську мову запозичено з німецької, французької або італійської"
+
+- uk: драматург
+  de: der Dramaturg
+  meaning: {en: playwright, de: der Dramatiker}
+  german_meaning: {en: literary adviser of a theatre, uk: літературний редактор театру}
+  status: unreliable
+  reason: german-or-other
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/драматург"
+      says: "запозичення з французької чи німецької мови"
+
+- uk: галоп
+  de: der Galopp
+  meaning: {en: gallop}
+  status: unreliable
+  reason: german-or-other
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/галоп"
+      says: "запозичення з німецької або французької мови"
+
+- uk: інтервал
+  de: das Intervall
+  meaning: {en: interval}
+  status: unreliable
+  reason: german-or-other
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/інтервал"
+      says: "запозичення з німецької чи французької мови"
+
+- uk: дилетант
+  de: der Dilettant
+  meaning: {en: "dilettante, amateur"}
+  status: unreliable
+  reason: german-or-other
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/дилетант"
+      says: "через посередництво французької або німецької мови ( фр. dilettante, н. Dilettánt) запозичено з італійської"
+
+- uk: палітра
+  de: die Palette
+  meaning: {en: palette}
+  status: unreliable
+  reason: german-or-other
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/палітра"
+      says: "запозичення з німецької або французької мови"
+
+- uk: маска
+  de: die Maske
+  meaning: {en: mask}
+  status: unreliable
+  reason: german-or-other
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/маска"
+      says: "запозичення з французької або німецької мови"
+
+- uk: обеліск
+  de: der Obelisk
+  meaning: {en: obelisk}
+  status: unreliable
+  reason: german-or-other
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/обеліск"
+      says: "запозичення з німецької або французької мови"
+
 - uk: мольберт
   de: das Malbrett
   meaning: {en: easel}

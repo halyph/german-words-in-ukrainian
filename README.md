@@ -41,7 +41,7 @@ The fields, in the order they are written:
 | `german_meaning` | when it differs | What the German word means, in `en` and `uk` |
 | `examples` | no | Short sentences in `uk` and `de`, with the word between stars, in the form the sentence needs. When the German word means something else, one example for each meaning. A quote also has its `source` |
 | `status` | yes | `confirmed` or `unreliable`. Confirmed needs a source marked reliable |
-| `reason` | when unreliable | `other-origin`, `related-word`, `older-loan`, `sources-disagree` or `weak-source` |
+| `reason` | when unreliable | `other-origin`, `related-word`, `older-loan`, `german-or-other`, `sources-disagree` or `weak-source` |
 | `route` | no | Languages it came through and the oldest known one, `{via: [Polish], root: Latin}`. The names allowed are `ORIGINS` in [`scripts/data.mjs`](scripts/data.mjs) |
 | `sources` | yes | Ids from [`sources.yaml`](sources.yaml). A link to the page goes in `url`, and what the page says in `says`. A link to the dictionary ЕСУМ is `https://goroh.pp.ua/Етимологія/` and the word |
 | `note` | no | One text, or one for each language: `{en: ..., uk: ..., de: ...}` |

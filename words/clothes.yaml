@@ -51,6 +51,28 @@
     - id: lutsenko-2024
     - id: besters-dilger-2002
 
+- uk: гамаші
+  de: die Gamasche
+  meaning: {en: gaiters}
+  status: unreliable
+  reason: german-or-other
+  route: {via: [Russian]}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/гамаші"
+      says: "запозичене через російське посередництво з німецької або французької мови"
+
+- uk: камзол
+  de: das Kamisol
+  meaning: {en: old long waistcoat}
+  status: unreliable
+  reason: german-or-other
+  route: {root: Italian}
+  sources:
+    - id: esum
+      url: "https://goroh.pp.ua/Етимологія/камзол"
+      says: "запозичене через посередництво німецької чи французької мови з італійської"
+
 - uk: шуба
   de: die Schaube
   meaning: {en: fur coat}
