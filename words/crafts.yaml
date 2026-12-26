@@ -424,6 +424,11 @@
   de: die Klappe
   meaning: {en: valve, de: das Ventil}
   german_meaning: {en: flap, uk: "заслінка, відкидна кришка"}
+  examples:
+    - uk: "*Клапан* випускає пару з котла."
+      de: Das Ventil lässt den Dampf aus dem Kessel.
+    - de: Die *Klappe* des Briefkastens ist offen.
+      uk: Кришка поштової скриньки відкрита.
   status: confirmed
   sources:
     - id: esum
@@ -436,6 +441,11 @@
   de: die Buchse
   meaning: {en: axle box, de: die Achsbuchse}
   german_meaning: {en: "bushing, socket", uk: "втулка, розетка"}
+  examples:
+    - uk: У вагоні перегрілася *букса*.
+      de: Am Waggon ist eine Achsbuchse heiß gelaufen.
+    - de: Der Stecker passt nicht in die *Buchse*.
+      uk: Штекер не входить у гніздо.
   status: confirmed
   route: {via: [Polish, Russian]}
   sources:
@@ -447,6 +457,9 @@
 - uk: пломба
   de: die Plombe
   meaning: {en: "seal; tooth filling"}
+  examples:
+    - uk: Стоматолог поставив мені нову *пломбу*.
+      de: Der Zahnarzt hat mir eine neue *Plombe* gemacht.
   status: confirmed
   route: {root: Latin}
   sources:
@@ -458,6 +471,9 @@
 - uk: гільза
   de: die Hülse
   meaning: {en: "cartridge case, sleeve"}
+  examples:
+    - uk: На землі лежала порожня *гільза*.
+      de: Auf dem Boden lag eine leere *Hülse*.
   status: confirmed
   sources:
     - id: esum
@@ -486,6 +502,9 @@
 - uk: дюбель
   de: der Dübel
   meaning: {en: wall plug}
+  examples:
+    - uk: Спершу встав *дюбель*, а потім закрути шуруп.
+      de: Steck zuerst den *Dübel* hinein und dreh dann die Schraube ein.
   status: confirmed
   sources:
     - id: lutsenko-2024
@@ -493,6 +512,9 @@
 - uk: циркуль
   de: der Zirkel
   meaning: {en: compasses (drawing)}
+  examples:
+    - uk: Намалюй коло *циркулем*.
+      de: Zeichne den Kreis mit dem *Zirkel*.
   status: confirmed
   route: {root: Latin}
   sources:
@@ -504,6 +526,9 @@
 - uk: кран
   de: der Kran
   meaning: {en: "crane; tap"}
+  examples:
+    - uk: "*Кран* піднімає бетонні плити."
+      de: Der *Kran* hebt die Betonplatten.
   status: confirmed
   sources:
     - id: esum
@@ -518,6 +543,9 @@
 - uk: штанга
   de: die Stange
   meaning: {en: "barbell, goalpost, rod"}
+  examples:
+    - uk: Спортсмен підняв *штангу* над головою.
+      de: Der Sportler hob die *Stange* über den Kopf.
   status: confirmed
   sources:
     - id: esum
@@ -528,6 +556,9 @@
 - uk: шнур
   de: die Schnur
   meaning: {en: cord}
+  examples:
+    - uk: Перев'яжи пакунок *шнуром*.
+      de: Binde das Päckchen mit einer *Schnur* zu.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -539,6 +570,9 @@
 - uk: шифер
   de: der Schiefer
   meaning: {en: slate roofing}
+  examples:
+    - uk: На старій хаті дах із *шиферу*.
+      de: Das alte Haus hat ein Dach aus *Schiefer*.
   status: confirmed
   sources:
     - id: esum
@@ -550,6 +584,9 @@
 - uk: пензель
   de: der Pinsel
   meaning: {en: paintbrush}
+  examples:
+    - uk: Помий *пензель* після малювання.
+      de: Wasch den *Pinsel* nach dem Malen aus.
   status: confirmed
   route: {via: [Polish], root: Arabic}
   sources:
@@ -561,6 +598,9 @@
 - uk: байц
   de: die Beize
   meaning: {en: "wood stain, mordant"}
+  examples:
+    - uk: Від *байцу* дерево стало темним.
+      de: Durch die *Beize* wurde das Holz dunkel.
   status: confirmed
   sources:
     - id: lutsenko-2024
@@ -584,6 +624,11 @@
   de: die Bohrmaschine
   meaning: {en: dentist's drill, de: der Zahnarztbohrer}
   german_meaning: {en: any power drill, uk: дриль}
+  examples:
+    - uk: Багато дітей бояться *бормашини*.
+      de: Viele Kinder haben Angst vor dem Zahnarztbohrer.
+    - de: Der Nachbar hat mir seine *Bohrmaschine* geliehen.
+      uk: Сусід позичив мені свій дриль.
   status: confirmed
   sources:
     - id: hvozdyak-2016
@@ -591,6 +636,9 @@
 - uk: гартувати
   de: härten
   meaning: {en: "to temper, to harden"}
+  examples:
+    - uk: Коваль *гартує* сталь у воді.
+      de: Der Schmied *härtet* den Stahl in Wasser.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -602,6 +650,9 @@
 - uk: гарт
   de: die Härte
   meaning: {en: "tempering; toughness"}
+  examples:
+    - uk: Ніж утратив *гарт* у вогні.
+      de: Das Messer hat im Feuer seine *Härte* verloren.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -615,6 +666,11 @@
   de: der Vorschlag
   meaning: {en: grace note (music), de: der Vorschlag (Musik)}
   german_meaning: {en: proposal, uk: пропозиція}
+  examples:
+    - uk: Піаністка зіграла короткий *форшлаг* перед нотою.
+      de: Die Pianistin spielte einen kurzen *Vorschlag* vor der Note.
+    - de: Ich habe einen *Vorschlag* für das Wochenende.
+      uk: У мене є пропозиція на вихідні.
   status: confirmed
   sources:
     - id: lutsenko-2024
@@ -633,6 +689,9 @@
 - uk: фальц
   de: der Falz
   meaning: {en: "fold, rebate"}
+  examples:
+    - uk: Зігни папір точно по *фальцу*.
+      de: Knick das Papier genau am *Falz*.
   status: confirmed
   sources:
     - id: esum
@@ -697,6 +756,9 @@
 - uk: штемпель
   de: der Stempel
   meaning: {en: "stamp, postmark"}
+  examples:
+    - uk: На конверті *штемпель* із Відня.
+      de: Auf dem Umschlag ist ein *Stempel* aus Wien.
   status: confirmed
   sources:
     - id: esum
@@ -721,6 +783,11 @@
   de: hemmen
   meaning: {en: brake, de: die Bremse}
   german_meaning: {en: "to hinder, to restrain", uk: "гальмувати, стримувати"}
+  examples:
+    - uk: На велосипеді не працює *гальмо*.
+      de: Am Fahrrad funktioniert die Bremse nicht.
+    - de: Angst *hemmt* uns beim Lernen.
+      uk: Страх гальмує нас у навчанні.
   status: confirmed
   sources:
     - id: esum
@@ -757,6 +824,9 @@
 - uk: апарат
   de: der Apparat
   meaning: {en: "apparatus, device"}
+  examples:
+    - uk: Цей *апарат* вимірює тиск.
+      de: Dieser *Apparat* misst den Blutdruck.
   status: confirmed
   route: {root: Latin}
   sources:
@@ -768,6 +838,9 @@
 - uk: бетон
   de: der Beton
   meaning: {en: concrete}
+  examples:
+    - uk: Міст збудували зі сталі й *бетону*.
+      de: Die Brücke wurde aus Stahl und *Beton* gebaut.
   status: confirmed
   route: {root: Latin}
   sources:
@@ -780,6 +853,11 @@
   de: der Bohrer
   meaning: {en: dental burr, de: der Zahnbohrer}
   german_meaning: {en: drill, uk: свердло}
+  examples:
+    - uk: Стоматолог замінив *бор*.
+      de: Der Zahnarzt wechselte den Zahnbohrer.
+    - de: Der *Bohrer* ist für diese Wand zu kurz.
+      uk: Свердло закоротке для цієї стіни.
   status: confirmed
   sources:
     - id: esum
@@ -790,6 +868,9 @@
 - uk: вальцювати
   de: walzen
   meaning: {en: to roll (metal)}
+  examples:
+    - uk: На заводі *вальцюють* гарячу сталь.
+      de: Im Werk *walzt* man heißen Stahl.
   status: confirmed
   sources:
     - id: esum
@@ -800,6 +881,11 @@
   de: die Werkstatt
   meaning: {en: workbench, de: die Werkbank}
   german_meaning: {en: workshop, uk: майстерня}
+  examples:
+    - uk: Інструменти лежать на *верстаку*.
+      de: Die Werkzeuge liegen auf der Werkbank.
+    - de: In dieser *Werkstatt* baut man Geigen.
+      uk: У цій майстерні роблять скрипки.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -811,6 +897,9 @@
 - uk: глазур
   de: die Glasur
   meaning: {en: "glaze, icing"}
+  examples:
+    - uk: Торт прикрасили білою *глазур'ю*.
+      de: Die Torte wurde mit weißer *Glasur* verziert.
   status: confirmed
   sources:
     - id: esum
@@ -822,6 +911,11 @@
   de: die Grube
   meaning: {en: stove, de: der Ofen}
   german_meaning: {en: "pit, mine", uk: "яма, шахта"}
+  examples:
+    - uk: Дід розпалив *грубу*.
+      de: Opa hat den Ofen angeheizt.
+    - de: Das Auto fiel in eine tiefe *Grube*.
+      uk: Машина впала в глибоку яму.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -834,6 +928,11 @@
   de: die Gabel
   meaning: {en: pitchfork (dialect), de: die Heugabel}
   german_meaning: {en: fork, uk: виделка}
+  examples:
+    - uk: Він перевертає сіно *ґаблями*.
+      de: Er wendet das Heu mit der Heugabel.
+    - de: Links vom Teller liegt die *Gabel*.
+      uk: Ліворуч від тарілки лежить виделка.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -845,6 +944,9 @@
 - uk: клямра
   de: die Klammer
   meaning: {en: "cramp iron, clamp"}
+  examples:
+    - uk: Балки скріпили залізними *клямрами*.
+      de: Die Balken wurden mit eisernen *Klammern* verbunden.
   status: confirmed
   sources:
     - id: esum
@@ -855,6 +957,11 @@
   de: der Lehmpatzen
   meaning: {en: mud brick, de: der Lehmziegel}
   german_meaning: {en: lump of clay, uk: грудка глини}
+  examples:
+    - uk: Хату збудували з *лимпачу*.
+      de: Das Haus wurde aus Lehmziegeln gebaut.
+    - de: An seinem Stiefel klebt ein *Lehmpatzen*.
+      uk: До його чобота прилипла грудка глини.
   status: confirmed
   sources:
     - id: esum
@@ -866,6 +973,11 @@
   de: die Linse
   meaning: {en: lens, de: die Linse (Optik)}
   german_meaning: {en: "lens; lentil", uk: "лінза; сочевиця"}
+  examples:
+    - uk: Протри *лінзу* фотоапарата.
+      de: Wisch die *Linse* der Kamera ab.
+    - de: Oma kocht eine Suppe aus *Linsen*.
+      uk: Бабуся варить суп із сочевиці.
   status: confirmed
   sources:
     - id: esum
@@ -876,6 +988,9 @@
 - uk: масштаб
   de: der Maßstab
   meaning: {en: scale}
+  examples:
+    - uk: Який *масштаб* у цієї карти?
+      de: Welchen *Maßstab* hat diese Karte?
   status: confirmed
   sources:
     - id: esum
@@ -886,6 +1001,9 @@
 - uk: матриця
   de: die Matrize
   meaning: {en: "matrix, die"}
+  examples:
+    - uk: Монети карбують за допомогою *матриці*.
+      de: Münzen prägt man mit einer *Matrize*.
   status: confirmed
   route: {root: Latin}
   sources:
@@ -897,6 +1015,9 @@
 - uk: мотор
   de: der Motor
   meaning: {en: motor}
+  examples:
+    - uk: "*Мотор* не заводиться на морозі."
+      de: Der *Motor* springt bei Frost nicht an.
   status: confirmed
   sources:
     - id: esum
@@ -907,6 +1028,9 @@
 - uk: планка
   de: die Planke
   meaning: {en: "slat, plank"}
+  examples:
+    - uk: Прибий ще одну *планку* до паркана.
+      de: Nagle noch eine *Planke* an den Zaun.
   status: confirmed
   route: {root: French}
   sources:
