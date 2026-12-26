@@ -360,6 +360,9 @@
 - uk: кушнір
   de: der Kürschner
   meaning: {en: furrier}
+  examples:
+    - uk: "*Кушнір* шиє шапку з хутра."
+      de: Der *Kürschner* näht eine Mütze aus Pelz.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -371,6 +374,9 @@
 - uk: лимар
   de: der Riemer
   meaning: {en: harness maker}
+  examples:
+    - uk: "*Лимар* зробив нову збрую для коня."
+      de: Der *Riemer* machte ein neues Geschirr für das Pferd.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -382,6 +388,11 @@
   de: der Schaffner
   meaning: {en: "steward, housekeeper", de: der Verwalter}
   german_meaning: {en: conductor (on a train), uk: кондуктор}
+  examples:
+    - uk: "*Шафар* мав ключі від комори."
+      de: Der Verwalter hatte die Schlüssel zur Vorratskammer.
+    - de: Der *Schaffner* kontrolliert die Fahrkarten.
+      uk: Кондуктор перевіряє квитки.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -393,6 +404,9 @@
 - uk: банда
   de: die Bande
   meaning: {en: gang}
+  examples:
+    - uk: Поліція затримала *банду* злодіїв.
+      de: Die Polizei hat eine *Bande* von Dieben gefasst.
   status: confirmed
   route: {root: Italian}
   sources:
@@ -405,6 +419,11 @@
   de: der Gräber
   meaning: {en: "digger, navvy", de: der Erdarbeiter}
   german_meaning: {en: digger, uk: копач}
+  examples:
+    - uk: "*Грабарі* копали канал лопатами."
+      de: Die Erdarbeiter gruben den Kanal mit Schaufeln.
+    - de: Der *Gräber* sucht im Boden nach Gold.
+      uk: Копач шукає в землі золото.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -416,6 +435,9 @@
   de: steif
   meaning: {en: stiff}
   standard: "негнучкий, цупкий"
+  examples:
+    - uk: Цей картон надто *штивний*.
+      de: Dieser Karton ist zu *steif*.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -426,6 +448,9 @@
 - uk: респект
   de: der Respekt
   meaning: {en: respect}
+  examples:
+    - uk: "*Респект* за твою роботу!"
+      de: "*Respekt* für deine Arbeit!"
   status: confirmed
   route: {root: French}
   sources:
@@ -436,6 +461,9 @@
 - uk: скепсис
   de: die Skepsis
   meaning: {en: scepticism}
+  examples:
+    - uk: Вона слухала його зі *скепсисом*.
+      de: Sie hörte ihm mit *Skepsis* zu.
   status: confirmed
   route: {root: Greek}
   sources:
@@ -446,6 +474,9 @@
 - uk: семіт
   de: der Semit
   meaning: {en: Semite}
+  examples:
+    - uk: Давні фінікійці були *семітами*.
+      de: Die alten Phönizier waren *Semiten*.
   status: confirmed
   sources:
     - id: esum
@@ -456,6 +487,11 @@
   de: der Schmuckler
   meaning: {en: maker of braids and trimmings, de: der Posamentierer}
   german_meaning: {en: maker of trimmings (old word), uk: майстер оздоблень (застаріле)}
+  examples:
+    - uk: "*Шмуклер* плів золоті шнури."
+      de: Der Posamentierer flocht goldene Schnüre.
+    - de: Beim *Schmuckler* kaufte man Borten.
+      uk: У майстра оздоблень купували тасьму.
   status: confirmed
   sources:
     - id: esum
@@ -467,6 +503,11 @@
   de: das Lumpenproletariat
   meaning: {en: person living outside society, de: der Lumpenproletarier}
   german_meaning: {en: the lowest class of society, uk: найнижчий прошарок суспільства}
+  examples:
+    - uk: "*Люмпени* жили на краю міста."
+      de: Die Lumpenproletarier lebten am Rand der Stadt.
+    - de: Das *Lumpenproletariat* hatte keine feste Arbeit.
+      uk: Найнижчий прошарок суспільства не мав сталої роботи.
   status: confirmed
   sources:
     - id: esum
@@ -477,6 +518,9 @@
 - uk: лютеранин
   de: der Lutheraner
   meaning: {en: Lutheran}
+  examples:
+    - uk: Мій дід був *лютеранином*.
+      de: Mein Großvater war *Lutheraner*.
   status: confirmed
   sources:
     - id: esum
@@ -486,6 +530,9 @@
 - uk: кельт
   de: der Kelte
   meaning: {en: Celt}
+  examples:
+    - uk: "*Кельти* жили тут до римлян."
+      de: Die *Kelten* lebten hier vor den Römern.
   status: confirmed
   sources:
     - id: esum
@@ -496,6 +543,11 @@
   de: slahte
   meaning: {en: "nobility, gentry", de: der Adel}
   german_meaning: {en: "family line, kind (Middle High German)", uk: "рід, плем'я"}
+  examples:
+    - uk: "*Шляхта* мала великі маєтки."
+      de: Der Adel hatte große Güter.
+    - de: Im Mittelalter nannte man ein Geschlecht *slahte*.
+      uk: У середньовіччі рід називали «слахте».
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -507,6 +559,9 @@
 - uk: швед
   de: der Schwede
   meaning: {en: Swede}
+  examples:
+    - uk: Мій колега — *швед*.
+      de: Mein Kollege ist *Schwede*.
   status: confirmed
   sources:
     - id: esum
@@ -517,6 +572,11 @@
   de: der Hitzel
   meaning: {en: dog catcher; rascal, de: der Hundefänger}
   german_meaning: {en: dog catcher (dialect word), uk: гицель (діалектне)}
+  examples:
+    - uk: "*Гицель* ловив бродячих собак."
+      de: Der Hundefänger fing streunende Hunde.
+    - de: Im Dialekt hieß der Hundefänger *Hitzel*.
+      uk: У діалекті гицля називали «гіцель».
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -529,6 +589,11 @@
   de: der Trabant
   meaning: {en: ragged fellow; foot soldier, de: der Landstreicher}
   german_meaning: {en: bodyguard; satellite, uk: охоронець; супутник}
+  examples:
+    - uk: По селу ходив обідраний *драб*.
+      de: Ein zerlumpter Landstreicher lief durchs Dorf.
+    - de: Der Mond ist ein *Trabant* der Erde.
+      uk: Місяць — супутник Землі.
   status: confirmed
   route: {via: [Polish, Czech]}
   sources:
@@ -541,6 +606,11 @@
   de: der Vornagel
   meaning: {en: stableman, de: der Pferdeknecht}
   german_meaning: {en: pin at the front of a cart shaft (old word), uk: шворінь на кінці дишла (застаріле)}
+  examples:
+    - uk: "*Форналь* запрягав коней."
+      de: Der Pferdeknecht spannte die Pferde an.
+    - de: Der *Vornagel* steckt vorn in der Deichsel.
+      uk: Шворінь стримить на кінці дишла.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -553,6 +623,11 @@
   de: kochen
   meaning: {en: cook, de: der Koch}
   german_meaning: {en: to cook, uk: варити}
+  examples:
+    - uk: "*Кухар* готує обід на сто людей."
+      de: Der Koch macht Mittagessen für hundert Leute.
+    - de: Heute *kocht* mein Vater.
+      uk: Сьогодні готує мій тато.
   status: confirmed
   route: {via: [Polish, Czech], root: Latin}
   sources:
@@ -564,6 +639,11 @@
   de: der Rekel
   meaning: {en: "tramp, thief", de: der Strolch}
   german_meaning: {en: lout, uk: нечема}
+  examples:
+    - uk: Якесь *ракло* вкрало мій гаманець.
+      de: Irgendein Strolch hat mein Portemonnaie gestohlen.
+    - de: Dieser *Rekel* legt die Füße auf den Tisch.
+      uk: Цей нечема кладе ноги на стіл.
   status: confirmed
   sources:
     - id: esum
@@ -575,6 +655,11 @@
   de: der Chrisam
   meaning: {en: christening cloth, de: das Tauftuch}
   german_meaning: {en: holy oil, uk: миро}
+  examples:
+    - uk: Хрещена принесла біле *крижмо*.
+      de: Die Taufpatin brachte ein weißes Tauftuch.
+    - de: Der Priester salbt das Kind mit *Chrisam*.
+      uk: Священник помазує дитину миром.
   status: confirmed
   route: {via: [Polish, Czech], root: Greek}
   sources:
@@ -586,6 +671,11 @@
   de: der Schaffer
   meaning: {en: best man, de: der Trauzeuge}
   german_meaning: {en: steward; master of ceremonies at a wedding (old), uk: управитель; розпорядник на весіллі (застаріле)}
+  examples:
+    - uk: "*Шафер* тримав вінець над нареченим."
+      de: Der Trauzeuge hielt die Krone über den Bräutigam.
+    - de: Der *Schaffer* lud die Gäste zur Hochzeit ein.
+      uk: Розпорядник запросив гостей на весілля.
   status: confirmed
   sources:
     - id: esum
@@ -596,6 +686,11 @@
   de: der Kavalier
   meaning: {en: suitor; dance partner; holder of an order, de: der Verehrer; der Ordensträger}
   german_meaning: {en: gentleman, uk: галантний чоловік}
+  examples:
+    - uk: Вона танцювала зі своїм *кавалером*.
+      de: Sie tanzte mit ihrem Verehrer.
+    - de: Er ist ein *Kavalier* und hält ihr die Tür auf.
+      uk: Він галантний і притримує їй двері.
   status: confirmed
   route: {via: [Polish, French], root: Italian}
   sources:
@@ -607,6 +702,11 @@
   de: der Bankrott
   meaning: {en: bankrupt person, de: der Bankrotteur}
   german_meaning: {en: bankruptcy, uk: банкрутство}
+  examples:
+    - uk: Після кризи він став *банкрутом*.
+      de: Nach der Krise wurde er zum Bankrotteur.
+    - de: Die Firma steht vor dem *Bankrott*.
+      uk: Фірма на межі банкрутства.
   status: confirmed
   route: {via: [Polish, Russian], root: Italian}
   sources:
@@ -618,6 +718,11 @@
   de: die Hürde
   meaning: {en: "group, band; herd", de: die Gruppe; die Herde}
   german_meaning: {en: hurdle; pen for sheep, uk: "бар'єр; загорожа для овець"}
+  examples:
+    - uk: Біля школи стояв *гурт* дітей.
+      de: Vor der Schule stand eine Gruppe Kinder.
+    - de: Das Pferd springt über die *Hürde*.
+      uk: Кінь стрибає через бар'єр.
   status: confirmed
   route: {via: [Polish]}
   sources:
