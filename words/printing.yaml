@@ -1,6 +1,9 @@
 - uk: друк
   de: der Druck
   meaning: {en: "printing, print"}
+  examples:
+    - uk: Книжка вже готова до *друку*.
+      de: Das Buch ist fertig für den *Druck*.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -16,6 +19,9 @@
 - uk: друкувати
   de: drucken
   meaning: {en: to print}
+  examples:
+    - uk: Газету *друкують* уночі.
+      de: Die Zeitung wird nachts *gedruckt*.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -27,6 +33,9 @@
 - uk: друкар
   de: der Drucker
   meaning: {en: printer (person)}
+  examples:
+    - uk: "*Друкар* перевіряє перші аркуші."
+      de: Der *Drucker* prüft die ersten Bögen.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -38,6 +47,9 @@
 - uk: друкарня
   de: die Druckerei
   meaning: {en: printing house}
+  examples:
+    - uk: Запрошення ми замовили в *друкарні*.
+      de: Die Einladungen haben wir in der *Druckerei* bestellt.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -50,6 +62,11 @@
   de: die Schrift
   meaning: {en: "typeface, font", de: die Schriftart}
   german_meaning: {en: any writing, uk: "письмо, писемність"}
+  examples:
+    - uk: Цей *шрифт* легко читати.
+      de: Diese Schriftart ist gut lesbar.
+    - de: Ich kann deine *Schrift* nicht lesen.
+      uk: Я не можу прочитати твоє письмо.
   status: confirmed
   route: {root: Latin}
   sources:
@@ -62,6 +79,9 @@
 - uk: абзац
   de: der Absatz
   meaning: {en: paragraph}
+  examples:
+    - uk: Прочитай, будь ласка, перший *абзац*.
+      de: Lies bitte den ersten *Absatz*.
   status: confirmed
   sources:
     - id: esum
@@ -188,6 +208,9 @@
 - uk: шпальта
   de: die Spalte
   meaning: {en: newspaper column}
+  examples:
+    - uk: Стаття займає дві *шпальти*.
+      de: Der Artikel geht über zwei *Spalten*.
   status: confirmed
   sources:
     - id: esum
@@ -198,6 +221,9 @@
 - uk: папір
   de: das Papier
   meaning: {en: paper}
+  examples:
+    - uk: Мені потрібен аркуш *паперу*.
+      de: Ich brauche ein Blatt *Papier*.
   status: confirmed
   route: {via: [Polish], root: Latin}
   sources:
@@ -210,6 +236,9 @@
 - uk: цифра
   de: die Ziffer
   meaning: {en: digit}
+  examples:
+    - uk: Остання *цифра* коду — сім.
+      de: Die letzte *Ziffer* des Codes ist eine Sieben.
   status: confirmed
   route: {via: [Polish], root: Arabic}
   sources:
@@ -221,6 +250,9 @@
 - uk: штрих
   de: der Strich
   meaning: {en: "stroke, line"}
+  examples:
+    - uk: Кількома *штрихами* вона намалювала кота.
+      de: Mit wenigen *Strichen* zeichnete sie eine Katze.
   status: confirmed
   sources:
     - id: esum
@@ -232,6 +264,11 @@
   de: der Griff
   meaning: {en: "fingerboard; bar grip; stamp", de: "das Griffbrett, die Hantelstange"}
   german_meaning: {en: handle, uk: "ручка, держак"}
+  examples:
+    - uk: На *грифі* гітари шість струн.
+      de: Über das Griffbrett der Gitarre laufen sechs Saiten.
+    - de: Der *Griff* der Tasche ist abgerissen.
+      uk: У сумки відірвалася ручка.
   status: confirmed
   sources:
     - id: lutsenko-2024
@@ -239,6 +276,9 @@
 - uk: фах
   de: das Fach
   meaning: {en: "profession, speciality"}
+  examples:
+    - uk: За *фахом* я вчитель музики.
+      de: Mein *Fach* ist Musik, ich bin Lehrer.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -251,6 +291,9 @@
 - uk: фахівець
   de: der Fachmann
   meaning: {en: specialist}
+  examples:
+    - uk: Запитай краще у *фахівця*.
+      de: Frag lieber einen *Fachmann*.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -285,6 +328,11 @@
   de: der Dozent
   meaning: {en: associate professor, de: "der Dozent, der außerordentliche Professor"}
   german_meaning: {en: any university lecturer, uk: викладач вишу}
+  examples:
+    - uk: "*Доцент* працює на кафедрі історії."
+      de: Der außerordentliche Professor arbeitet am Lehrstuhl für Geschichte.
+    - de: Der *Dozent* unterrichtet auch Abendkurse.
+      uk: Викладач веде також вечірні курси.
   status: confirmed
   route: {root: Latin}
   sources:
@@ -296,6 +344,9 @@
 - uk: вундеркінд
   de: das Wunderkind
   meaning: {en: child prodigy}
+  examples:
+    - uk: Цей *вундеркінд* пише музику з п'яти років.
+      de: Dieses *Wunderkind* komponiert, seit es fünf ist.
   status: confirmed
   sources:
     - id: esum
@@ -307,6 +358,9 @@
 - uk: фоліант
   de: der Foliant
   meaning: {en: folio volume}
+  examples:
+    - uk: Бібліотекарка принесла важкий *фоліант*.
+      de: Die Bibliothekarin brachte einen schweren *Folianten*.
   status: confirmed
   route: {root: Latin}
   sources:
@@ -320,6 +374,11 @@
   de: der Anschlag
   meaning: {en: sold-out house, de: das ausverkaufte Haus}
   german_meaning: {en: "notice, attack", uk: "оголошення, замах"}
+  examples:
+    - uk: На прем'єрі був *аншлаг*.
+      de: Bei der Premiere war das Haus ausverkauft.
+    - de: Am Schwarzen Brett hängt ein neuer *Anschlag*.
+      uk: На дошці висить нове оголошення.
   status: confirmed
   sources:
     - id: encyclopedia
@@ -328,6 +387,9 @@
 - uk: плакат
   de: das Plakat
   meaning: {en: poster}
+  examples:
+    - uk: Над ліжком висить *плакат* його улюбленого гурту.
+      de: Über dem Bett hängt ein *Plakat* seiner Lieblingsband.
   status: confirmed
   route: {root: French}
   sources:
@@ -340,6 +402,11 @@
   de: das Referat
   meaning: {en: "summary paper, essay", de: das Referat}
   german_meaning: {en: "talk, presentation", uk: доповідь}
+  examples:
+    - uk: Студентка написала *реферат* на десять сторінок.
+      de: Die Studentin schrieb eine Hausarbeit von zehn Seiten.
+    - de: Morgen halte ich ein *Referat* über Vulkane.
+      uk: Завтра я роблю доповідь про вулкани.
   status: confirmed
   route: {root: Latin}
   sources:
@@ -351,6 +418,9 @@
 - uk: трактат
   de: der Traktat
   meaning: {en: treatise}
+  examples:
+    - uk: Філософ написав *трактат* про свободу.
+      de: Der Philosoph schrieb einen *Traktat* über die Freiheit.
   status: confirmed
   route: {root: Latin}
   sources:
@@ -362,6 +432,9 @@
 - uk: циркуляр
   de: das Zirkular
   meaning: {en: circular (letter)}
+  examples:
+    - uk: Усі школи отримали *циркуляр* із міністерства.
+      de: Alle Schulen bekamen ein *Zirkular* aus dem Ministerium.
   status: confirmed
   route: {root: Latin}
   sources:
@@ -374,6 +447,11 @@
   de: das Pult
   meaning: {en: "control panel; music stand", de: "das Steuerpult, das Notenpult"}
   german_meaning: {en: "desk, lectern", uk: "парта, кафедра"}
+  examples:
+    - uk: Диригент поклав ноти на *пульт*.
+      de: Der Dirigent legte die Noten auf das Notenpult.
+    - de: Der Redner steht am *Pult*.
+      uk: Промовець стоїть за кафедрою.
   status: confirmed
   route: {root: Latin}
   sources:
@@ -385,6 +463,9 @@
 - uk: пасквіль
   de: das Pasquill
   meaning: {en: "lampoon, libel"}
+  examples:
+    - uk: Поет написав злий *пасквіль* на суддю.
+      de: Der Dichter schrieb ein böses *Pasquill* auf den Richter.
   status: confirmed
   route: {root: Italian}
   sources:
@@ -396,6 +477,9 @@
 - uk: термінологія
   de: die Terminologie
   meaning: {en: terminology}
+  examples:
+    - uk: Медична *термінологія* дуже складна.
+      de: Die medizinische *Terminologie* ist sehr schwierig.
   status: confirmed
   route: {root: Latin}
   sources:
@@ -407,6 +491,9 @@
 - uk: суб'єкт
   de: das Subjekt
   meaning: {en: subject}
+  examples:
+    - uk: У філософії *суб'єкт* пізнає світ.
+      de: In der Philosophie erkennt das *Subjekt* die Welt.
   status: confirmed
   sources:
     - id: esum
@@ -417,6 +504,9 @@
 - uk: фальсифікат
   de: das Falsifikat
   meaning: {en: forgery}
+  examples:
+    - uk: Ця картина — *фальсифікат*.
+      de: Dieses Gemälde ist ein *Falsifikat*.
   status: confirmed
   route: {root: Latin}
   sources:
@@ -429,6 +519,11 @@
   de: punktieren
   meaning: {en: dotted line, de: die gepunktete Linie}
   german_meaning: {en: to dot; to puncture, uk: ставити крапки; проколювати}
+  examples:
+    - uk: Відріж папір по *пунктиру*.
+      de: Schneide das Papier an der gepunkteten Linie ab.
+    - de: Der Arzt *punktiert* das geschwollene Knie.
+      uk: Лікар проколює набрякле коліно.
   status: confirmed
   sources:
     - id: esum
@@ -439,6 +534,11 @@
   de: die Pappe
   meaning: {en: folder, de: die Mappe}
   german_meaning: {en: cardboard, uk: картон}
+  examples:
+    - uk: Усі документи лежать у синій *папці*.
+      de: Alle Dokumente liegen in der blauen Mappe.
+    - de: Die Kinder basteln ein Haus aus *Pappe*.
+      uk: Діти майструють будиночок із картону.
   status: confirmed
   sources:
     - id: esum
@@ -448,6 +548,9 @@
 - uk: семінар
   de: das Seminar
   meaning: {en: seminar}
+  examples:
+    - uk: На *семінарі* студенти багато сперечалися.
+      de: Im *Seminar* diskutierten die Studenten viel.
   status: confirmed
   route: {root: Latin}
   sources:
@@ -458,6 +561,9 @@
 - uk: факультет
   de: die Fakultät
   meaning: {en: faculty}
+  examples:
+    - uk: Вона вчиться на юридичному *факультеті*.
+      de: Sie studiert an der juristischen *Fakultät*.
   status: confirmed
   route: {root: Latin}
   sources:
@@ -468,6 +574,9 @@
 - uk: студент
   de: der Student
   meaning: {en: student}
+  examples:
+    - uk: "*Студенти* готуються до іспиту."
+      de: Die *Studenten* bereiten sich auf die Prüfung vor.
   status: confirmed
   route: {via: [Polish], root: Latin}
   sources:
@@ -478,6 +587,9 @@
 - uk: асистент
   de: der Assistent
   meaning: {en: assistant}
+  examples:
+    - uk: Професорові допомагає молодий *асистент*.
+      de: Ein junger *Assistent* hilft dem Professor.
   status: confirmed
   route: {via: [Polish], root: Latin}
   sources:
@@ -489,6 +601,11 @@
   de: der Schmutztitel
   meaning: {en: part title (divider page in a book), de: der Zwischentitel}
   german_meaning: {en: half title (page before the title page), uk: авантитул}
+  examples:
+    - uk: Кожна частина книжки починається *шмуцтитулом*.
+      de: Jeder Teil des Buches beginnt mit einem Zwischentitel.
+    - de: Auf dem *Schmutztitel* steht nur der Name des Buches.
+      uk: На авантитулі стоїть лише назва книжки.
   status: confirmed
   sources:
     - id: esum
@@ -498,6 +615,9 @@
 - uk: скандувати
   de: skandieren
   meaning: {en: to chant}
+  examples:
+    - uk: Уболівальники *скандують* назву команди.
+      de: Die Fans *skandieren* den Namen der Mannschaft.
   status: confirmed
   route: {via: [Polish], root: Latin}
   sources:
@@ -509,6 +629,11 @@
   de: der Kegel
   meaning: {en: type size, de: die Schriftgröße}
   german_meaning: {en: cone; skittle; body of a printing type, uk: конус; кегля; ніжка літери}
+  examples:
+    - uk: Який *кегль* у цього тексту?
+      de: Welche Schriftgröße hat dieser Text?
+    - de: Der Vulkan hat die Form eines *Kegels*.
+      uk: Вулкан має форму конуса.
   status: confirmed
   sources:
     - id: esum
@@ -519,6 +644,9 @@
 - uk: лігатура
   de: die Ligatur
   meaning: {en: ligature}
+  examples:
+    - uk: У цьому слові дві літери з'єднує *лігатура*.
+      de: In diesem Wort verbindet eine *Ligatur* zwei Buchstaben.
   status: confirmed
   route: {root: Latin}
   sources:
@@ -530,6 +658,11 @@
   de: der Griffel
   meaning: {en: slate pencil; pencil lead, de: die Bleistiftmine}
   german_meaning: {en: slate pencil; stylus, uk: паличка для письма на дошці}
+  examples:
+    - uk: В олівці зламався *грифель*.
+      de: Die Bleistiftmine ist abgebrochen.
+    - de: Die Schüler schrieben mit dem *Griffel* auf eine Tafel.
+      uk: Учні писали на дошці спеціальною паличкою.
   status: confirmed
   sources:
     - id: esum
@@ -540,6 +673,11 @@
   de: kritzen
   meaning: {en: to draw (plans), de: zeichnen}
   german_meaning: {en: to scratch (old word), uk: дряпати (застаріле)}
+  examples:
+    - uk: Інженерка *креслить* план будинку.
+      de: Die Ingenieurin zeichnet den Plan des Hauses.
+    - de: Für »kratzen« sagte man früher auch *kritzen*.
+      uk: Замість «дряпати» колись казали ще «крицен».
   status: confirmed
   route: {via: [Polish]}
   sources:
