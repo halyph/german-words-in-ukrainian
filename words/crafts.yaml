@@ -918,6 +918,9 @@
 - uk: полірувати
   de: polieren
   meaning: {en: to polish}
+  examples:
+    - uk: Вона *полірує* срібні ложки.
+      de: Sie *poliert* die silbernen Löffel.
   status: confirmed
   route: {root: Latin}
   sources:
@@ -929,6 +932,9 @@
 - uk: стелаж
   de: die Stellage
   meaning: {en: shelving}
+  examples:
+    - uk: Банки з фарбою стоять на *стелажі*.
+      de: Die Farbdosen stehen auf der *Stellage*.
   status: confirmed
   sources:
     - id: esum
@@ -939,6 +945,9 @@
 - uk: техніка
   de: die Technik
   meaning: {en: "technology; technique; machinery"}
+  examples:
+    - uk: Він захоплюється сучасною *технікою*.
+      de: Er begeistert sich für moderne *Technik*.
   status: confirmed
   route: {root: Greek}
   sources:
@@ -950,6 +959,9 @@
 - uk: торф
   de: der Torf
   meaning: {en: peat}
+  examples:
+    - uk: Раніше тут опалювали *торфом*.
+      de: Früher heizte man hier mit *Torf*.
   status: confirmed
   sources:
     - id: esum
@@ -961,6 +973,11 @@
   de: der Flügel
   meaning: {en: side wing of a building, de: der Seitenflügel (Gebäude)}
   german_meaning: {en: "wing; grand piano", uk: "крило; рояль"}
+  examples:
+    - uk: Гості живуть у лівому *флігелі* палацу.
+      de: Die Gäste wohnen im linken Seitenflügel des Palasts.
+    - de: Der Vogel hat einen gebrochenen *Flügel*.
+      uk: У птаха зламане крило.
   status: confirmed
   sources:
     - id: esum
@@ -972,6 +989,11 @@
   de: das Pförtchen
   meaning: {en: garden gate, de: die Gartenpforte}
   german_meaning: {en: little gate, uk: маленькі ворота}
+  examples:
+    - uk: Зачини *хвіртку*, бо собака втече.
+      de: Mach die Gartenpforte zu, sonst läuft der Hund weg.
+    - de: In der Klostermauer ist ein kleines *Pförtchen*.
+      uk: У стіні монастиря є маленькі дверцята.
   status: confirmed
   route: {via: [Polish], root: Latin}
   sources:
@@ -983,6 +1005,9 @@
 - uk: центрифуга
   de: die Zentrifuge
   meaning: {en: centrifuge}
+  examples:
+    - uk: "*Центрифуга* віджимає білизну."
+      de: Die *Zentrifuge* schleudert die Wäsche.
   status: confirmed
   sources:
     - id: esum
@@ -1015,6 +1040,9 @@
 - uk: шаблон
   de: die Schablone
   meaning: {en: "template, stencil"}
+  examples:
+    - uk: Вона вирізала літери за *шаблоном*.
+      de: Sie schnitt die Buchstaben mit einer *Schablone* aus.
   status: confirmed
   route: {root: Latin}
   sources:
@@ -1026,6 +1054,9 @@
 - uk: шарнір
   de: das Scharnier
   meaning: {en: "hinge, joint"}
+  examples:
+    - uk: Дверцята тримаються на двох *шарнірах*.
+      de: Die kleine Tür hängt an zwei *Scharnieren*.
   status: confirmed
   route: {root: Latin}
   sources:
@@ -1037,6 +1068,9 @@
 - uk: шкала
   de: die Skala
   meaning: {en: scale (of a gauge)}
+  examples:
+    - uk: "*Шкала* термометра закінчується на п'ятдесяти градусах."
+      de: Die *Skala* des Thermometers endet bei fünfzig Grad.
   status: confirmed
   sources:
     - id: esum
@@ -1048,6 +1082,11 @@
   de: der Spund
   meaning: {en: tongue (of a board), de: "die Spundung, die Feder"}
   german_meaning: {en: bung, uk: "чіп, затичка"}
+  examples:
+    - uk: Дошки з'єднують у *шпунт*.
+      de: Die Bretter verbindet man mit einer Spundung.
+    - de: Er schlug den *Spund* ins Fass.
+      uk: Він забив затичку в бочку.
   status: confirmed
   route: {root: Italian}
   sources:
@@ -1059,6 +1098,11 @@
   de: der Stöpsel
   meaning: {en: electric plug, de: der Stecker}
   german_meaning: {en: "stopper, plug", uk: "затичка, корок"}
+  examples:
+    - uk: Витягни *штепсель* із розетки.
+      de: Zieh den Stecker aus der Steckdose.
+    - de: Zieh den *Stöpsel* aus der Badewanne.
+      uk: Витягни затичку з ванни.
   status: confirmed
   sources:
     - id: esum
@@ -1070,6 +1114,11 @@
   de: schüren
   meaning: {en: "to scrub; to stoke a fire", de: "schrubben, schüren"}
   german_meaning: {en: "to stoke, to stir up", uk: "підкладати в піч, розпалювати"}
+  examples:
+    - uk: Кочегар *шурує* вугілля в топці.
+      de: Der Heizer *schürt* die Kohlen im Ofen.
+    - de: Dieser Artikel *schürt* nur Angst.
+      uk: Ця стаття лише розпалює страх.
   status: confirmed
   sources:
     - id: esum
@@ -1081,6 +1130,11 @@
   de: die Binde
   meaning: {en: ribbon (dialect), de: das Band}
   german_meaning: {en: "bandage; sanitary towel", uk: "бинт, пов'язка"}
+  examples:
+    - uk: У косу їй вплели червону *бинду*.
+      de: In ihren Zopf flocht man ein rotes Band.
+    - de: Der Arzt legte eine *Binde* um mein Knie.
+      uk: Лікар наклав мені пов'язку на коліно.
   status: confirmed
   sources:
     - id: esum
@@ -1091,6 +1145,11 @@
   de: der Draht
   meaning: {en: shoemaker's thread, de: der Schusterdraht}
   german_meaning: {en: wire, uk: дріт}
+  examples:
+    - uk: Швець зшиває підошву *дратвою*.
+      de: Der Schuster näht die Sohle mit Schusterdraht.
+    - de: Der Vogel sitzt auf dem *Draht*.
+      uk: Пташка сидить на дроті.
   status: confirmed
   sources:
     - id: esum
@@ -1100,6 +1159,9 @@
 - uk: циферблат
   de: das Zifferblatt
   meaning: {en: clock face}
+  examples:
+    - uk: На *циферблаті* немає цифр.
+      de: Auf dem *Zifferblatt* sind keine Zahlen.
   status: confirmed
   sources:
     - id: esum
@@ -1110,6 +1172,9 @@
 - uk: рушт
   de: der Rost
   meaning: {en: "grate, grid"}
+  examples:
+    - uk: Попіл падає крізь *рушт*.
+      de: Die Asche fällt durch den *Rost*.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -1120,6 +1185,9 @@
 - uk: смарувати, шмарувати
   de: schmieren
   meaning: {en: to grease}
+  examples:
+    - uk: Він *смарує* велосипедний ланцюг.
+      de: Er *schmiert* die Fahrradkette.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -1130,6 +1198,9 @@
 - uk: стельмах
   de: der Stellmacher
   meaning: {en: wheelwright}
+  examples:
+    - uk: "*Стельмах* робив колеса для возів."
+      de: Der *Stellmacher* baute Räder für die Wagen.
   status: confirmed
   sources:
     - id: esum
@@ -1139,6 +1210,9 @@
 - uk: цаль
   de: der Zoll
   meaning: {en: inch (old measure)}
+  examples:
+    - uk: Ця дошка завширшки десять *цалів*.
+      de: Dieses Brett ist zehn *Zoll* breit.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -1149,6 +1223,9 @@
 - uk: шнурок
   de: die Schnur
   meaning: {en: "lace, string"}
+  examples:
+    - uk: Він зав'язав коробку *шнурком*.
+      de: Er band die Schachtel mit einer *Schnur* zu.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -1159,6 +1236,9 @@
 - uk: шопа
   de: der Schuppen
   meaning: {en: shed}
+  examples:
+    - uk: Лопата стоїть у *шопі*.
+      de: Die Schaufel steht im *Schuppen*.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -1169,6 +1249,9 @@
 - uk: шпихлір
   de: der Speicher
   meaning: {en: "granary, storehouse"}
+  examples:
+    - uk: Зерно лежить у *шпихлірі*.
+      de: Das Getreide liegt im *Speicher*.
   status: confirmed
   route: {via: [Polish], root: Latin}
   sources:
@@ -1180,6 +1263,11 @@
   de: der Span
   meaning: {en: veneer, de: das Furnier}
   german_meaning: {en: "shaving, chip", uk: "стружка, тріска"}
+  examples:
+    - uk: Стіл покритий дубовим *шпоном*.
+      de: Der Tisch hat ein Furnier aus Eiche.
+    - de: Beim Hobeln fallen *Späne*.
+      uk: Під час стругання летить стружка.
   status: confirmed
   sources:
     - id: esum
@@ -1190,6 +1278,11 @@
   de: die Hütte
   meaning: {en: "glassworks, ironworks (historical)", de: "die Glashütte, die Eisenhütte"}
   german_meaning: {en: "hut; ironworks", uk: "хатина; металургійний завод"}
+  examples:
+    - uk: На цій *гуті* виробляли скло.
+      de: In dieser Glashütte wurde Glas hergestellt.
+    - de: In den Bergen schliefen wir in einer *Hütte*.
+      uk: У горах ми спали в хатині.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -1200,6 +1293,9 @@
 - uk: корба
   de: die Kurbel
   meaning: {en: crank handle}
+  examples:
+    - uk: Він крутить *корбу* криниці.
+      de: Er dreht die *Kurbel* am Brunnen.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -1210,6 +1306,9 @@
 - uk: ніт
   de: der Niet
   meaning: {en: rivet}
+  examples:
+    - uk: Сталеві листи з'єднані *нітами*.
+      de: Die Stahlplatten sind mit *Nieten* verbunden.
   status: confirmed
   sources:
     - id: esum
@@ -1219,6 +1318,9 @@
 - uk: тигель
   de: der Tiegel
   meaning: {en: crucible}
+  examples:
+    - uk: Золото плавлять у *тиглі*.
+      de: Gold schmilzt man im *Tiegel*.
   status: confirmed
   route: {root: Greek}
   sources:
@@ -1229,6 +1331,9 @@
 - uk: фуга
   de: die Fuge
   meaning: {en: "joint, gap"}
+  examples:
+    - uk: Заповни *фуги* між кахлями.
+      de: Füll die *Fugen* zwischen den Kacheln.
   status: confirmed
   sources:
     - id: esum
@@ -1238,6 +1343,9 @@
 - uk: лютувати
   de: löten
   meaning: {en: to solder}
+  examples:
+    - uk: Він *лютує* мідну трубу.
+      de: Er *lötet* das Kupferrohr.
   status: confirmed
   route: {via: [Polish]}
   sources:
@@ -1248,6 +1356,9 @@
 - uk: ролик
   de: die Rolle
   meaning: {en: "roller, small wheel"}
+  examples:
+    - uk: Під диваном є маленькі *ролики*.
+      de: Unter dem Sofa sind kleine *Rollen*.
   status: confirmed
   route: {root: Latin}
   sources:
@@ -1259,6 +1370,11 @@
   de: die Schnecke
   meaning: {en: "auger, screw conveyor", de: die Förderschnecke}
   german_meaning: {en: "snail; worm gear", uk: "равлик, слимак"}
+  examples:
+    - uk: "*Шнек* подає зерно в бункер."
+      de: Eine Förderschnecke bringt das Korn in den Bunker.
+    - de: Die *Schnecke* kriecht über das Blatt.
+      uk: Равлик повзе по листку.
   status: confirmed
   sources:
     - id: esum
@@ -1268,6 +1384,9 @@
 - uk: штабель
   de: der Stapel
   meaning: {en: "stack, pile"}
+  examples:
+    - uk: За хатою лежить *штабель* дров.
+      de: Hinter dem Haus liegt ein *Stapel* Brennholz.
   status: confirmed
   sources:
     - id: esum
